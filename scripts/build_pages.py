@@ -1,0 +1,321 @@
+"""축제마다 검색엔진이 읽을 수 있는 HTML 페이지(festival/<id>/index.html)를 만든다.
+
+data/festivals.json 의 목록 + TourAPI 상세(detailCommon2, detailIntro2, detailImage2)를 합쳐서
+제목·기간·장소·요금·소개·프로그램·사진을 HTML 에 직접 넣고, 구글 행사 정보(JSON-LD Event)도 붙인다.
+
+사용법
+  TOUR_API_KEY=키 python scripts/build_pages.py --only 507599   # 한 축제만 (예시)
+  TOUR_API_KEY=키 python scripts/build_pages.py                 # 전체
+
+상세 응답은 data/details/<id>.json 에 저장해 두고 재사용한다 (하루 호출 한도 절약).
+"""
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import re
+import sys
+from datetime import date, datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fetch_festivals as api  # noqa: E402
+
+ROOT = api.ROOT
+SITE = "https://gabolkka.com"
+DETAIL_DIR = ROOT / "data" / "details"
+OUT_DIR = ROOT / "festival"
+DETAIL_MAX_AGE_DAYS = 7  # 상세 정보는 일주일에 한 번만 다시 받는다
+
+THEME = {  # index.html 의 THEMES 와 같은 이름·색
+    "xmas": ("크리스마스·마켓", "#e2556a", "#8c1d2f"), "light": ("빛·불꽃", "#f2b01c", "#b45309"),
+    "winter": ("겨울·눈", "#46b6e8", "#1e4f8a"), "food": ("먹거리", "#f5893a", "#9a3412"),
+    "perform": ("공연·영화", "#9b74f7", "#4c1d95"), "exhibit": ("전시·박람회", "#22b3bf", "#115e67"),
+    "tradition": ("전통·역사", "#a88a52", "#5b4523"), "nature": ("꽃·자연", "#34b27d", "#14532d"),
+    "sport": ("걷기·달리기", "#6f79e6", "#2e3592"), "etc": ("체험·기타", "#8f96ad", "#4a5068"),
+}
+COMMERCIAL_OK = {"Type1", "Type3"}  # 공공누리 1·3유형만 광고가 붙은 사이트에 사용 가능
+DOW = "월화수목금토일"
+
+
+def e(s) -> str:
+    return html.escape(str(s or ""), quote=True)
+
+
+def kdate(iso: str) -> str:
+    d = date.fromisoformat(iso)
+    return f"{d.year}.{d.month}.{d.day}({DOW[d.weekday()]})"
+
+
+def load_detail(fid: str, key: str | None) -> dict:
+    DETAIL_DIR.mkdir(parents=True, exist_ok=True)
+    path = DETAIL_DIR / f"{fid}.json"
+    if path.exists():
+        cached = json.loads(path.read_text(encoding="utf-8"))
+        age = (datetime.now() - datetime.fromisoformat(cached["fetchedAt"])).days
+        if age < DETAIL_MAX_AGE_DAYS or not key:
+            return cached
+    if not key:
+        return {"common": {}, "intro": {}, "images": []}
+    common, _ = api.items_of(api.call("detailCommon2", {"contentId": fid}, key))
+    intro, _ = api.items_of(api.call("detailIntro2", {"contentId": fid, "contentTypeId": 15}, key))
+    imgs, _ = api.items_of(api.call("detailImage2", {"contentId": fid, "imageYN": "Y"}, key))
+    detail = {"fetchedAt": datetime.now().isoformat(timespec="seconds"),
+              "common": common[0] if common else {}, "intro": intro[0] if intro else {}, "images": imgs}
+    path.write_text(json.dumps(detail, ensure_ascii=False, indent=1), encoding="utf-8")
+    return detail
+
+
+def clean(text: str) -> str:
+    text = re.sub(r"<br\s*/?>", "\n", text or "", flags=re.I)
+    text = re.sub(r"<[^>]+>", "", text)
+    return html.unescape(text).strip()
+
+
+def split_notice(overview: str) -> tuple[str, str]:
+    """소개글 앞에 붙은 '*…*' 안내문(예: 작년 내용이라는 알림)을 따로 떼어 낸다."""
+    m = re.match(r"\s*\*([^*]{5,200})\*\s*(.*)", overview, flags=re.S)
+    return (m.group(1).strip(), m.group(2).strip()) if m else ("", overview.strip())
+
+
+def homepage_url(raw: str) -> str:
+    m = re.search(r'href="([^"]+)"', raw or "")
+    url = m.group(1) if m else clean(raw)
+    url = url.split()[0] if url else ""
+    if url and not url.startswith("http"):
+        url = "https://" + url
+    return url if re.match(r"https?://[\w.-]+", url) else ""
+
+
+def program_rows(text: str) -> list[tuple[str, list[str]]]:
+    rows = []
+    for line in clean(text).splitlines():
+        line = line.strip(" -•·")
+        if not line:
+            continue
+        if ":" in line:
+            head, body = line.split(":", 1)
+            rows.append((head.strip(), [x.strip() for x in body.split(",") if x.strip()]))
+        else:
+            rows.append(("", [line]))
+    return rows
+
+
+def related(items: list[dict], f: dict, today: str, n: int = 4) -> list[dict]:
+    cands = [x for x in items if x["id"] != f["id"] and x["end"] >= today and not x.get("long")]
+    same_region = [x for x in cands if x["region"] == f["region"]]
+    same_theme = [x for x in cands if f["theme"] in x.get("tags", [x["theme"]]) and x not in same_region]
+    picked = (sorted(same_region, key=lambda x: x["start"]) + sorted(same_theme, key=lambda x: x["start"]))[:n]
+    return picked
+
+
+def render(f: dict, d: dict, items: list[dict], today: str) -> str:
+    c, it = d.get("common", {}), d.get("intro", {})
+    name = f["name"]
+    year = f["start"][:4]
+    th_name, g1, g2 = THEME.get(f["theme"], THEME["etc"])
+    notice, overview = split_notice(clean(c.get("overview", "")))
+    place = clean(it.get("eventplace")) or f["place"]
+    addr = c.get("addr1") or f["place"]
+    hours = clean(it.get("playtime"))
+    fee = f.get("fee") or clean(it.get("usetimefestival"))
+    host = clean(it.get("sponsor1"))
+    tel = clean(it.get("sponsor1tel")) or f.get("tel", "")
+    home = homepage_url(it.get("eventhomepage") or c.get("homepage", ""))
+    lat, lng = c.get("mapy"), c.get("mapx")
+    programs = program_rows(it.get("program", ""))
+    sub = clean(it.get("subevent"))
+    photos = [p for p in d.get("images", []) if p.get("cpyrhtDivCd") in COMMERCIAL_OK][:8]
+    cover = f["image"] if c.get("cpyrhtDivCd", "Type3") in COMMERCIAL_OK else ""
+    days = (date.fromisoformat(f["end"]) - date.fromisoformat(f["start"])).days + 1
+    period = f"{kdate(f['start'])} ~ {kdate(f['end'])}" if f["start"] != f["end"] else kdate(f["start"])
+    short_place = " ".join(addr.split()[:2]) if addr else f["region"]
+    desc_src = overview or f"{period} {short_place}에서 열리는 {name}."
+    description = f"{period} · {short_place}. " + re.sub(r"\s+", " ", desc_src)[:110]
+    url = f"{SITE}/festival/{f['id']}/"
+    title = f"{name} {year} 일정·요금·프로그램 | 가볼까"
+
+    event_ld = {
+        "@context": "https://schema.org", "@type": "Event", "name": name,
+        "startDate": f["start"], "endDate": f["end"],
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {"@type": "Place", "name": place or addr,
+                     "address": {"@type": "PostalAddress", "streetAddress": addr,
+                                 "addressRegion": f["region"], "addressCountry": "KR"}},
+        "description": re.sub(r"\s+", " ", overview)[:300] or description,
+        "url": url,
+    }
+    if lat and lng:
+        event_ld["location"]["geo"] = {"@type": "GeoCoordinates", "latitude": float(lat), "longitude": float(lng)}
+    imgs_ld = [cover] + [p["originimgurl"] for p in photos[:3]]
+    if any(imgs_ld):
+        event_ld["image"] = [u.replace("http://", "https://") for u in imgs_ld if u]
+    if host:
+        event_ld["organizer"] = {"@type": "Organization", "name": host, **({"url": home} if home else {})}
+    if f.get("free") is True:
+        event_ld["isAccessibleForFree"] = True
+        event_ld["offers"] = {"@type": "Offer", "price": 0, "priceCurrency": "KRW", "url": url,
+                              "availability": "https://schema.org/InStock"}
+    crumbs_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "가볼까", "item": f"{SITE}/"},
+        {"@type": "ListItem", "position": 2, "name": f"{f['region']} 축제", "item": f"{SITE}/"},
+        {"@type": "ListItem", "position": 3, "name": name, "item": url}]}
+
+    info = [("기간", f"{period} · {days}일간"), ("운영 시간", hours), ("장소", place),
+            ("주소", addr), ("요금", "무료" if f.get("free") is True else fee),
+            ("주최", host), ("문의", tel)]
+    info_html = "".join(f"<div><dt>{k}</dt><dd>{e(v)}</dd></div>" for k, v in info if v)
+    if home:
+        info_html += f'<div><dt>홈페이지</dt><dd><a href="{e(home)}" target="_blank" rel="noopener">{e(home.split("//", 1)[1].rstrip("/"))}</a></dd></div>'
+
+    maps = ""
+    if lat and lng:
+        q = e(name)
+        maps = (f'<div class="maps"><a class="btn" href="https://map.naver.com/p/search/{q}" target="_blank" rel="noopener">네이버 지도</a>'
+                f'<a class="btn" href="https://map.kakao.com/link/map/{q},{e(lat)},{e(lng)}" target="_blank" rel="noopener">카카오맵</a>'
+                f'<a class="btn" href="https://map.kakao.com/link/to/{q},{e(lat)},{e(lng)}" target="_blank" rel="noopener">길찾기</a></div>')
+
+    prog_html = ""
+    if programs:
+        prog_html = "<section><h2>프로그램</h2><dl class=\"prog\">" + "".join(
+            f"<div><dt>{e(h) or '·'}</dt><dd>{''.join(f'<span>{e(x)}</span>' for x in xs)}</dd></div>"
+            for h, xs in programs) + "</dl></section>"
+    if sub:
+        prog_html += f"<section><h2>부대 행사</h2><p>{e(sub)}</p></section>"
+
+    gallery = ""
+    if photos:
+        gallery = "<section><h2>사진</h2><div class=\"gal\">" + "".join(
+            f'<figure><img src="{e(p["originimgurl"].replace("http://", "https://"))}" alt="{e(p.get("imgname") or name)}" loading="lazy" width="400" height="300"></figure>'
+            for p in photos) + "</div><p class=\"src\">사진 출처: 한국관광공사 (공공누리 제" + ("1" if photos[0].get("cpyrhtDivCd") == "Type1" else "3") + "유형)</p></section>"
+
+    rel = related(items, f, today)
+    rel_html = ""
+    if rel:
+        rel_html = "<section><h2>함께 가볼 만한 축제</h2><div class=\"rel\">" + "".join(
+            f'<a href="/festival/{e(x["id"])}/"><b>{e(x["name"])}</b><span>{e(x["region"])} · {x["start"][5:].replace("-", ".")}~{x["end"][5:].replace("-", ".")}</span></a>'
+            for x in rel) + "</div></section>"
+
+    hero_bg = f"url('{e(cover)}'), linear-gradient(135deg,{g1},{g2})" if cover else f"linear-gradient(135deg,{g1},{g2})"
+    notice_html = f'<p class="notice">ⓘ {e(notice)}</p>' if notice else ""
+    overview_html = "".join(f"<p>{e(p)}</p>" for p in re.split(r"\n+", overview) if p.strip())
+
+    return f"""<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{e(title)}</title>
+<meta name="description" content="{e(description)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{e(name)} {year} | 가볼까">
+<meta property="og:description" content="{e(description)}">
+<meta property="og:url" content="{url}">
+{f'<meta property="og:image" content="{e(cover)}">' if cover else ''}
+<meta property="og:locale" content="ko_KR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<script type="application/ld+json">{json.dumps(event_ld, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(crumbs_ld, ensure_ascii=False)}</script>
+<style>
+:root{{--bg:#f4f6fa;--surface:#fff;--surface-2:#edf0f6;--line:#dfe3ec;--fg:#16192a;--muted:#646a82;--night:#14205a;--lantern:#ff6b4a;--good:#1f9d6b;
+  --f-display:"Black Han Sans","Noto Sans KR",system-ui,sans-serif;--f-body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;color-scheme:light}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#0e1120;--surface:#161a2c;--surface-2:#1f2440;--line:#2b3150;--fg:#eef0fa;--muted:#9aa0bb;--night:#0a1030;--lantern:#ff8366;color-scheme:dark}}}}
+*{{box-sizing:border-box}}
+html{{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}}
+body{{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.7}}
+a{{color:inherit}} img{{max-width:100%}}
+.wrap{{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}}
+.top{{background:var(--night);color:#f2f4ff}}
+.top .wrap{{display:flex;align-items:center;gap:12px;height:56px}}
+.logo{{font-family:var(--f-display);font-size:20px;text-decoration:none}} .logo b{{color:var(--lantern);font-weight:400}}
+.top .sp{{flex:1}} .top a.back{{font-size:13px;opacity:.85;text-decoration:none}}
+.hero{{height:clamp(220px,42vw,380px);background:{hero_bg};background-size:cover;background-position:center;position:relative}}
+.hero::after{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.55))}}
+.head{{margin-top:-64px;position:relative;z-index:1;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px}}
+.crumbs{{font-size:12px;color:var(--muted);margin:0 0 6px}} .crumbs a{{text-decoration:none}}
+h1{{font-family:var(--f-display);font-weight:400;font-size:clamp(26px,5vw,38px);line-height:1.2;margin:0;text-wrap:balance}}
+.chips{{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}}
+.chip{{font-size:12px;border-radius:999px;padding:3px 10px;background:var(--surface-2)}}
+.chip.dd{{background:var(--lantern);color:#fff;font-weight:700}} .chip.th{{color:#fff;background:{g2}}}
+dl.info{{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:18px 0 0}}
+dl.info div{{min-width:0}} dl.info dt{{font-size:12px;color:var(--muted)}} dl.info dd{{margin:0;font-weight:500;overflow-wrap:anywhere}}
+@media (max-width:600px){{dl.info{{grid-template-columns:1fr}}}}
+.maps{{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}}
+.btn{{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px;font-size:13px;font-weight:700;text-decoration:none}}
+.btn:hover{{border-color:var(--lantern)}}
+section{{margin-top:34px}}
+h2{{font-size:20px;margin:0 0 12px}}
+.notice{{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}}
+.about p{{margin:0 0 12px;max-width:70ch}}
+dl.prog{{margin:0;display:flex;flex-direction:column;gap:12px}}
+dl.prog dt{{font-weight:700;font-size:14px}} dl.prog dd{{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}}
+dl.prog span{{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}}
+.gal{{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}}
+.gal figure{{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}}
+.gal img{{width:100%;height:100%;object-fit:cover;display:block}}
+.src{{font-size:11px;color:var(--muted);margin-top:8px}}
+.rel{{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}}
+.rel a{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}}
+.rel a:hover{{border-color:var(--lantern)}} .rel span{{font-size:12px;color:var(--muted)}}
+.cta{{margin-top:34px;text-align:center}}
+.cta a{{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}}
+footer{{padding-block:40px;color:var(--muted);font-size:12px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="/">가볼<b>까</b></a><span class="sp"></span><a class="back" href="/">← 축제 캘린더</a></div></header>
+<div class="hero" role="img" aria-label="{e(name)} 대표 사진"></div>
+<main class="wrap">
+  <div class="head">
+    <p class="crumbs"><a href="/">가볼까</a> › {e(f['region'])} 축제 › {e(th_name)}</p>
+    <h1>{e(name)}</h1>
+    <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">{e(th_name)}</span><span class="chip">{e(f['region'])}</span>{'<span class="chip">무료</span>' if f.get('free') is True else ''}</div>
+    <dl class="info">{info_html}</dl>
+    {maps}
+  </div>
+  <section class="about"><h2>축제 소개</h2>{notice_html}{overview_html or '<p>소개 정보가 아직 없어요.</p>'}</section>
+  {prog_html}
+  {gallery}
+  {rel_html}
+  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <footer>정보 출처: 한국관광공사 TourAPI · 마지막 확인 {e(today)}<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
+</main>
+<script>
+(function(){{
+  var s=new Date("{f['start']}T00:00:00+09:00"), en=new Date("{f['end']}T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
+  var d=Math.ceil((s-now)/864e5);
+  el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+}})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}}'></script>
+</body>
+</html>
+"""
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", help="이 contentid 하나만 만든다")
+    args = ap.parse_args()
+    data = json.loads((ROOT / "data" / "festivals.json").read_text(encoding="utf-8"))
+    items = data["items"]
+    today = date.today().isoformat()
+    key = api.service_key() if __import__("os").environ.get("TOUR_API_KEY") else None
+    targets = [f for f in items if not args.only or f["id"] == args.only]
+    if not targets:
+        sys.exit(f"{args.only} 축제를 찾지 못했어요.")
+    for f in targets:
+        d = load_detail(f["id"], key)
+        out = OUT_DIR / f["id"] / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(render(f, d, items, today), encoding="utf-8")
+        print(f"  {out.relative_to(ROOT)}  {f['name']}")
+    print(f"페이지 {len(targets)}개 생성")
+
+
+if __name__ == "__main__":
+    main()
