@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-02T16:40+09:00",
+ "updatedAt": "2026-12-03T14:34+09:00",
  "source": "tourapi",
- "count": 164,
+ "count": 156,
  "items": [
   {
    "id": "3481597",
@@ -298,20 +298,6 @@
    "fee": "무료"
   },
   {
-   "id": "2657619",
-   "name": "2026 화성행궁 야간개장",
-   "start": "2026-05-01",
-   "end": "2026-11-01",
-   "region": "경기",
-   "long": true,
-   "place": "경기도 수원시 팔달구 정조로 825 (남창동)",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/63/4081263_image2_1.jpg",
-   "tel": "031-290-3600",
-   "free": null,
-   "fee": ""
-  },
-  {
    "id": "2598331",
    "name": "문화가 흐르는 서울광장",
    "start": "2026-05-06",
@@ -424,48 +410,6 @@
    "fee": ""
   },
   {
-   "id": "3352029",
-   "name": "포천 한탄강 가든페스타",
-   "start": "2026-09-12",
-   "end": "2026-11-01",
-   "region": "경기",
-   "long": false,
-   "place": "경기도 포천시 관인면 창동로 832",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/47/4114547_image2_1.jpeg",
-   "tel": "031-538-3030",
-   "free": null,
-   "fee": ""
-  },
-  {
-   "id": "1250585",
-   "name": "2026 경기도자비엔날레",
-   "start": "2026-09-18",
-   "end": "2026-11-01",
-   "region": "경기",
-   "long": false,
-   "place": "경기도 이천시 경충대로2697번길 263",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/99/4114099_image2_1.jpg",
-   "tel": "031-631-6501",
-   "free": null,
-   "fee": ""
-  },
-  {
-   "id": "2728613",
-   "name": "귀몽 제주신화월드",
-   "start": "2026-09-18",
-   "end": "2026-11-01",
-   "region": "제주",
-   "long": false,
-   "place": "제주특별자치도 서귀포시 안덕면 신화역사로304번길 98",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/44/4108744_image2_1.png",
-   "tel": "1670-1188",
-   "free": null,
-   "fee": ""
-  },
-  {
    "id": "4109305",
    "name": "달밤에체조 부산 챌린지",
    "start": "2026-09-19",
@@ -494,20 +438,6 @@
    "fee": ""
   },
   {
-   "id": "141105",
-   "name": "경남고성공룡세계엑스포",
-   "start": "2026-09-22",
-   "end": "2026-11-01",
-   "region": "경남",
-   "long": false,
-   "place": "경상남도 고성군 당항만로 1116",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/43/2828043_image2_1.jpg",
-   "tel": "055-670-7491~3",
-   "free": null,
-   "fee": ""
-  },
-  {
    "id": "4108258",
    "name": "2026 한글문화특별기획전 〈세종과 남준〉",
    "start": "2026-10-09",
@@ -532,20 +462,6 @@
    "theme": "light",
    "image": "https://tong.visitkorea.or.kr/cms/resource/84/4116784_image2_1.jpg",
    "tel": "070-8064-0807",
-   "free": null,
-   "fee": ""
-  },
-  {
-   "id": "3019716",
-   "name": "대장경기록문화축제",
-   "start": "2026-10-09",
-   "end": "2026-11-01",
-   "region": "경남",
-   "long": false,
-   "place": "경상남도 합천군 가야면 가야산로 1160",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/49/4122749_image2_1.jpg",
-   "tel": "055-930-4696",
    "free": null,
    "fee": ""
   },
@@ -616,20 +532,6 @@
    "theme": "light",
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/3547735_image2_1.jpg",
    "tel": "02-2289-346102-2116-7143",
-   "free": null,
-   "fee": ""
-  },
-  {
-   "id": "635451",
-   "name": "문경사과축제",
-   "start": "2026-10-17",
-   "end": "2026-11-01",
-   "region": "경북",
-   "long": false,
-   "place": "경상북도 문경시 문경읍 새재로 932",
-   "theme": "food",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/15/4116815_image2_1.jpg",
-   "tel": "054-571-7677",
    "free": null,
    "fee": ""
   },
@@ -760,20 +662,6 @@
    "fee": ""
   },
   {
-   "id": "3113995",
-   "name": "경기‧양주‧지작사 드론봇 페스티벌",
-   "start": "2026-10-30",
-   "end": "2026-11-01",
-   "region": "경기",
-   "long": false,
-   "place": "경기도 양주시 광적면 삼일로 52",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/54/4124654_image2_1.JPG",
-   "tel": "031-8082-6161",
-   "free": null,
-   "fee": ""
-  },
-  {
    "id": "1118296",
    "name": "당진국화전시회",
    "start": "2026-10-30",
@@ -788,20 +676,6 @@
    "fee": ""
   },
   {
-   "id": "1399532",
-   "name": "부산고등어축제",
-   "start": "2026-10-30",
-   "end": "2026-11-01",
-   "region": "부산",
-   "long": false,
-   "place": "부산광역시 서구 송도해변로 100 (암남동)",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/83/4120983_image2_1.jpg",
-   "tel": "051-231-4085",
-   "free": null,
-   "fee": ""
-  },
-  {
    "id": "3012116",
    "name": "부여국화축제",
    "start": "2026-10-30",
@@ -812,48 +686,6 @@
    "theme": "nature",
    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4124969_image2_1.jpg",
    "tel": "041-830-2591",
-   "free": null,
-   "fee": ""
-  },
-  {
-   "id": "3501104",
-   "name": "성남동 커피페스티벌",
-   "start": "2026-10-30",
-   "end": "2026-11-01",
-   "region": "울산",
-   "long": false,
-   "place": "울산광역시 중구 북정동",
-   "theme": "food",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/74/4078274_image2_1.JPG",
-   "tel": "052-290-3541",
-   "free": null,
-   "fee": ""
-  },
-  {
-   "id": "4134876",
-   "name": "고양도시농업축제",
-   "start": "2026-10-31",
-   "end": "2026-11-01",
-   "region": "경기",
-   "long": false,
-   "place": "경기도 고양시 일산동구 중앙로 1271-4 (장항동)",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/77/4134877_image2_1.png",
-   "tel": "031-8075-4279",
-   "free": null,
-   "fee": ""
-  },
-  {
-   "id": "3553639",
-   "name": "동명커피산책",
-   "start": "2026-10-31",
-   "end": "2026-11-01",
-   "region": "전남",
-   "long": false,
-   "place": "전남광주통합특별시 동구 제봉로110번길 4 (장동)",
-   "theme": "food",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/67/4140567_image2_1.jpg",
-   "tel": "062-434-0718",
    "free": null,
    "fee": ""
   },
@@ -884,34 +716,6 @@
    "tel": "031-950-8433",
    "free": true,
    "fee": "무료"
-  },
-  {
-   "id": "3306590",
-   "name": "청춘마이크 충청권 특별공연",
-   "start": "2026-10-31",
-   "end": "2026-11-01",
-   "region": "충북",
-   "long": false,
-   "place": "충청북도 청주시 청원구 덕벌로 30 (내덕동)",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/08/4130908_image2_1.png",
-   "tel": "043-265-1475",
-   "free": null,
-   "fee": ""
-  },
-  {
-   "id": "2992829",
-   "name": "피아크와 함께하는 2026 키스포츠페스티벌 부산",
-   "start": "2026-10-31",
-   "end": "2026-11-01",
-   "region": "부산",
-   "long": false,
-   "place": "부산광역시 영도구 해양로195번길 180 (동삼동)",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/11/4113111_image2_1.jpg",
-   "tel": "1811-6420",
-   "free": null,
-   "fee": ""
   },
   {
    "id": "2622167",
@@ -1090,7 +894,7 @@
    "long": false,
    "place": "부산광역시 금정구 장전로12번길 55 (장전동)",
    "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/69/4143369_image2_1.jpg",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/43/4184243_image2_1.jpg",
    "tel": "051-714-1469",
    "free": null,
    "fee": ""
@@ -1754,20 +1558,6 @@
    "fee": ""
   },
   {
-   "id": "3545306",
-   "name": "포천펫스타",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "region": "경기",
-   "long": false,
-   "place": "경기도 포천시 신북면 아트밸리로 234",
-   "theme": "culture",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image2_1.jpg",
-   "tel": "0502-1949-0514",
-   "free": null,
-   "fee": ""
-  },
-  {
    "id": "4153641",
    "name": "2026 럭키칠곡 크리스마스 마켓",
    "start": "2026-12-01",
@@ -1808,6 +1598,20 @@
    "tel": "010-2258-9475",
    "free": false,
    "fee": "온라인 예매 8,000원 · 현장 구매 10,000원※ 무료- 초등학생 이하"
+  },
+  {
+   "id": "2915307",
+   "name": "유성온천 크리스마스축제",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "region": "대전",
+   "long": false,
+   "place": "대전광역시 유성구 어은로 27 (봉명동)",
+   "theme": "culture",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/18/4181818_image2_1.jpg",
+   "tel": "042-611-6134",
+   "free": true,
+   "fee": "무료(일부 유료)"
   },
   {
    "id": "2828029",
@@ -1946,6 +1750,20 @@
    "theme": "culture",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4181801_image2_1.jpg",
    "tel": "010-4679-3810",
+   "free": true,
+   "fee": "무료"
+  },
+  {
+   "id": "3073454",
+   "name": "서울라이트 광화문",
+   "start": "2026-12-11",
+   "end": "2027-01-10",
+   "region": "서울",
+   "long": false,
+   "place": "서울특별시 종로구 세종대로 지하172 (세종로)",
+   "theme": "culture",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image2_1.jpg",
+   "tel": "02-2133-1936",
    "free": true,
    "fee": "무료"
   },
@@ -2090,6 +1908,20 @@
    "fee": "사전예매가 7,000원 · 현장구매가 10,000원"
   },
   {
+   "id": "2828431",
+   "name": "한강페스티벌",
+   "start": "2026-12-19",
+   "end": "2026-12-27",
+   "region": "서울",
+   "long": false,
+   "place": "서울시 영등포구 여의도동 8",
+   "theme": "culture",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
+   "tel": "02-120",
+   "free": true,
+   "fee": "무료(일부 프로그램 유료)"
+  },
+  {
    "id": "2802077",
    "name": "2026 과학영재교육 페스티벌",
    "start": "2026-12-23",
@@ -2116,6 +1948,20 @@
    "tel": "1644-7855",
    "free": true,
    "fee": "무료"
+  },
+  {
+   "id": "3067459",
+   "name": "대천겨울바다사랑축제",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "region": "충남",
+   "long": false,
+   "place": "충청남도 보령시 고잠2길 55 (신흑동)",
+   "theme": "culture",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/66/4184066_image2_1.jpg",
+   "tel": "041-930-0891",
+   "free": true,
+   "fee": "입장료 무료(일부 프로그램 유료)"
   },
   {
    "id": "2641128",
@@ -2202,6 +2048,20 @@
    "fee": "무료"
   },
   {
+   "id": "2702333",
+   "name": "카운트다운 부산",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "region": "부산",
+   "long": false,
+   "place": "부산광역시 수영구 광안해변로 219 (광안동)",
+   "theme": "culture",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
+   "tel": "051-987-1924",
+   "free": true,
+   "fee": "무료"
+  },
+  {
    "id": "3420072",
    "name": "2027 선양 맨몸마라톤",
    "start": "2027-01-01",
@@ -2268,6 +2128,34 @@
    "theme": "culture",
    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image2_1.jpg",
    "tel": "041-840-8401",
+   "free": true,
+   "fee": "무료"
+  },
+  {
+   "id": "3302537",
+   "name": "상주곶감축제",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "region": "경북",
+   "long": false,
+   "place": "경상북도 상주시 삼백로 323 (복룡동)",
+   "theme": "food",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/61/4184161_image2_1.jpg",
+   "tel": "054-537-7529",
+   "free": true,
+   "fee": "무료"
+  },
+  {
+   "id": "650690",
+   "name": "영동곶감축제",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "region": "충북",
+   "long": false,
+   "place": "충청북도 영동군 영동읍 영동천2길 1",
+   "theme": "food",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
+   "tel": "043-745-8922",
    "free": true,
    "fee": "무료"
   },
