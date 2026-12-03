@@ -126,7 +126,11 @@ def render(f: dict, d: dict, items: list[dict], today: str) -> str:
     lat, lng = c.get("mapy"), c.get("mapx")
     programs = program_rows(it.get("program", ""))
     sub = clean(it.get("subevent"))
-    photos = [p for p in d.get("images", []) if p.get("cpyrhtDivCd") in COMMERCIAL_OK][:8]
+    def usable(p: dict) -> bool:
+        name_ = p.get("imgname") or ""
+        old_poster = "포스터" in name_ and year not in name_  # 지난해 날짜가 적힌 포스터는 헷갈리니 뺀다
+        return p.get("cpyrhtDivCd") in COMMERCIAL_OK and not old_poster
+    photos = [p for p in d.get("images", []) if usable(p)][:8]
     cover = f["image"] if c.get("cpyrhtDivCd", "Type3") in COMMERCIAL_OK else ""
     days = (date.fromisoformat(f["end"]) - date.fromisoformat(f["start"])).days + 1
     period = f"{kdate(f['start'])} ~ {kdate(f['end'])}" if f["start"] != f["end"] else kdate(f["start"])
@@ -254,7 +258,8 @@ h2{{font-size:20px;margin:0 0 12px}}
 dl.prog{{margin:0;display:flex;flex-direction:column;gap:12px}}
 dl.prog dt{{font-weight:700;font-size:14px}} dl.prog dd{{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}}
 dl.prog span{{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}}
-.gal{{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}}
+.gal{{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}}
+@media (max-width:600px){{.gal{{grid-template-columns:1fr 1fr}}}}
 .gal figure{{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}}
 .gal img{{width:100%;height:100%;object-fit:cover;display:block}}
 .src{{font-size:11px;color:var(--muted);margin-top:8px}}
