@@ -121,6 +121,7 @@ select,.search input{font:inherit;color:var(--fg);background:var(--surface);bord
 .results{margin-top:16px;overflow:hidden}
 .results-h{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line)}
 .results-h b{font-size:15px}.results-h small{color:var(--muted);margin-right:auto}
+@media (max-width:560px){.results-h small{display:none}.results-h b{margin-right:auto}}
 .results-h button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:3px 10px;font-size:12px}
 .rlist{max-height:340px;overflow:auto}
 .ri{display:grid;grid-template-columns:4px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;padding:10px 16px;text-align:left}
