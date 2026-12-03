@@ -1,0 +1,27 @@
+{
+ "response": {
+  "header": {"resultCode": "0000", "resultMsg": "OK"},
+  "body": {
+   "items": {"item": [
+    {"contentid": "900001", "title": "[예시] 얼음나라 송어 낚시축제", "addr1": "강원특별자치도 화천군 화천읍", "eventstartdate": "20261128", "eventenddate": "20270115", "firstimage": "", "tel": "033-000-0000", "usetimefestival": "성인 15,000원 (지역상품권 5,000원 환급)"},
+    {"contentid": "900002", "title": "[예시] 산타마을 겨울축제", "addr1": "경상북도 봉화군 소천면", "eventstartdate": "20261127", "eventenddate": "20270101", "firstimage": "", "tel": "", "usetimefestival": "무료"},
+    {"contentid": "900003", "title": "[예시] 빛의 정원 야간 축제", "addr1": "경기도 가평군 상면", "eventstartdate": "20261101", "eventenddate": "20270302", "firstimage": "", "tel": "", "usetimefestival": "대인 11,000원 / 소인 7,800원"},
+    {"contentid": "900004", "title": "[예시] 차밭 빛 축제", "addr1": "전라남도 보성군 보성읍", "eventstartdate": "20261122", "eventenddate": "20270111", "firstimage": "", "tel": "", "usetimefestival": "4,000원"},
+    {"contentid": "900005", "title": "[예시] 크리스마스 마켓", "addr1": "서울특별시 종로구 세종대로", "eventstartdate": "20261201", "eventenddate": "20261226", "firstimage": "", "tel": "", "usetimefestival": "무료"},
+    {"contentid": "900006", "title": "[예시] 한옥마을 겨울 장터", "addr1": "전북특별자치도 전주시 완산구", "eventstartdate": "20261130", "eventenddate": "20261206", "firstimage": "", "tel": "", "usetimefestival": "무료"},
+    {"contentid": "900007", "title": "[예시] 굴 구이 축제", "addr1": "충청남도 보령시 천북면", "eventstartdate": "20261124", "eventenddate": "20261222", "firstimage": "", "tel": "", "usetimefestival": "입장 무료 (음식 별도 구매)"},
+    {"contentid": "900008", "title": "[예시] 과메기 축제", "addr1": "경상북도 포항시 남구 구룡포읍", "eventstartdate": "20261206", "eventenddate": "20261208", "firstimage": "", "tel": "", "usetimefestival": "무료"},
+    {"contentid": "900009", "title": "[예시] 방어 축제", "addr1": "제주특별자치도 서귀포시 대정읍", "eventstartdate": "20261203", "eventenddate": "20261206", "firstimage": "", "tel": "", "usetimefestival": ""},
+    {"contentid": "900010", "title": "[예시] 동백꽃 축제", "addr1": "제주특별자치도 서귀포시 남원읍", "eventstartdate": "20261117", "eventenddate": "20270121", "firstimage": "", "tel": "", "usetimefestival": "성인 8,000원"},
+    {"contentid": "900011", "title": "[예시] 동성로 겨울 거리공연", "addr1": "대구광역시 중구 동성로", "eventstartdate": "20261205", "eventenddate": "20261208", "firstimage": "", "tel": "", "usetimefestival": "무료"},
+    {"contentid": "900012", "title": "[예시] 철새 탐조 축제", "addr1": "충청남도 서산시 부석면", "eventstartdate": "20261208", "eventenddate": "20261210", "firstimage": "", "tel": "", "usetimefestival": "무료"},
+    {"contentid": "900013", "title": "[예시] 바다 불꽃 카운트다운", "addr1": "부산광역시 해운대구 우동", "eventstartdate": "20261231", "eventenddate": "20270101", "firstimage": "", "tel": "", "usetimefestival": "무료"},
+    {"contentid": "900014", "title": "[예시] 재즈 인 윈터", "addr1": "경기도 고양시 일산동구", "eventstartdate": "20261206", "eventenddate": "20261207", "firstimage": "", "tel": "", "usetimefestival": "R석 55,000원"},
+    {"contentid": "900015", "title": "[예시] 지난 가을 단풍 축제", "addr1": "전라북도 정읍시 내장동", "eventstartdate": "20261020", "eventenddate": "20261030", "firstimage": "", "tel": "", "usetimefestival": "무료"},
+    {"contentid": "900005", "title": "[예시] 크리스마스 마켓 (중복)", "addr1": "서울특별시 종로구", "eventstartdate": "20261201", "eventenddate": "20261226", "firstimage": "", "tel": "", "usetimefestival": "무료"},
+    {"contentid": "900016", "title": "[예시] 날짜 없는 행사", "addr1": "울산광역시 울주군", "eventstartdate": "", "eventenddate": "", "firstimage": "", "tel": "", "usetimefestival": ""}
+   ]},
+   "numOfRows": 100, "pageNo": 1, "totalCount": 17
+  }
+ }
+}

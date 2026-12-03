@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>주말축제 캘린더</title>
+<meta name="description" content="전국 지역 축제 일정을 날짜·지역·테마별로 모아 보는 캘린더. 한국관광공사 관광정보를 매일 자동으로 받아와요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: deep-blue night hero with this-weekend counts → sticky filter bar → month grid + selected-day list → weekend picks cards → data-source note */
+:root{
+  --bg:#f4f6fa; --surface:#fff; --surface-2:#edf0f6; --line:#dfe3ec;
+  --fg:#16192a; --muted:#646a82;
+  --night:#14205a; --night-fg:#f2f4ff; --lantern:#ff6b4a;
+  --t-light:#f2a20c; --t-winter:#2f8fe0; --t-food:#e5484d; --t-culture:#8b5cf6; --t-nature:#1f9d6b;
+  --f-display:"Black Han Sans","Noto Sans KR",system-ui,sans-serif;
+  --f-body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1120; --surface:#161a2c; --surface-2:#1f2440; --line:#2b3150;
+  --fg:#eef0fa; --muted:#9aa0bb; --night:#0a1030; --lantern:#ff8366; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1120; --surface:#161a2c; --surface-2:#1f2440; --line:#2b3150;
+  --fg:#eef0fa; --muted:#9aa0bb; --night:#0a1030; --lantern:#ff8366; color-scheme:dark}
+*{box-sizing:border-box}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:14px;line-height:1.55}
+img{max-width:100%}
+[hidden]{display:none!important}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--lantern);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1140px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+
+.hero{background:var(--night);color:var(--night-fg);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px);padding-bottom:36px;position:relative;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative}
+.bar{display:flex;align-items:center;gap:12px;margin-bottom:36px;flex-wrap:wrap}
+.logo{font-family:var(--f-display);font-size:20px;letter-spacing:.02em}
+.logo b{color:var(--lantern);font-weight:400}
+.bar .sp{flex:1}
+.pill{font-size:11px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px;opacity:.85}
+.hero h1{font-family:var(--f-display);font-weight:400;font-size:clamp(34px,6vw,58px);line-height:1.1;margin:0;text-wrap:balance}
+.hero h1 span{color:var(--lantern)}
+.hero p{margin:10px 0 0;opacity:.8;max-width:44ch}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.kpi{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 16px;min-width:130px}
+.kpi small{display:block;font-size:11px;opacity:.75}
+.kpi b{font-family:var(--f-display);font-weight:400;font-size:28px}
+.kpi b i{font-style:normal;font-size:13px;font-family:var(--f-body);opacity:.7;margin-left:3px}
+
+.notice{background:#fff4d6;color:#5a4300;font-size:13px;padding-block:8px}
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.frow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.frow+.frow{margin-top:8px}
+.theme{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:13px;display:flex;align-items:center;gap:6px}
+.theme i{width:8px;height:8px;border-radius:2px}
+.theme.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+select,.search input{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.search{margin-left:auto;flex:0 1 240px;min-width:0}
+.search input{width:100%}
+.toggle{display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;user-select:none}
+.toggle input{accent-color:var(--lantern);width:16px;height:16px}
+
+.main{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:16px;margin-top:20px;align-items:start}
+@media (max-width:860px){.main{grid-template-columns:1fr}}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.cal-h{display:flex;align-items:center;gap:8px;padding:14px 16px}
+.cal-h h2{margin:0;font-family:var(--f-display);font-weight:400;font-size:24px;margin-right:auto}
+.nb{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 10px}
+.nb:hover{border-color:var(--lantern)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line)}
+.dow{font-size:11px;color:var(--muted);text-align:center;padding:6px 0}
+.dow.su{color:var(--t-food)}.dow.sa{color:var(--t-winter)}
+.cell{border:0;border-top:1px solid var(--line);background:transparent;min-height:78px;padding:6px;text-align:left;display:flex;flex-direction:column;gap:5px;position:relative;min-width:0}
+.cell:hover{background:var(--surface-2)}
+.cell.out{opacity:.35}
+.cell.wk{background:color-mix(in srgb,var(--lantern) 4%,transparent)}
+.cell .n{font-family:var(--f-mono);font-size:12px}
+.cell.su .n{color:var(--t-food)}.cell.sa .n{color:var(--t-winter)}
+.cell.today .n{background:var(--lantern);color:#fff;border-radius:6px;padding:0 5px;align-self:flex-start}
+.cell.sel{box-shadow:inset 0 0 0 2px var(--lantern);border-radius:6px}
+.dots{display:flex;flex-wrap:wrap;gap:3px}
+.dots i{width:7px;height:7px;border-radius:2px}
+.cnt{font-size:11px;color:var(--muted);margin-top:auto}
+.heat{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--lantern)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:5px}
+.legend i{width:8px;height:8px;border-radius:2px}
+
+.day-h{padding:14px 16px;border-bottom:1px solid var(--line)}
+.day-h small{color:var(--muted);font-size:12px}
+.day-h h3{margin:2px 0 0;font-size:18px}
+.dlist{max-height:560px;overflow:auto}
+.it{display:grid;grid-template-columns:4px 1fr;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);text-decoration:none}
+.it:hover{background:var(--surface-2)}
+.it .s{border-radius:2px}
+.it b{display:block;font-size:14px}
+.it .m{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
+.free{color:var(--t-nature);font-weight:700}
+.none{padding:32px 16px;color:var(--muted);text-align:center}
+
+.sec{margin-top:44px}
+.sec-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.sec-h h2{margin:0;font-family:var(--f-display);font-weight:400;font-size:26px}
+.sec-h small{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.cards{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.art{height:120px;position:relative;display:flex;align-items:flex-end;padding:10px 14px;color:#fff;background-size:cover;background-position:center}
+.art::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.45))}
+.art>*{position:relative}
+.art .tt{font-size:11px;font-weight:700;background:rgba(0,0,0,.3);border-radius:6px;padding:2px 8px}
+.art .dd{position:absolute;top:10px;right:12px;font-family:var(--f-display);font-size:22px;text-shadow:0 1px 4px rgba(0,0,0,.35)}
+.body{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.body h3{margin:0;font-size:16px}
+.body .m{font-size:12px;color:var(--muted)}
+.prog{height:5px;border-radius:9px;background:var(--surface-2);overflow:hidden;margin-top:4px}
+.prog i{display:block;height:100%;background:var(--lantern)}
+.foot{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);margin-top:auto;padding-top:8px}
+.foot .fee{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.foot a{color:var(--fg);font-weight:700;text-decoration:none;white-space:nowrap}
+.more{display:block;margin:16px auto 0;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 18px}
+
+.src{margin-top:44px;border:1px dashed var(--line);border-radius:14px;padding:18px 20px;color:var(--muted);font-size:13px}
+.src b{color:var(--fg)}
+footer{padding-block:36px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="bar"><span class="logo">주말<b>축제</b></span><span class="sp"></span><span class="pill" id="updated">불러오는 중…</span></div>
+    <h1>이번 주말, <span>어디로</span> 갈까?</h1>
+    <p>전국 지역 축제 일정을 날짜별로 모았어요. 날짜를 누르면 그날 열리는 축제를 볼 수 있어요.</p>
+    <div class="kpis">
+      <div class="kpi"><small>오늘 열리는 축제</small><b id="kToday">–<i>개</i></b></div>
+      <div class="kpi"><small>이번 주말 (<span id="wkLabel"></span>)</small><b id="kWeekend">–<i>개</i></b></div>
+      <div class="kpi"><small>무료 입장</small><b id="kFree">–<i>개</i></b></div>
+      <div class="kpi"><small>이번 주 시작</small><b id="kNew">–<i>개</i></b></div>
+    </div>
+  </div>
+</header>
+<div class="notice" id="notice" hidden><div class="wrap" id="noticeText"></div></div>
+
+<div class="filters">
+  <div class="wrap">
+    <div class="frow" id="themes"></div>
+    <div class="frow">
+      <select id="region" aria-label="지역"></select>
+      <label class="toggle"><input type="checkbox" id="freeOnly"> 무료만</label>
+      <label class="toggle" title="두 달 넘게 이어지는 상설 공연·전시도 함께 봐요"><input type="checkbox" id="longToo"> 장기 행사 포함</label>
+      <div class="search"><input id="q" type="search" placeholder="축제 이름·장소 검색" aria-label="축제 검색"></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="main">
+    <div class="box">
+      <div class="cal-h">
+        <h2 class="mono" id="mLabel"></h2>
+        <button class="nb" id="prev" type="button" aria-label="이전 달">‹</button>
+        <button class="nb" id="goToday" type="button">오늘</button>
+        <button class="nb" id="next" type="button" aria-label="다음 달">›</button>
+      </div>
+      <div class="cal" id="cal"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <aside class="box">
+      <div class="day-h"><small id="dSub"></small><h3 id="dTitle"></h3></div>
+      <div class="dlist" id="dList"></div>
+    </aside>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><h2>이번 주말 갈 만한 축제</h2><small id="wkSub"></small></div>
+    <div class="cards" id="cards"></div>
+    <button class="more" id="more" type="button" hidden>더 보기</button>
+  </section>
+
+  <section class="src">
+    <b>데이터 출처</b> · 한국관광공사 국문 관광정보 서비스(TourAPI). 매일 새벽 5시(한국 시간)에 자동으로 다시 받아와요.
+    테마는 축제 이름으로 자동 분류해서 일부 틀릴 수 있어요.
+  </section>
+  <footer>주말축제 · 일정은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
+</main>
+
+<script>
+const THEMES={all:["전체"],light:["빛·불꽃","var(--t-light)","#f2a20c","#c2410c"],winter:["겨울·눈","var(--t-winter)","#2f8fe0","#1e3a8a"],food:["먹거리","var(--t-food)","#e5484d","#9f1239"],culture:["문화·공연","var(--t-culture)","#8b5cf6","#4c1d95"],nature:["꽃·자연","var(--t-nature)","#1f9d6b","#14532d"]};
+const DAY=864e5, DOW="일월화수목금토", PAGE=12;
+const now=new Date(Date.now()+9*36e5);
+const TODAY=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()));
+const add=(d,n)=>new Date(d.getTime()+n*DAY);
+const iso=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(Date.UTC(y,m-1,d))};
+const md=d=>`${d.getUTCMonth()+1}.${d.getUTCDate()}`;
+const same=(a,b)=>a.getTime()===b.getTime();
+const on=(f,d)=>f.start<=d&&d<=f.end;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const wd=TODAY.getUTCDay(), SAT=wd===0?add(TODAY,-1):add(TODAY,6-wd), SUN=add(SAT,1);
+
+let F=[], heatMin=8;
+window.F_ALL=[];
+const S={theme:"all",region:"all",free:false,long:false,q:"",y:TODAY.getUTCFullYear(),m:TODAY.getUTCMonth(),sel:TODAY,shown:PAGE};
+const list=()=>{const q=S.q.trim();return F.filter(f=>(S.long||!f.long)&&(S.theme==="all"||f.theme===S.theme)&&(S.region==="all"||f.region===S.region)&&(!S.free||f.free===true)&&(!q||(f.name+f.place).includes(q)))};
+const feeHtml=f=>f.free===true?'<span class="free">무료</span>':f.fee?esc(f.fee):"요금 정보 없음";
+const detailUrl=f=>"https://search.naver.com/search.naver?query="+encodeURIComponent(f.name);
+
+function kpis(){
+  const set=(id,n)=>$(id).firstChild.nodeValue=n;
+  const F=window.F_ALL.filter(f=>!f.long); // 숫자는 상설 행사를 빼고 센다
+  set("kToday",F.filter(f=>on(f,TODAY)).length);
+  set("kWeekend",F.filter(f=>f.start<=SUN&&f.end>=SAT).length);
+  set("kFree",F.filter(f=>f.free===true&&f.end>=TODAY).length);
+  set("kNew",F.filter(f=>f.start>=TODAY&&f.start<=add(TODAY,6)).length);
+  $("wkLabel").textContent=`${md(SAT)}–${md(SUN)}`;
+  $("wkSub").textContent=`${md(SAT)}(토) – ${md(SUN)}(일) 기간에 열리는 축제`;
+}
+function filters(){
+  $("themes").innerHTML=Object.entries(THEMES).map(([k,v])=>`<button type="button" class="theme ${S.theme===k?"on":""}" data-th="${k}">${v[1]?`<i style="background:${v[1]}"></i>`:""}${v[0]}</button>`).join("");
+  const regs=[...new Set(F.map(f=>f.region))].sort((a,b)=>a.localeCompare(b,"ko"));
+  $("region").innerHTML=`<option value="all">전국</option>`+regs.map(r=>`<option ${S.region===r?"selected":""}>${esc(r)}</option>`).join("");
+  $("legend").innerHTML=Object.entries(THEMES).filter(([k])=>k!=="all").map(([,v])=>`<span><i style="background:${v[1]}"></i>${v[0]}</span>`).join("")+`<span><i style="background:var(--lantern);height:3px"></i>아래 선 = 축제가 특히 많은 날</span>`;
+}
+function calendar(){
+  const L=list(), first=new Date(Date.UTC(S.y,S.m,1)), last=new Date(Date.UTC(S.y,S.m+1,0));
+  $("mLabel").textContent=`${S.y}.${String(S.m+1).padStart(2,"0")}`;
+  const g0=add(first,-first.getUTCDay()), weeks=Math.ceil((first.getUTCDay()+last.getUTCDate())/7);
+  const days=[...Array(weeks*7)].map((_,i)=>{const d=add(g0,i);return {d,ev:L.filter(f=>on(f,d))}});
+  const counts=days.map(x=>x.ev.length).filter(Boolean).sort((a,b)=>a-b);
+  heatMin=Math.max(5,counts[Math.floor(counts.length*.8)]||5); // 이 달에서 상위 20% 정도인 날만 강조
+  let h=DOW.split("").map((x,i)=>`<div class="dow ${i===0?"su":i===6?"sa":""}">${x}</div>`).join("");
+  for(const {d,ev} of days){
+    const w=d.getUTCDay();
+    const cls=[d.getUTCMonth()!==S.m&&"out",same(d,TODAY)&&"today",same(d,S.sel)&&"sel",w===0&&"su",w===6&&"sa",(w===0||w===6)&&"wk"].filter(Boolean).join(" ");
+    const dots=ev.slice(0,8).map(f=>`<i style="background:${THEMES[f.theme][1]}"></i>`).join("");
+    h+=`<button type="button" class="cell ${cls}" data-d="${d.getTime()}" aria-label="${md(d)} 축제 ${ev.length}개"><span class="n">${d.getUTCDate()}</span><span class="dots">${dots}</span>${ev.length?`<span class="cnt">${ev.length}개</span>`:""}${ev.length>=heatMin?'<span class="heat"></span>':""}</button>`;
+  }
+  $("cal").innerHTML=h;
+}
+function dayPanel(){
+  const d=S.sel, L=list().filter(f=>on(f,d)).sort((a,b)=>a.end-b.end), diff=Math.round((d-TODAY)/DAY);
+  $("dSub").textContent=diff===0?"오늘":diff>0?`${diff}일 뒤`:`${-diff}일 전`;
+  $("dTitle").textContent=`${d.getUTCMonth()+1}월 ${d.getUTCDate()}일 (${DOW[d.getUTCDay()]}) · ${L.length}개`;
+  $("dList").innerHTML=L.length?L.map(f=>{
+    const tag=same(f.end,d)?"<span>· 마지막 날</span>":same(f.start,d)?"<span>· 첫날</span>":"";
+    return `<a class="it" href="${detailUrl(f)}" target="_blank" rel="noopener"><span class="s" style="background:${THEMES[f.theme][1]}"></span><span><b>${esc(f.name)}</b><span class="m"><span>${esc(f.place||f.region)}</span><span class="mono">${md(f.start)}–${md(f.end)}</span>${f.free===true?'<span class="free">무료</span>':""}${tag}</span></span></a>`}).join(""):`<div class="none">이 날은 조건에 맞는 축제가 없어요.<br>필터를 바꾸거나 다른 날을 눌러 보세요.</div>`;
+}
+function cards(){
+  const L=list().filter(f=>f.start<=SUN&&f.end>=SAT).sort((a,b)=>((b.free===true)-(a.free===true))||(a.end-b.end));
+  $("cards").innerHTML=L.length?L.slice(0,S.shown).map(f=>{
+    const th=THEMES[f.theme], total=Math.round((f.end-f.start)/DAY)+1, done=Math.max(0,Math.min(total,Math.round((TODAY-f.start)/DAY)+1));
+    const toStart=Math.round((f.start-TODAY)/DAY), toEnd=Math.round((f.end-TODAY)/DAY);
+    const dd=toStart>0?`D-${toStart}`:toEnd===0?"오늘 끝":`${toEnd}일 남음`;
+    const grad=`linear-gradient(135deg,${th[2]},${th[3]})`; // 사진을 못 불러오면 테마 색이 보이도록 아래에 깔아 둠
+    const bg=`background-image:${f.image?`url('${esc(f.image)}'),`:""}${grad}`;
+    return `<article class="card"><div class="art" style="${bg}"><span class="tt">${th[0]}</span><span class="dd">${dd}</span></div>
+      <div class="body"><h3>${esc(f.name)}</h3><div class="m">${esc(f.place||f.region)}</div>
+      <div class="m mono">${md(f.start)} – ${md(f.end)} · ${total}일간</div>
+      <div class="prog" title="진행률"><i style="width:${Math.round(done/total*100)}%"></i></div>
+      <div class="foot"><span class="fee" title="${esc(f.fee)}">${feeHtml(f)}</span><a href="${detailUrl(f)}" target="_blank" rel="noopener">자세히 →</a></div></div></article>`}).join(""):`<div class="none box">이번 주말엔 조건에 맞는 축제가 없어요.</div>`;
+  $("more").hidden=L.length<=S.shown;
+  $("more").textContent=`더 보기 (${L.length-S.shown}개 남음)`;
+}
+function render(){filters();calendar();dayPanel();cards()}
+
+document.addEventListener("click",e=>{
+  const th=e.target.closest("[data-th]"); if(th){S.theme=th.dataset.th;S.shown=PAGE;render();return}
+  const c=e.target.closest("[data-d]"); if(c){S.sel=new Date(+c.dataset.d);if(S.sel.getUTCMonth()!==S.m){S.y=S.sel.getUTCFullYear();S.m=S.sel.getUTCMonth()}calendar();dayPanel()}
+});
+$("region").onchange=e=>{S.region=e.target.value;S.shown=PAGE;render()};
+$("freeOnly").onchange=e=>{S.free=e.target.checked;S.shown=PAGE;render()};
+$("longToo").onchange=e=>{S.long=e.target.checked;S.shown=PAGE;render()};
+$("q").oninput=e=>{S.q=e.target.value;S.shown=PAGE;calendar();dayPanel();cards()};
+$("prev").onclick=()=>{S.m--;if(S.m<0){S.m=11;S.y--}calendar()};
+$("next").onclick=()=>{S.m++;if(S.m>11){S.m=0;S.y++}calendar()};
+$("goToday").onclick=()=>{S.sel=TODAY;S.y=TODAY.getUTCFullYear();S.m=TODAY.getUTCMonth();calendar();dayPanel()};
+$("more").onclick=()=>{S.shown+=PAGE;cards()};
+
+async function load(){
+  try{
+    const r=await fetch("data/festivals.json",{cache:"no-cache"});
+    if(!r.ok) throw new Error(r.status);
+    const data=await r.json();
+    F=data.items.map(f=>({...f,start:iso(f.start),end:iso(f.end),theme:THEMES[f.theme]?f.theme:"culture"}));
+    window.F_ALL=F;
+    const t=new Date(data.updatedAt);
+    $("updated").textContent=`${t.getMonth()+1}월 ${t.getDate()}일 ${String(t.getHours()).padStart(2,"0")}:${String(t.getMinutes()).padStart(2,"0")} 갱신 · ${F.length}개`;
+    if(data.source==="sample"){ $("noticeText").textContent="지금은 테스트용 예시 데이터예요. 인증키를 등록하면 실제 축제 일정으로 바뀌어요."; $("notice").hidden=false; }
+  }catch(err){
+    $("updated").textContent="데이터를 불러오지 못했어요";
+    $("noticeText").textContent="축제 데이터 파일(data/festivals.json)을 읽지 못했어요. 파일을 직접 열었다면 README의 '내 컴퓨터에서 미리 보기'를 따라 해 주세요.";
+    $("notice").hidden=false;
+  }
+  kpis();render();
+}
+
+(function sky(){
+  const c=$("sky"),x=c.getContext("2d");let w,h,pts=[];
+  const cols=["#ff6b4a","#f2a20c","#ffd27a","#8fb8ff","#ffffff"], dpr=devicePixelRatio||1;
+  function size(){w=c.width=c.offsetWidth*dpr;h=c.height=c.offsetHeight*dpr;pts=[];
+    [[.82,.35,70],[.68,.18,46],[.93,.7,40]].forEach(([bx,by,r])=>{for(let i=0;i<54;i++){const a=i/54*Math.PI*2,k=.45+Math.random()*.55;pts.push({x:bx*w+Math.cos(a)*r*k*dpr,y:by*h+Math.sin(a)*r*k*dpr,r:(1+Math.random()*1.6)*dpr,c:cols[i%cols.length],p:Math.random()*6})}});
+    for(let i=0;i<60;i++)pts.push({x:Math.random()*w,y:Math.random()*h,r:.7*dpr,c:"#ffffff",p:Math.random()*6});}
+  const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function draw(tm){x.clearRect(0,0,w,h);pts.forEach(p=>{x.globalAlpha=still?.6:.35+.45*Math.abs(Math.sin(tm/900+p.p));x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});if(!still)requestAnimationFrame(draw)}
+  size();addEventListener("resize",size);draw(0);
+})();
+
+load();
+</script>
+</body>
+</html>
