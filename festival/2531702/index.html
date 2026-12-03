@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#9a3412}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/겨울공주 군밤축제" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/겨울공주 군밤축제,36.4702455198,127.1275388557" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/겨울공주 군밤축제,36.4702455198,127.1275388557" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>공주시의 대표 특산품인 공주알밤을 활용한 중부권 대표 겨울축제 ‘겨울공주 군밤축제’가 ‘불타는 밤, 달콤한 공주’를 주제로 2027년 1월 20일(수)부터 24일(일)까지 5일간 금강신관공원 및 미르섬에서 개최된다. 대표 프로그램으로는 지름 2m의 대형 화로에서 알밤뜰망을 이용해 품질 좋은 공주알밤을 직접 구워 먹는 ‘대형화로체험’, 공주에서 생산된 지역 농·축산물을 그릴에 구워 맛볼 수 있는 ‘공주 군밤 그릴존’, 눈썰매와 회전썰매 등 다양한 눈놀이를 즐길 수 있는 ‘겨울공주 눈꽃왕국’ 등 다채로운 볼거리와 즐길 거리가 마련되어 있다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>1. 체험 프로그램</span></dd></div><div><dt>·</dt><dd><span>대형화로체험, 공주군밤 그릴존, 겨울공주눈꽃왕국, 알밤과 놀아밤 !, 추억의 오락실 등</span></dd></div><div><dt>·</dt><dd><span>2. 이벤트 프로그램</span></dd></div><div><dt>·</dt><dd><span>군밤장수를 찾아라 !, 불타는 군밤타임, 인생세컷 ? 군밤세컷 !</span></dd></div><div><dt>·</dt><dd><span>3. 공연 프로그램</span></dd></div><div><dt>·</dt><dd><span>주무대 공연, 지역예술인 공연</span></dd></div><div><dt>·</dt><dd><span>4. 판매 및 홍보 프로그램</span></dd></div><div><dt>·</dt><dd><span>공주 알밤·가공식품·한우, 먹거리 장터, 푸드트럭, 농·특산품, 공주시굿즈홍보관</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>체험 프로그램</h3><div class="chips"><span>대형화로체험</span><span>공주군밤 그릴존</span><span>겨울공주눈꽃왕국</span><span>알밤과 놀아밤 !</span><span>추억의 오락실 등</span></div></div><div class="pgroup"><h3>이벤트 프로그램</h3><div class="chips"><span>군밤장수를 찾아라 !</span><span>불타는 군밤타임</span><span>인생세컷 ? 군밤세컷 !</span></div></div><div class="pgroup"><h3>공연 프로그램</h3><ul class="plist"><li>주무대 공연, 지역예술인 공연</li></ul></div><div class="pgroup"><h3>판매 및 홍보 프로그램</h3><div class="chips"><span>공주 알밤·가공식품·한우</span><span>먹거리 장터</span><span>푸드트럭</span><span>농·특산품</span><span>공주시굿즈홍보관</span></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/75/4180575_image2_1.jpg" alt="2027 겨울공주 군밤축제 포스터.jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/78/4180578_image2_1.jpg" alt="2027 겨울공주 군밤축제 (3).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/79/4180579_image2_1.jpg" alt="2027 겨울공주 군밤축제 (4).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/80/4180580_image2_1.jpg" alt="2027 겨울공주 군밤축제 (5).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/76/4180576_image2_1.jpg" alt="2027 겨울공주 군밤축제 (1).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/1139979/"><b>논산양촌곶감축제</b><span>충남 · 12.11~12.13</span></a><a href="/festival/3067459/"><b>대천겨울바다사랑축제</b><span>충남 · 12.24~12.27</span></a><a href="/festival/3302537/"><b>상주곶감축제</b><span>경북 · 01.22~01.24</span></a><a href="/festival/650690/"><b>영동곶감축제</b><span>충북 · 01.22~01.24</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#1e4f8a}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/울산 성남동 눈꽃축제" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/울산 성남동 눈꽃축제,35.5535380301,129.3173082015" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/울산 성남동 눈꽃축제,35.5535380301,129.3173082015" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>성남동 눈꽃축제는 눈을 보기 어려운 울산 원도심에서 겨울 분위기를 즐길 수 있도록 기획된 도심형 겨울 축제이다. 2006년에 시작해 2026년 제20회를 맞이하며, 청춘문화기획단이 주최·주관하고 울산 중구가 후원한다. 축제는 2026년 12월 24일부터 12월 27일까지 울산 중구 성남동 젊음의거리 일원에서 무료로 운영된다. 행사 기간 동안 젊음의거리를 중심으로 인공눈 연출과 트리숲이 조성되며, 눈사람 체험장과 포토존, 크리스마스 합창대회, 무대공연, 퍼레이드, 윈터 버블쇼 등 다양한 프로그램이 진행된다. 또한 먹거리마켓과 프리마켓이 함께 운영되어 방문객에게 볼거리와 즐길 거리를 제공한다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>1. 메인프로그램</span></dd></div><div><dt>·</dt><dd><span>개막식</span></dd></div><div><dt>·</dt><dd><span>퍼레이드</span></dd></div><div><dt>·</dt><dd><span>윈터버블쇼</span></dd></div><div><dt>·</dt><dd><span>눈꽃연출</span></dd></div><div><dt>·</dt><dd><span>트리숲</span></dd></div><div><dt>·</dt><dd><span>2. 부대프로그램</span></dd></div><div><dt>·</dt><dd><span>눈사람체험</span></dd></div><div><dt>·</dt><dd><span>크리스마스합창대회</span></dd></div><div><dt>·</dt><dd><span>무대공연</span></dd></div><div><dt>·</dt><dd><span>거리공연</span></dd></div><div><dt>·</dt><dd><span>마술공연</span></dd></div><div><dt>·</dt><dd><span>포토존</span></dd></div><div><dt>·</dt><dd><span>3. 소비자 참여 프로그램</span></dd></div><div><dt>·</dt><dd><span>먹거리마켓</span></dd></div><div><dt>·</dt><dd><span>4. 기타 내용</span></dd></div><div><dt>·</dt><dd><span>프리마켓</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>메인프로그램</h3><div class="chips"><span>개막식</span><span>퍼레이드</span><span>윈터버블쇼</span><span>눈꽃연출</span><span>트리숲</span></div></div><div class="pgroup"><h3>부대프로그램</h3><div class="chips"><span>눈사람체험</span><span>크리스마스합창대회</span><span>무대공연</span><span>거리공연</span><span>마술공연</span><span>포토존</span></div></div><div class="pgroup"><h3>소비자 참여 프로그램</h3><ul class="plist"><li>먹거리마켓</li></ul></div><div class="pgroup"><h3>기타 내용</h3><ul class="plist"><li>프리마켓</li></ul></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/61/3586261_image2_1.jpg" alt="2025 울산 성남동 눈꽃축제 3" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/80/4168480_image2_1.jpg" alt="2026 울산 성남동 눈꽃축제 포스터.jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/63/3586263_image2_1.jpg" alt="2025 울산 성남동 눈꽃축제 5" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3578130/"><b>울산 크리스마스 마켓</b><span>울산 · 11.27~12.26</span></a><a href="/festival/141375/"><b>간절곶 해맞이</b><span>울산 · 12.31~01.01</span></a><a href="/festival/3576410/"><b>광복로 겨울빛 트리축제</b><span>부산 · 12.04~01.31</span></a><a href="/festival/2930662/"><b>부안 설(雪)숭어축제</b><span>전북 · 12.11~12.12</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

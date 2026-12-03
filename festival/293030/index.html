@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4c1d95}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’,37.0317706868448,127.310126633916" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’,37.0317706868448,127.310126633916" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>안성 남사당바우덕이 풍물단 상설공연은 2003년부터 진행한 안성시의 대표 문화콘텐츠이다.</p><p>안성시를 대표하는 안성시립 남사당 바우덕이 풍물단의 2026년 상설공연 &#x27;곰뱅이텄다&#x27;는 &#x27;장터의 신명, 경복궁을 들썩이다!&#x27;라는 부제 아래 남사당 놀이의 정수인 6마당을 현대적인 감각으로 재구성하여 선보이는 공연이다. 공연은 매주 토요일과 일요일 오후 2시에 안성 남사당 공연장에서 약 90분간 진행된다. 태평소와 꽹가리 등이 어우러지는 활기찬 풍물과 3m 높이의 줄 위에서 아슬아슬한 기예와 재담을 나누는 어름(줄타기), 대접을 돌리는 버나, 땅재주를 부리는 살판 등 다채로운 볼거리가 가득하다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>풍물단 공연</span></dd></div><div><dt>·</dt><dd><span>안성 남사당놀이 6마당(풍물, 어름, 버나, 살판, 덧뵈기, 덜미)</span></dd></div><div><dt>·</dt><dd><span>▸(풍  물) 태평소, 꽹과리, 징, 장구, 북, 소고 등의 악기로 경쾌한 장단과 몸놀림으로 구성</span></dd></div><div><dt>·</dt><dd><span>▸(어  름) 높이3m. 길이 10m  줄에서 화려한 기예와 재담으로 이뤄진 해학 가득한 놀이</span></dd></div><div><dt>·</dt><dd><span>▸(버  나) 쳇바퀴나 대접 등을 앵두나무 막대기, 담뱃대 등으로 돌리는 재주</span></dd></div><div><dt>·</dt><dd><span>▸(살  판) 신체를 활용한 덤블링과 유사한 곡예</span></dd></div><div><dt>·</dt><dd><span>▸(덧뵈기) 탈을 쓰고 덧본다는 뜻에서 유래된 탈놀이</span></dd></div><div><dt>·</dt><dd><span>▸(덜  미) 나무를 깍아만든 인형의 목덜미를 잡고 논다하여 붙여진 이름으로 우리나라 전통 인형극</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">풍물단 공연</div></div><ul class="plist"><li>안성 남사당놀이 6마당(풍물, 어름, 버나, 살판, 덧뵈기, 덜미)</li></ul><div class="kv"><span class="k">풍 물</span><div class="v"><div class="chips"><span>태평소</span><span>꽹과리</span><span>징</span><span>장구</span><span>북</span><span>소고 등의 악기로 경쾌한 장단과 몸놀림으로 구성</span></div></div></div><div class="kv"><span class="k">어 름</span><div class="v">높이3m. 길이 10m  줄에서 화려한 기예와 재담으로 이뤄진 해학 가득한 놀이</div></div><div class="kv"><span class="k">버 나</span><div class="v">쳇바퀴나 대접 등을 앵두나무 막대기, 담뱃대 등으로 돌리는 재주</div></div><div class="kv"><span class="k">살 판</span><div class="v">신체를 활용한 덤블링과 유사한 곡예</div></div><div class="kv"><span class="k">덧뵈기</span><div class="v">탈을 쓰고 덧본다는 뜻에서 유래된 탈놀이</div></div><div class="kv"><span class="k">덜 미</span><div class="v">나무를 깍아만든 인형의 목덜미를 잡고 논다하여 붙여진 이름으로 우리나라 전통 인형극</div></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/31/4039531_image2_1.jpg" alt="2026 안성 남사당바우덕이 풍물단 상설 공연 &#x27;곰뱅이텄다&#x27;_(3).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/30/4039530_image2_1.jpg" alt="2026 안성 남사당바우덕이 풍물단 상설 공연 &#x27;곰뱅이텄다&#x27;_(2).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/29/4039529_image2_1.jpeg" alt="2026 안성 남사당바우덕이 풍물단 상설 공연 &#x27;곰뱅이텄다&#x27;_(1).jpeg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3352452/"><b>코믹월드 WINTER 2026</b><span>경기 · 12.12~12.13</span></a><a href="/festival/4076709/"><b>문구전 2026 겨울</b><span>경기 · 12.19~12.20</span></a><a href="/festival/2802702/"><b>포천백운계곡 동장군축제</b><span>경기 · 12.24~02.09</span></a><a href="/festival/3049823/"><b>제4회 겨울엔 양평</b><span>경기 · 12.31~12.31</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

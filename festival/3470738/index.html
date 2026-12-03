@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#2e3592}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 런트립 남해! FALL &amp; FUN" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 런트립 남해! FALL &amp; FUN,34.8042619080,128.0312711393" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 런트립 남해! FALL &amp; FUN,34.8042619080,128.0312711393" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>정원의 섬, 남해에서 펼쳐지는 가을빛 레이스. 「2026 런트립 남해! FALL &amp; FUN」은 내산 단풍길을 배경으로 펼쳐지는 관광형 마라톤이다. 남해의 가을을 만끽할 수 있는 10㎞ 비경쟁 마라톤과 함께 다양한 체험과 전시를 즐길 수 있다. 참가자를 대상으로 한 남해군 주요 관광지 무료 입장, 숙박 할인권 제공 등 혜택을 제공한다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>마라톤(내산단풍길을 배경으로 한 10㎞ 비경쟁코스)</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>체험프로그램(타투스티커·파크골프체험 등) / 독일마을 플리마켓 연계행사 / 공연프로그램(DJ퍼포먼스·난타공연) / 이벤트(경품·참여형이벤트) / 푸드트럭 운영 등</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">마라톤(내산단풍길을 배경으로 한 10㎞ 비경쟁코스)</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>체험프로그램(타투스티커·파크골프체험 등)</span><span>독일마을 플리마켓 연계행사</span><span>공연프로그램(DJ퍼포먼스·난타공연)</span><span>이벤트(경품·참여형이벤트)</span><span>푸드트럭 운영 등</span></div></div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4108260/"><b>2026 HUG RUN 허그런</b><span>서울 · 12.05~12.05</span></a><a href="/festival/4095478/"><b>부산브릿지마라톤</b><span>부산 · 12.06~12.06</span></a><a href="/festival/3420072/"><b>2027 선양 맨몸마라톤</b><span>대전 · 01.01~01.01</span></a><a href="/festival/1882134/"><b>철원 한탄강 얼음트레킹 축제</b><span>강원 · 01.16~02.14</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

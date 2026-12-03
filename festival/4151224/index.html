@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#5b4523}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/역사랑께 배우랑께" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/역사랑께 배우랑께,35.8165952746,127.1458864053" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/역사랑께 배우랑께,35.8165952746,127.1458864053" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>「역사랑께 배우랑께」는 조선시대 전라관찰사 서유구가 전라감영에서의 업무와 일상을 기록한 『완영일록』을 소재로, 전주의 역사문화유산을 가족과 함께 탐방하고 체험하는 참여형 역사문화 프로그램이다. 전라감영을 비롯해 호남권역 예담고, 완판본문화관, 전동성당, 풍남문 등 주요 역사문화 공간을 방문하여 전문 해설과 함께 역사적 배경을 살펴보고, 유물 관람 및 발굴 체험, 목판 인쇄 체험, 판소리 공연 관람 등을 통해 전주의 역사와 문화를 다채롭게 경험한다. 또한 탐방 장소별 기념사진과 역사적 이야기, 소감을 기록하여 가족만의 『오늘의 완영일록』을 완성함으로써 과거의 역사 기록을 오늘날의 특별한 추억으로 이어가고, 가족이 함께 지역 역사문화유산의 가치를 공유하는 계기를 마련하고자 한다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>전주 역사문화 투어</span></dd></div><div><dt>·</dt><dd><span>부대 행사 및 프로그램</span></dd></div><div><dt>·</dt><dd><span>전시(완판본·역사 유물 등 전시 관람) / 해설(전라감영 등 전주 역사 해설) / 탐방(전주 주요 역사문화유산 탐방) / 공연 (연극·판소리 공연 관람) / 체험(유물 발굴·목판 인쇄·조선 직업 체험) / 놀이(주판·고누·활쏘기 등 전통 놀이)</span></dd></div><div><dt>·</dt><dd><span>[참가자 모집]</span></dd></div><div><dt>·</dt><dd><span>2026년 11월 19일(목) 17시까지</span></dd></div><div><dt>·</dt><dd><span>문화예술공작소 SNS 신청</span></dd></div><div><dt>참가비</dt><dd><span>무료</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">전주 역사문화 투어</div></div><ul class="plist"><li>부대 행사 및 프로그램</li><li>전시(완판본·역사 유물 등 전시 관람) / 해설(전라감영 등 전주 역사 해설) / 탐방(전주 주요 역사문화유산 탐방) / 공연 (연극·판소리 공연 관람) / 체험(유물 발굴·목판 인쇄·조선 직업 체험) / 놀이(주판·고누·활쏘기 등 전통 놀이)</li></ul></div><div class="pgroup"><h3>참가자 모집</h3><ul class="plist"><li>2026년 11월 19일(목) 17시까지</li><li>문화예술공작소 SNS 신청</li></ul><div class="kv"><span class="k">참가비</span><div class="v">무료</div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/2828029/"><b>제9회 전주가족영화제</b><span>전북 · 12.04~12.05</span></a><a href="/festival/2930662/"><b>부안 설(雪)숭어축제</b><span>전북 · 12.11~12.12</span></a><a href="/festival/4178087/"><b>제3회 익산 크리스마스 마켓</b><span>전북 · 12.18~12.25</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

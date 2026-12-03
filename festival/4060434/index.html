@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4c1d95}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/국악공연 진연" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/국악공연 진연,37.5728652641047,126.985653181823" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/국악공연 진연,37.5728652641047,126.985653181823" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>국악공연 진연은 대한민국 전통예술의 다채로움을 한 무대에서 경험할 수 있는 공연이다. 한옥 컨셉의 아늑한 공연장에서 연주를 감상하고 예술가와 같이 대화할 수 있다는 특징이 있다. 한국음악, K-pop, 클래식, 세계민요까지 전통악기로 연주되는 다양한 장르의 음악들을 감상하게 된다. 한국의 문화를 비롯해 연주, 소리, 악기 체험까지 결합된 올인원 전통예술 공연이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>1부 길제</dt><dd><span>공연에 와주신 분들께 정화수를 올리고 이들의 평안한 행복을 정성스레 기원한다.</span></dd></div><div><dt>2부 진연</dt><dd><span>궁중에서 귀한 손님들에게 선보였던 전통공연과 임금에게 올렸던 정악과 악기의 테크닉이 돋보이는 산조를 감상한다.</span></dd></div><div><dt>3부 화합</dt><dd><span>대한민국의 전통악기로 다양한 나라의 음악을 연주하며 예술로 관객과 연주자가 하나되는 시간이다.</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><ul class="plist"><li>1부 길제 : 공연에 와주신 분들께 정화수를 올리고 이들의 평안한 행복을 정성스레 기원한다.</li><li>2부 진연 : 궁중에서 귀한 손님들에게 선보였던 전통공연과 임금에게 올렸던 정악과 악기의 테크닉이 돋보이는 산조를 감상한다.</li><li>3부 화합 : 대한민국의 전통악기로 다양한 나라의 음악을 연주하며 예술로 관객과 연주자가 하나되는 시간이다.</li></ul></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/36/4060436_image2_1.png" alt="2026 국악공연 진연 포스터.png" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/39/4060439_image2_1.jpg" alt="2026 국악공연 진연 (3).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/40/4060440_image2_1.jpg" alt="2026 국악공연 진연 (4).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/41/4060441_image2_1.jpg" alt="2026 국악공연 진연 (5).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/38/4060438_image2_1.jpg" alt="2026 국악공연 진연 (2).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/72/4060472_image2_1.jpg" alt="2026 국악공연 진연 (8).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/73/4060473_image2_1.jpg" alt="2026 국악공연 진연 (9).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/71/4060471_image2_1.jpg" alt="2026 국악공연 진연 (7).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/4115275/"><b>쿼드, 연극의 질문들：〈화염〉</b><span>서울 · 11.14~12.06</span></a><a href="/festival/4108260/"><b>2026 HUG RUN 허그런</b><span>서울 · 12.05~12.05</span></a><a href="/festival/4178037/"><b>서울한국춤페스티벌</b><span>서울 · 12.07~12.08</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

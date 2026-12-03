@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4a5068}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/제주 반려동물 문화산업 한마당" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/제주 반려동물 문화산업 한마당,33.4950628705,126.5187972389" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/제주 반려동물 문화산업 한마당,33.4950628705,126.5187972389" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>2026 제주 반려동물 문화산업 한마당에서는 기존에 진행하던 제주 반려동물 문화축제와 제주펫페어가 동시에 개최된다. &#x27;&#x27;2026 제주 반려동물 문화축제&#x27;&#x27;는 올바른 반려동물 문화 정착으로 사람과 동물이 행복한 제주를 위한 축제이다. 펫티켓 교육, 성숙한 반려동물 문화 홍보 캠페인부터 각종 반려동물 관련 체험 프로그램까지 반려인과 일반인을 포함한 모든 사람이 함께 즐길 수 있는 다양한 프로그램이 진행될 예정이며 &#x27;&#x27;2026 제주펫페어&#x27;&#x27; 는 약 70여 개의 반려동물 산업 관련 업체가 참여하여 펫푸드, 펫용품, 펫서비스 등 다양한 전시 품목을 선보일 예정이며, 다양한 이벤트가 진행 될 예정이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>10월 6일 윤영민 교수 강연</span></dd></div><div><dt>·</dt><dd><span>10월 7일 윤홍준 수의사 강연</span></dd></div><div><dt>·</dt><dd><span>10월 8일 강형욱 훈련사 강연</span></dd></div><div><dt>·</dt><dd><span>반려동물과 함께 멍때리기 대회</span></dd></div><div><dt>·</dt><dd><span>유기견과 함께하는 나눔행사</span></dd></div><div><dt>·</dt><dd><span>미로 대탈출</span></dd></div><div><dt>·</dt><dd><span>어질리티</span></dd></div><div><dt>·</dt><dd><span>인생네컷</span></dd></div><div><dt>·</dt><dd><span>셀프미용 배우기</span></dd></div><div><dt>·</dt><dd><span>캐리커처</span></dd></div><div><dt>·</dt><dd><span>제주대학교 아로타 체험 프로그램</span></dd></div><div><dt>·</dt><dd><span>컬러워크</span></dd></div><div><dt>·</dt><dd><span>제주펫페어</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="chips"><span>10월 6일 윤영민 교수 강연</span><span>10월 7일 윤홍준 수의사 강연</span><span>10월 8일 강형욱 훈련사 강연</span><span>반려동물과 함께 멍때리기 대회</span><span>유기견과 함께하는 나눔행사</span><span>미로 대탈출</span><span>어질리티</span><span>인생네컷</span><span>셀프미용 배우기</span><span>캐리커처</span><span>제주대학교 아로타 체험 프로그램</span><span>컬러워크</span><span>제주펫페어</span></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/12/4132212_image2_1.jpg" alt="2026 제주 반려동물 문화산업 한마당 포스터.jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/14/4132214_image2_1.png" alt="2026 제주 반려동물 문화산업 한마당 (2).png" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/15/4132215_image2_1.png" alt="2026 제주 반려동물 문화산업 한마당 (3).png" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/16/4132216_image2_1.png" alt="2026 제주 반려동물 문화산업 한마당 (4).png" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/2828431/"><b>한강페스티벌</b><span>서울 · 12.19~12.27</span></a><a href="/festival/2802077/"><b>2026 과학영재교육 페스티벌</b><span>서울 · 12.23~12.23</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

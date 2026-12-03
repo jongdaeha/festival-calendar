@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#2e3592}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/달밤에체조 부산 챌린지" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/달밤에체조 부산 챌린지,35.1655426683,129.0558397915" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/달밤에체조 부산 챌린지,35.1655426683,129.0558397915" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>달밤에체조 부산 챌린지는 운동에 익숙하지 않거나 평소 운동에 관심이 적은 시민도 쉽고 즐겁게 생활체육 활동에 참여할 수 있도록 유도하여 시민의 생활체육 참여 확대와 건강증진, 활기찬 야간 여가문화 조성을 목적으로 하는 부산 특화형 생활체육 프로그램이다. 부산광역시가 주최·주관하여 운영하는 행사로, 부산을 대표하는 공원과 친수공간 등 야외공간을 활용하여 가을밤 달빛 아래 매주 정기적으로 생활체육을 즐길 수 있도록 구성한 시민 참여형 행사이다.</p><p>메인 프로그램은 유명 운동 인플루언서가 직접 지도하는 체조, 요가, 서킷트레이닝, 줌바, 어린이 운동 등 다양한 생활체육 프로그램으로 구성되는 행사이다. 이와 함께 태권도, 줄넘기, 복싱, 치어리딩 등 생활체육 공연과 마술, 코미디, 버스킹, 콘서트 등 문화공연을 운영하는 행사이다. 시민체력장, 체력왕선발대회, 타바타·스피닝 챌린지, 랜덤플레이 댄스 챌린지 등 시민이 직접 참여하고 즐길 수 있는 참여 이벤트도 함께 운영하는 축제형 행사이다.</p><p>행사장에는 양궁, 농구, 볼링, 골프 등 생활체육 체험과 체력측정, 운동처방, 테이핑, 통증케어 등 건강 관련 체험부스를 운영하며, 가족 단위 참가자가 함께 참여할 수 있는 다양한 체험 프로그램도 마련되는 행사이다. 생활체육 프로그램에 공연, 참여이벤트, 가족 체험 콘텐츠를 결합하여 운동에 대한 시민의 진입장벽을 낮추고 일상 속 생활체육 참여기회를 확대하는 것을 목적으로 하는 시민참여형 생활체육 축제이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>매주 토요일 운동 인플루언서와 함께하는 생활체육 프로그램 운영(체조/요가/줌바 등)</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>다양한 체육공연(태권도·줄넘기·복싱·치어리딩 등) / 문화공연(마술·코미디·버스킹·콘서트 등) / 시민체력장 / 체력왕선발대회 / 랜덤플레이댄스 챌린지 / 가족단위 체험부스 / 생활체육 및 건강체험부스 운영 등</span></dd></div><div><dt>·</dt><dd><span>1. 부산시민공원 - 09.19.(토), 09.26.(토), 10.3.(토)</span></dd></div><div><dt>·</dt><dd><span>2. 북항친수공원 - 10.17.(토), 10.24.(토)</span></dd></div><div><dt>·</dt><dd><span>3. 화명생태공원 - 10.31.(토), 11.7.(토)</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">매주 토요일 운동 인플루언서와 함께하는 생활체육 프로그램 운영(체조/요가/줌바 등)</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>다양한 체육공연(태권도·줄넘기·복싱·치어리딩 등)</span><span>문화공연(마술·코미디·버스킹·콘서트 등)</span><span>시민체력장</span><span>체력왕선발대회</span><span>랜덤플레이댄스 챌린지</span><span>가족단위 체험부스</span><span>생활체육 및 건강체험부스 운영 등</span></div></div></div></div><h3 class="psub">부산시민공원 - 09.19.(토), 09.26.(토), 10.3.(토)</h3><h3 class="psub">북항친수공원 - 10.17.(토), 10.24.(토)</h3><h3 class="psub">화명생태공원 - 10.31.(토), 11.7.(토)</h3></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/25/4109325_image2_1.jpg" alt="2026 달밤에체조 부산 챌린지 (1).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/26/4109326_image2_1.jpg" alt="2026 달밤에체조 부산 챌린지 (2).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/27/4109327_image2_1.jpg" alt="2026 달밤에체조 부산 챌린지 (3).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/28/4109328_image2_1.jpg" alt="2026 달밤에체조 부산 챌린지 (4).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/18/4109318_image2_1.jpg" alt="2026 달밤에체조 부산 챌린지 (5).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/19/4109319_image2_1.jpg" alt="2026 달밤에체조 부산 챌린지 (6).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/20/4109320_image2_1.jpg" alt="2026 달밤에체조 부산 챌린지 (7).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/21/4109321_image2_1.jpg" alt="2026 달밤에체조 부산 챌린지 (8).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3437916/"><b>크리스마스 빌리지 부산 2026</b><span>부산 · 11.26~12.25</span></a><a href="/festival/2048902/"><b>해운대 빛축제</b><span>부산 · 11.28~01.10</span></a><a href="/festival/3576410/"><b>광복로 겨울빛 트리축제</b><span>부산 · 12.04~01.31</span></a><a href="/festival/4095478/"><b>부산브릿지마라톤</b><span>부산 · 12.06~12.06</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

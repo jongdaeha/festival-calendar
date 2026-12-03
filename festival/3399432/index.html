@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#115e67}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 제5회 제주비엔날레 허끄곡 모닥치곡 이야홍 : 변용의 기술" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 제5회 제주비엔날레 허끄곡 모닥치곡 이야홍 : 변용의 기술,33.4525500193,126.4896860910" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 제5회 제주비엔날레 허끄곡 모닥치곡 이야홍 : 변용의 기술,33.4525500193,126.4896860910" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>유라시아판의 화산섬 제주에서 꽃 핀 문명은 바다로부터 흘러들었을 뿐만 아니라 북방 육지 문영으로부터 도래하였다. 온갖 요소들이 흩어져 제주로 모여 들고 한데 섞여 변용되며 오늘의 제주라는 생태와 지리, 그리고 삶의 모양을 만들었다. 올 해로 10년 째로 접어든 제5회 제주비엔날레는 북방문명과 만나 흩어지고(허끄다), 모이고(모닥치다), 변용(이야홍)되어 제주의 역독적 과정에 주목한다. 이를 위해 비엔날레에서는 육지에서 흘러들어 제주의 또 다른 토착 민요가 된 이야홍 타령의 후렴구 &#x27;이야홍(Iyahong)&#x27;을 주제어이자 핵심 개념으로 삼는다. 기후와 섭생의 원리가 깃든 제주를 통해, 제주비엔날레는 사물과 자연, 인간의 삶과 신성(神性)이 함께 빚어온 생존의 방식과 그 미학을 제시하고자 한다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>전시 프로그램</span></dd></div><div><dt>·</dt><dd><span>1. 추사의 견지에서(제주도립미술관)</span></dd></div><div><dt>·</dt><dd><span>추사 김정희의 미학을 제주 조형성 측면에서 재해석하고, 현실 정치와 역사적 폭력의 유배 조건을 동시대적 시선으로 확장한 전시</span></dd></div><div><dt>·</dt><dd><span>2. 검으나 돌은 구르고 굴러(제주돌문화공원 오백장군갤러리)</span></dd></div><div><dt>·</dt><dd><span>제주의 현무암과 돌문화를 통해 자연과 인간, 북방 문명의 교차를 탐구하고 다차원적 시간성을 경험하는 전시</span></dd></div><div><dt>·</dt><dd><span>3. 큰 할망의 배꼽(제주아트플랫폼/예술공간 이아/갤러리 레미콘)</span></dd></div><div><dt>·</dt><dd><span>제주의 다신(잡신)문화를 통해 제주가 갖는 포용성과 다층적 삶의 힘을 예쑬의 언어로 조망하는 전시</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">전시 프로그램</div></div></div><div class="pgroup"><h3>추사의 견지에서(제주도립미술관)</h3><p>추사 김정희의 미학을 제주 조형성 측면에서 재해석하고, 현실 정치와 역사적 폭력의 유배 조건을 동시대적 시선으로 확장한 전시</p></div><div class="pgroup"><h3>검으나 돌은 구르고 굴러(제주돌문화공원 오백장군갤러리)</h3><ul class="plist"><li>제주의 현무암과 돌문화를 통해 자연과 인간, 북방 문명의 교차를 탐구하고 다차원적 시간성을 경험하는 전시</li></ul></div><div class="pgroup"><h3>큰 할망의 배꼽(제주아트플랫폼/예술공간 이아/갤러리 레미콘)</h3><ul class="plist"><li>제주의 다신(잡신)문화를 통해 제주가 갖는 포용성과 다층적 삶의 힘을 예쑬의 언어로 조망하는 전시</li></ul></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/2515174/"><b>2026 전국민 AI 페스티벌</b><span>서울 · 12.11~12.13</span></a><a href="/festival/3352452/"><b>코믹월드 WINTER 2026</b><span>경기 · 12.12~12.13</span></a><a href="/festival/3367405/"><b>비건·할랄뷰티페어</b><span>서울 · 05.12~05.14</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

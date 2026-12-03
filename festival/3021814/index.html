@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#8c1d2f}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 희망드림 판매전" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 희망드림 판매전,36.7836694907,127.2228083307" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 희망드림 판매전,36.7836694907,127.2228083307" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>희망드림 판매전은 충남 지역 기업의 우수한 제품을 소비자에세 직접 선보이고 판매할 수 있도록 지원하는 충남 대표 상생 판매전이다. 충남 지역 기업에게는 우수한 제품을 소비자에게 직접 소개하고 새로운 판로를 직접 만드는 기회를 제공하며 소비자에게는 충남의 좋은 제품을 직접 만나보고 가치 있는 소비를 경험할 수 있는 것과 동시에 다양한 공연과 체험들의 문화행사까지 제공한다. 단순히 쇼핑만 하는 판매전이 아닌 소비와 더불어 공연, 이벤트, 체험까지 즐길 수 있는 체험형 판매전으로 충청남도 내 약 120개의 기업을 만나볼 수 있는 기회가 제공된다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>충청남도 우수 제품 판매</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>공연 프로그램 / 체험 프로그램 / 이벤트 등</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">충청남도 우수 제품 판매</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>공연 프로그램</span><span>체험 프로그램</span><span>이벤트 등</span></div></div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/1139979/"><b>논산양촌곶감축제</b><span>충남 · 12.11~12.13</span></a><a href="/festival/3067459/"><b>대천겨울바다사랑축제</b><span>충남 · 12.24~12.27</span></a><a href="/festival/2531702/"><b>겨울공주 군밤축제</b><span>충남 · 01.20~01.24</span></a><a href="/festival/3437916/"><b>크리스마스 빌리지 부산 2026</b><span>부산 · 11.26~12.25</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

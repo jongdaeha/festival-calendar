@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4a5068}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/마산야외도서관 [오롯이 마도로]" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/마산야외도서관 [오롯이 마도로],35.2132569563,128.5847706154" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/마산야외도서관 [오롯이 마도로],35.2132569563,128.5847706154" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>‘오롯이, 마도로’는 경상남도교육청 마산도서관이 11월 7일부터 8일까지 운영하는 특별한 야외도서관 행사이다. 도서관 앞 주차장을 푸른 잔디와 파라솔이 어우러진 독서 공간으로 꾸며 누구나 자유롭게 책을 읽고 쉴 수 있도록 마련한 행사이다. 현장에서는 다양한 도서를 자유롭게 열람하고 무료 커피와 함께 여유로운 독서를 즐길 수 있으며, 다채로운 체험 프로그램에도 참여할 수 있다. 특히 8일에는 118명이 참여하는 대규모 집단 독서토론 ‘원데이 리딩클럽’이 열린다. 전문 강사가 각 팀에 배치되어 가족, 친구, 이웃과 함께 책을 읽고 서로의 생각을 나누는 특별한 프로그램이다. 독서와 휴식, 소통을 한자리에서 경험할 수 있는 도심 속 야외 독서 축제이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>야외 독서공간 운영 / 커피트럭 운영 / 그림책 입체 낭독극 / 야외 가족 영화 상영</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>북큐레이션 2종 / 박경리 탄생 100주년 특별전시 / 북버스 운영 / 30분 독서 챌린지&#x27;오롯이 책멍&#x27; / 보드게임·퍼즐 대여 &#x27;느긋이 한판&#x27; / 텍스트 쇼핑 &#x27;작은책 공방&#x27; / 향낭주머니 만들기 &#x27;오늘의 향기&#x27; / 어린이 책갈피·미니북 만들기 &#x27;작은책 놀이터&#x27; / 2027년 달력 문장 필사·꾸미기 &#x27;사각사각&#x27; / 포토존 인증 이벤트 &#x27;살며시 찰칵&#x27; / 독서 소감 작성 이벤트 &#x27;또렷이 한줄&#x27;</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>야외 독서공간 운영</span><span>커피트럭 운영</span><span>그림책 입체 낭독극</span><span>야외 가족 영화 상영</span></div></div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>북큐레이션 2종</span><span>박경리 탄생 100주년 특별전시</span><span>북버스 운영</span><span>30분 독서 챌린지&#x27;오롯이 책멍&#x27;</span><span>보드게임·퍼즐 대여 &#x27;느긋이 한판&#x27;</span><span>텍스트 쇼핑 &#x27;작은책 공방&#x27;</span><span>향낭주머니 만들기 &#x27;오늘의 향기&#x27;</span><span>어린이 책갈피·미니북 만들기 &#x27;작은책 놀이터&#x27;</span><span>2027년 달력 문장 필사·꾸미기 &#x27;사각사각&#x27;</span><span>포토존 인증 이벤트 &#x27;살며시 찰칵&#x27;</span><span>독서 소감 작성 이벤트 &#x27;또렷이 한줄&#x27;</span></div></div></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/67/4127767_image2_1.jpg" alt="2026 마산야외도서관 (6).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/66/4127766_image2_1.jpg" alt="2026 마산야외도서관 (5).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/64/4127764_image2_1.jpg" alt="2026 마산야외도서관 (3).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/63/4127763_image2_1.jpg" alt="2026 마산야외도서관 (2).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/65/4127765_image2_1.jpg" alt="2026 마산야외도서관 (4).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/62/4127762_image2_1.jpg" alt="2026 마산야외도서관 (1).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/2828431/"><b>한강페스티벌</b><span>서울 · 12.19~12.27</span></a><a href="/festival/2802077/"><b>2026 과학영재교육 페스티벌</b><span>서울 · 12.23~12.23</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

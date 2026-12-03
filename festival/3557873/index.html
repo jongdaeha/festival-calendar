@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4c1d95}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 은행나무길 거리예술제  〈아트 스트리트：Art Street〉" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 은행나무길 거리예술제  〈아트 스트리트：Art Street〉,36.8005410219,127.0187977731" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 은행나무길 거리예술제  〈아트 스트리트：Art Street〉,36.8005410219,127.0187977731" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>2026 은행나무길 거리예술제는 아산시 대표 가을 명소인 은행나무길 일원에서 열리는 시민 참여형 거리예술 축제이다. 올해는 「예술·놀이·쉼」을 주제로, 가을 정취 속에서 서커스·마임·저글링·타악 퍼포먼스 등 남녀노소 누구나 즐길 수 있는 넌버벌 공연과 다채로운 체험 프로그램을 선보인다. 행사 기간 동안 거리공연존, 체험존, 로컬존, 휴게존을 중심으로 전문 예술단체와 지역예술인이 함께 무대를 꾸미며, 어린이를 위한 서커스 체험공간과 가족 단위 체험 부스를 통해 관람객의 적극적인 참여를 유도한다. 또한 지역 농특산물 판매와 연계된 프로그램을 운영하여 지역 농가 소득 증대와 판로 확대에도 기여하고자 한다. 본 축제는 예술성과 대중성을 동시에 갖춘 거리예술 콘텐츠로서 시민과 관광객에게 풍성한 문화 향유 기회를 제공하고, 아산시를 대표하는 문화관광 브랜드로 자리매김할 것으로 기대된다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>서커스 퍼포먼스 / 거리 퍼레이드 / 이동형 공연 / 지역예술인 참여공연</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>체험프로그램(은행나무길 컨셉을 활용한 프로그램) / 로컬 아트마켓 / K-한복 포토 스튜디오 / 세계 전통의상 패션쇼 / 장애 예술인 패션소품 제작·판매 / 지역예술인 작품 전시 등</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>서커스 퍼포먼스</span><span>거리 퍼레이드</span><span>이동형 공연</span><span>지역예술인 참여공연</span></div></div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>체험프로그램(은행나무길 컨셉을 활용한 프로그램)</span><span>로컬 아트마켓</span><span>K-한복 포토 스튜디오</span><span>세계 전통의상 패션쇼</span><span>장애 예술인 패션소품 제작·판매</span><span>지역예술인 작품 전시 등</span></div></div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/1139979/"><b>논산양촌곶감축제</b><span>충남 · 12.11~12.13</span></a><a href="/festival/3067459/"><b>대천겨울바다사랑축제</b><span>충남 · 12.24~12.27</span></a><a href="/festival/2531702/"><b>겨울공주 군밤축제</b><span>충남 · 01.20~01.24</span></a><a href="/festival/4115275/"><b>쿼드, 연극의 질문들：〈화염〉</b><span>서울 · 11.14~12.06</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4a5068}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 쉬엄쉬엄모닝" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 쉬엄쉬엄모닝,37.5452481279,127.1179813872" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 쉬엄쉬엄모닝,37.5452481279,127.1179813872" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>누구나 자신의 속도로 즐기는 주말 아침, ‘쉬엄쉬엄모닝’이 열린다. 걷기·달리기·자전거는 물론 유아차와 반려견 동반까지, 자신의 체력에 맞춰 원하는 방식으로 참여할 수 있는 서울형 아침 운동 프로그램이다. 기록과 순위에 대한 부담 없이 운동을 즐기며 서울의 아침을 만나는 시간이다.</p><p>2026년 10월 18일부터 11월 29일까지 광진교·잠실대교·서강대교 일대에서 총 6회 운영한다. 서울의 대교와 한강공원을 무대로 도심과 한강의 풍경을 따라 걷고 달리며, 익숙한 공간의 새로운 매력을 느낄 수 있다.</p><p>현장에서는 전문 강사와 함께하는 GX 프로그램과 자신의 체력 수준을 확인하는 ‘찾아가는 서울체력장’도 함께 즐길 수 있다. 혼자서도, 가족·친구와 함께해도 좋다. 운동을 처음 시작하는 시민부터 평소 운동을 즐기는 시민까지 누구나 부담 없이 참여할 수 있다. 참여는 별도 사전 신청 없이 행사 당일 현장 접수로 진행한다. 회차별 장소와 코스, 프로그램은 공식 홈페이지에서 확인할 수 있다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>기간</dt><dd><span>2026년 10월 18일·25일</span><span>11월 8일·15일·22일·29일 / 총 6회</span></dd></div><div><dt>장소</dt><dd><span>광진교·잠실대교·서강대교 일대</span></dd></div><div><dt>주요 프로그램</dt><dd><span>걷기·달리기·자전거 코스 참여</span><span>유아차·반려견 동반 참여</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>전문 강사 지도 GX 프로그램 / 찾아가는 서울시 체력장 / 모닝 옐로우 라운지</span></dd></div><div><dt>·</dt><dd><span>※ 별도 사전 신청 없이 행사 당일 현장 접수</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">기간</span><div class="v">2026년 10월 18일·25일, 11월 8일·15일·22일·29일 / 총 6회</div></div><div class="kv"><span class="k">장소</span><div class="v">광진교·잠실대교·서강대교 일대</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>걷기·달리기·자전거 코스 참여</span><span>유아차·반려견 동반 참여</span></div></div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>전문 강사 지도 GX 프로그램</span><span>찾아가는 서울시 체력장</span><span>모닝 옐로우 라운지</span></div></div></div><p class="pnote">※ 별도 사전 신청 없이 행사 당일 현장 접수</p></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/4115275/"><b>쿼드, 연극의 질문들：〈화염〉</b><span>서울 · 11.14~12.06</span></a><a href="/festival/4108260/"><b>2026 HUG RUN 허그런</b><span>서울 · 12.05~12.05</span></a><a href="/festival/4178037/"><b>서울한국춤페스티벌</b><span>서울 · 12.07~12.08</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#115e67}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 영호남 전통시장 박람회" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 영호남 전통시장 박람회,35.1652367254,129.0566779766" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 영호남 전통시장 박람회,35.1652367254,129.0566779766" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>영남과 호남의 전통시장이 한자리에 모여 지역의 가치를 나누고, 화합과 교류를 통해 상생의 미래를 함께 그려가는 「2026년 영호남 전통시장 박람회」가 개최된다. 이번 박람회는 영호남의 화합과 협력을 바탕으로 전통시장이 지닌 고유한 가치와 매력을 널리 알리고, 지역경제의 새로운 활력과 지속 가능한 발전 방향을 모색하는 뜻깊은 행사이다. 영호남 각 지역을 대표하는 전통시장의 특화상품과 우수상품을 한자리에서 선보이며, 지역별 특색과 경쟁력을 알리는 다채로운 전시·홍보 프로그램을 통해 전통시장의 새로운 가능성을 조명한다. 또한 정부와 지방자치단체의 전통시장 지원정책을 소개하고, 문화관광형시장과 온누리상품권 등 전통시장 활성화를 위한 다양한 정책과 사업을 공유하여 전통시장의 지속 가능한 성장 기반을 마련하고자 한다. 이와 함께 전통시장과 지역사회, 청년 창업이 어우러지는 상생협력의 장을 조성하여 세대와 지역을 잇는 새로운 교류의 기회를 제공하고, 전통시장이 지역경제와 문화의 중심으로 더욱 발전할 수 있는 계기를 만들어 갈 예정이다. 「‘2026년 영호남 전통시장 박람회」는 지역 간 경계를 넘어 전통시장의 가치를 재발견하고, 영호남이 함께 성장하는 상생과 협력의 미래를 만들어가는 교류의 장이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>전시(전통시장 우수상품 전시)</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>공연 프로그램 / 퍼포먼스 / 전시회 개회식·폐회식 / 체험 프로그램(전통음식체험 등) 등</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">전시(전통시장 우수상품 전시)</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>공연 프로그램</span><span>퍼포먼스</span><span>전시회 개회식·폐회식</span><span>체험 프로그램(전통음식체험 등) 등</span></div></div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3437916/"><b>크리스마스 빌리지 부산 2026</b><span>부산 · 11.26~12.25</span></a><a href="/festival/2048902/"><b>해운대 빛축제</b><span>부산 · 11.28~01.10</span></a><a href="/festival/3576410/"><b>광복로 겨울빛 트리축제</b><span>부산 · 12.04~01.31</span></a><a href="/festival/4095478/"><b>부산브릿지마라톤</b><span>부산 · 12.06~12.06</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

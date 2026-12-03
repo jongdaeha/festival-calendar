@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#115e67}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/부산일러스트레이션페어V.7" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/부산일러스트레이션페어V.7,35.1687048508,129.1354937071" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/부산일러스트레이션페어V.7,35.1687048508,129.1354937071" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>부산일러스트레이션페어는 부산·경상권을 주요 마켓으로 개최하는 일러스트레이션 분야의 대표 전시회로, 서울일러스트레이션페어를 개최하는 오씨메이커스가 주최하며 내년 가을 부산 벡스코 전시장에서 개최될 예정이다. 부산일러스트레이션페어V.7은 약 600여 부스와 함께하며 일러스트레이션, 회화, 그림책, 독립출판, 캐릭터디자인, 그래픽디자인, 게임, 애니메이션, 웹툰, 캘리그라피 등 다양한 분야에서 캐쓰, 시노에세이, 라망, 화티스트, 다올, 곰곰, 도아세 등 국내외에서 활발히 활동하는 창작자들이 대거 참여한다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>공모전 수상작 특별전시</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>키캡 전시존 / 스탬프 투어 / 포토존 / 드로잉월</span></dd></div><div><dt>·</dt><dd><span>※ 프로그램은 추후 업데이트 예정이며 상황에 따라 변동될 수 있음</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">공모전 수상작 특별전시</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>키캡 전시존</span><span>스탬프 투어</span><span>포토존</span><span>드로잉월</span></div></div></div><p class="pnote">※ 프로그램은 추후 업데이트 예정이며 상황에 따라 변동될 수 있음</p></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3437916/"><b>크리스마스 빌리지 부산 2026</b><span>부산 · 11.26~12.25</span></a><a href="/festival/2048902/"><b>해운대 빛축제</b><span>부산 · 11.28~01.10</span></a><a href="/festival/3576410/"><b>광복로 겨울빛 트리축제</b><span>부산 · 12.04~01.31</span></a><a href="/festival/4095478/"><b>부산브릿지마라톤</b><span>부산 · 12.06~12.06</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

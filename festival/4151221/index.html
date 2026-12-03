@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4a5068}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 제1회 강원 도시재생 집수리의 날" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 제1회 강원 도시재생 집수리의 날,37.3548373317,127.9437145394" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 제1회 강원 도시재생 집수리의 날,37.3548373317,127.9437145394" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>「2026 제1회 강원 도시재생 집수리의 날」은 도시재생사업 안에서 추진되는 집수리 지원사업과 지역 집수리 인력의 활동을 소개하고, 생활 속 집수리 방법과 주거관리 정보를 나누는 참여형 행사이다. 2026년 11월 20일부터 21일까지 원주시 학성갤러리에서 개최하는 행사이다. 강원특별자치도 내 도시재생사업에서는 노후주택을 보수하여 주거환경을 개선하는 집수리 지원사업과 함께, 지역 여건에 따라 주민이 개선된 환경을 스스로 유지·관리할 수 있도록 집수리 기술교육과 자격 취득 과정을 운영하고 있다. 이번 행사는 이러한 교육을 통해 배운 기술로 이웃의 주거환경을 개선하고 지역에서 나눔을 실천하는 인력을 ‘강원 도시재생 집수리 술사’로 소개하는 자리이다. 주요 프로그램은 집수리 술사와 전문 교육업체가 진행하는 생활 집수리·목공 체험, 집수리 준비 특강, 빈집관리 강연, 생활청소 시연교육, 집수리 상담이다. 홍보존은 강원특별자치도 내 도시재생사업 현황과 집수리 지원사업의 내용, 지역 집수리 인력의 교육·활동 사례를 소개하는 공간이다. 지역 경제주체가 참여하는 프리마켓과 스탬프·SNS 참여 이벤트도 함께 운영하는 행사이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>전문 집수리 체험 (페인트·타일셀프시공·타일커팅 시공) / 생활 집수리 체험 (방충망·문고리·조명·수도부품·몰딩 교체) / 교육 및 특강 (집수리 준비 특강·빈집관리 교육·생활청소 교육·집수리Q&amp;A)</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>도시재생 퀴즈쇼 / 도시재생 기반 지역 경제주체 참여 프리마켓 (도시재생 경제주체 지역 특화제품 판매) / 체험 스탬프 이벤트 / SNS 참여 이벤트 / 설문조사 참여 이벤트</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">전문 집수리 체험 (페인트·타일셀프시공·타일커팅 시공) / 생활 집수리 체험 (방충망·문고리·조명·수도부품·몰딩 교체) / 교육 및 특강 (집수리 준비 특강·빈집관리 교육·생활청소 교육·집수리Q&amp;A)</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v">도시재생 퀴즈쇼 / 도시재생 기반 지역 경제주체 참여 프리마켓 (도시재생 경제주체 지역 특화제품 판매) / 체험 스탬프 이벤트 / SNS 참여 이벤트 / 설문조사 참여 이벤트</div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4181749/"><b>횡성 트윙클 크리스마스가든 축제</b><span>강원 · 12.18~12.27</span></a><a href="/festival/674023/"><b>정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제</b><span>강원 · 12.31~01.01</span></a><a href="/festival/386053/"><b>평창송어축제</b><span>강원 · 01.01~01.31</span></a><a href="/festival/507599/"><b>얼음나라화천 산천어축제</b><span>강원 · 01.09~01.31</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

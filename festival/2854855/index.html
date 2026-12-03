@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#115e67}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 대한민국 관광기념품 박람회" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 대한민국 관광기념품 박람회,37.5660539726,127.0095547691" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 대한민국 관광기념품 박람회,37.5660539726,127.0095547691" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>첫눈 내린 K-굿즈 마을, 2026 대한민국 관광기념품 박람회(2026 The Souvenir Fair)가 11월 20일부터 22일까지 동대문디자인플라자(DDP) 아트홀 1·2관에서 열린다. 약 140개 기업이 참여해 다양한 관광기념품을 선보이며, 2026 대한민국 관광공모전 기념품 부문 수상작 25점을 비롯해 K-굿즈 쇼핑과 체험형 이벤트, 무대 프로그램 등을 즐길 수 있다. 전통의 멋과 겨울의 설렘을 담은 K-굿즈 마을에서 취향에 맞는 기념품과 특별한 연말 선물을 찾아볼 수 있다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>기간</dt><dd><span>11.20.(금)~11.21.(토) 10:00~19:00 / 11.22.(일) 10:00~18:00</span></dd></div><div><dt>주요 프로그램</dt><dd><span>관광기념품 전시 및 판매 / 2026 대한민국 관광공모전 기념품 부문 시상식 / 수상작 25점 전시 / 온·오프라인 B2B 상담</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>레이어드 스탬프 투어 / 브랜드 이야기 강연 / K-굿즈 글로벌 PICK / 무대 프로그램</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">기간</span><div class="v">11.20.(금)~11.21.(토) 10:00~19:00 / 11.22.(일) 10:00~18:00</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>관광기념품 전시 및 판매</span><span>2026 대한민국 관광공모전 기념품 부문 시상식</span><span>수상작 25점 전시</span><span>온·오프라인 B2B 상담</span></div></div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>레이어드 스탬프 투어</span><span>브랜드 이야기 강연</span><span>K-굿즈 글로벌 PICK</span><span>무대 프로그램</span></div></div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/4115275/"><b>쿼드, 연극의 질문들：〈화염〉</b><span>서울 · 11.14~12.06</span></a><a href="/festival/4108260/"><b>2026 HUG RUN 허그런</b><span>서울 · 12.05~12.05</span></a><a href="/festival/4178037/"><b>서울한국춤페스티벌</b><span>서울 · 12.07~12.08</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

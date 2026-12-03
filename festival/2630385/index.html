@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#8c1d2f}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2027 코리아그랜드세일" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2027 코리아그랜드세일,37.5634116488,126.9828877250" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2027 코리아그랜드세일,37.5634116488,126.9828877250" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>&#x27;코리아그랜드세일’은 쇼핑, 문화, 관광이 어우러진 외국인 대상 대한민국 대표 관광 축제로, 관광 비수기인 겨울철 방한 관광 활성화를 위해 개최된다. 항공·교통, 쇼핑, 숙박, 식·음료, 뷰티·건강, 체험, 편의서비스 등 다양한 분야에서 외국인 관광객을 위한 폭넓은 방한 혜택을 제공한다.</p><p>특히 올해는 ‘미식’을 스페셜 테마로 선정해, 한국의 음식문화를 직접 경험할 수 있는 다양한 프로모션과 체험 프로그램을 선보인다. 한국의 다채로운 맛과 식문화를 즐기는 특별한 경험을 통해 한국 여행의 새로운 매력을 만나볼 수 있다. 명동 웰컴센터에서는 외국인 관광객을 위한 관광 편의서비스를 제공하며, 코리아그랜드세일 전용 쿠폰북을 비롯한 다양한 행사 혜택 정보를 확인할 수 있다. 또한 참여형 이벤트를 운영하고 다양한 기념품 증정하는 등 방문객들에게 특별한 즐거움을 선사한다.</p><p>&#x27;코리아그랜드세일&#x27;에 대한 자세한 내용은 공식 홈페이지와 한국방문의해위원회 SNS 계정을 통해 확인할 수 있다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>1. 웰컴센터</span></dd></div><div><dt>기간</dt><dd><span>2026년 12월 23일(수)~2027년 2월 13일(토)</span><span>53일간 / 매일 11:00~20:00</span></dd></div><div><dt>장소</dt><dd><span>서울 명동 눈스퀘어 1층 로비</span></dd></div><div><dt>내용</dt><dd><span>행사 소개 및 쇼핑관광 정보 제공 / 체험 프로그램 / 지역상권 연계 프로그램(영수증 리워드 등) / 럭키드로우 이벤트 / 참여기업 혜택 홍보 등</span></dd></div><div><dt>·</dt><dd><span>2. 이동형 웰컴센터</span></dd></div><div><dt>기간</dt><dd><span>각 지역별 운영기간 상이</span></dd></div><div><dt>지역</dt><dd><span>강원권·경남권 등 전국 순회 예정</span></dd></div><div><dt>내용</dt><dd><span>체험 프로그램 / 지역상권 연계 프로그램(영수증 리워드 등) / 럭키드로우 이벤트 등</span></dd></div><div><dt>·</dt><dd><span>3. 스페셜 프로모션</span></dd></div><div><dt>기간</dt><dd><span>2026년 10월 중~  / 각 프로모션별 기간 상이</span></dd></div><div><dt>내용</dt><dd><span>항공·OTA·쇼핑 등 다양한 분야의 인기 한국 브랜드 할인 혜택 제공</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>웰컴센터</h3><div class="kv"><span class="k">기간</span><div class="v">2026년 12월 23일(수)~2027년 2월 13일(토), 53일간 / 매일 11:00~20:00</div></div><div class="kv"><span class="k">장소</span><div class="v">서울 명동 눈스퀘어 1층 로비</div></div><div class="kv"><span class="k">내용</span><div class="v"><div class="chips"><span>행사 소개 및 쇼핑관광 정보 제공</span><span>체험 프로그램</span><span>지역상권 연계 프로그램(영수증 리워드 등)</span><span>럭키드로우 이벤트</span><span>참여기업 혜택 홍보 등</span></div></div></div></div><div class="pgroup"><h3>이동형 웰컴센터</h3><div class="kv"><span class="k">기간</span><div class="v">각 지역별 운영기간 상이</div></div><div class="kv"><span class="k">지역</span><div class="v">강원권·경남권 등 전국 순회 예정</div></div><div class="kv"><span class="k">내용</span><div class="v"><div class="chips"><span>체험 프로그램</span><span>지역상권 연계 프로그램(영수증 리워드 등)</span><span>럭키드로우 이벤트 등</span></div></div></div></div><div class="pgroup"><h3>스페셜 프로모션</h3><div class="kv"><span class="k">기간</span><div class="v">2026년 10월 중~  / 각 프로모션별 기간 상이</div></div><div class="kv"><span class="k">내용</span><div class="v">항공·OTA·쇼핑 등 다양한 분야의 인기 한국 브랜드 할인 혜택 제공</div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/4115275/"><b>쿼드, 연극의 질문들：〈화염〉</b><span>서울 · 11.14~12.06</span></a><a href="/festival/4108260/"><b>2026 HUG RUN 허그런</b><span>서울 · 12.05~12.05</span></a><a href="/festival/4178037/"><b>서울한국춤페스티벌</b><span>서울 · 12.07~12.08</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

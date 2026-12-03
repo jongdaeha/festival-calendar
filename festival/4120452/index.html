@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#b45309}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 남산 나이트 페스티벌" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 남산 나이트 페스티벌,37.5548284375,126.9792487046" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 남산 나이트 페스티벌,37.5548284375,126.9792487046" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>가을의 남산에서 새로운 밤의 즐거움이 시작된다. 2026 남산 나이트 페스티벌은 남산의 자연과 야경을 배경으로, 백범광장에서 여유롭게 머무는 ‘남산 캠프닉’, 가을밤 남산을 걸으며 새로운 풍경을 발견하는 ‘단풍산책’, 그리고 서울의 야경과 함께 무소음 디제잉을 즐기는 ‘팔각 클럽’을 통해 남산만의 특별한 야간 경험을 선사한다. 단풍과 야경, 공연과 영화, 먹거리와 체험, 음악이 함께하는 남산의 가을밤. 행사장에서의 경험을 넘어 주변 지역까지 발걸음을 이어가며, 남산과 지역을 함께 즐기는 새로운 야간 여가문화를 만날 수 있다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>1. 남산 캠프닉</span></dd></div><div><dt>장소</dt><dd><span>남산공원 백범광장</span></dd></div><div><dt>기간</dt><dd><span>10월 23일(금)</span><span>24일(토)</span><span>30일(금)</span><span>31일(토)</span><span>6일(금)</span><span>7일(토) 17~22시</span></dd></div><div><dt>주요 프로그램</dt><dd><span>남산 FM 라디오(라디오 프로그램) / 달빛 라이브(버스킹) / 별빛 시네마(영화 상영)</span></dd></div><div><dt>·</dt><dd><span>2. 단풍 산책</span></dd></div><div><dt>장소</dt><dd><span>남산 예장공원</span><span>남산둘레길 일대</span></dd></div><div><dt>기간</dt><dd><span>10월 23일(금)</span><span>24일(토)</span><span>6일(금)</span><span>7일(토) 16~21시</span></dd></div><div><dt>주요 프로그램</dt><dd><span>남산 야간 산책</span></dd></div><div><dt>·</dt><dd><span>3. 팔각 클럽</span></dd></div><div><dt>장소</dt><dd><span>남산 팔각정</span></dd></div><div><dt>기간</dt><dd><span>11월 14일(토) 17:30~19:00</span><span>19:30~21:00</span></dd></div><div><dt>주요 프로그램</dt><dd><span>무소음 디제잉</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>남산 캠프닉</h3><div class="kv"><span class="k">장소</span><div class="v">남산공원 백범광장</div></div><div class="kv"><span class="k">기간</span><div class="v"><div class="chips"><span>10월 23일(금)</span><span>24일(토)</span><span>30일(금)</span><span>31일(토)</span><span>6일(금)</span><span>7일(토) 17~22시</span></div></div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>남산 FM 라디오(라디오 프로그램)</span><span>달빛 라이브(버스킹)</span><span>별빛 시네마(영화 상영)</span></div></div></div></div><div class="pgroup"><h3>단풍 산책</h3><div class="kv"><span class="k">장소</span><div class="v">남산 예장공원, 남산둘레길 일대</div></div><div class="kv"><span class="k">기간</span><div class="v"><div class="chips"><span>10월 23일(금)</span><span>24일(토)</span><span>6일(금)</span><span>7일(토) 16~21시</span></div></div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v">남산 야간 산책</div></div></div><div class="pgroup"><h3>팔각 클럽</h3><div class="kv"><span class="k">장소</span><div class="v">남산 팔각정</div></div><div class="kv"><span class="k">기간</span><div class="v">11월 14일(토) 17:30~19:00, 19:30~21:00</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v">무소음 디제잉</div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/4115275/"><b>쿼드, 연극의 질문들：〈화염〉</b><span>서울 · 11.14~12.06</span></a><a href="/festival/4108260/"><b>2026 HUG RUN 허그런</b><span>서울 · 12.05~12.05</span></a><a href="/festival/4178037/"><b>서울한국춤페스티벌</b><span>서울 · 12.07~12.08</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

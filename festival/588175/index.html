@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#b45309}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/포항국제불빛축제" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/포항국제불빛축제,36.0530051077,129.3775942753" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/포항국제불빛축제,36.0530051077,129.3775942753" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>‘불과 빛의 도시’ 포항에서는 매년 대표적인 문화관광축제인 포항국제불빛축제가 열린다. 포항국제불빛축제는 세계적인 철강 도시 포항을 상징하는 산업의 ‘빛’과 뜨거운 용광로의 ‘불’을 테마로, 2004년 포항시민의 날을 기념해 개최한 불꽃쇼에서 시작됐다. 이후 국제규모의 축제로 성장하며 세계 각국의 유명 불꽃팀이 참여하는 국제불꽃쇼를 비롯해 다양한 볼거리를 선보이고 있다. 최근에는 단순한 불꽃 중심의 축제에서 벗어나 미디어파사드, 야간 퍼레이드 등 산업과 문화예술을 융합한 다채로운 콘텐츠를 확대하고 있다. 또한 포항의 해양 경관과 도시 공간을 활용해 시민과 관광객이 함께 즐기는 참여형 축제로 발전하며, 포항의 도시 브랜드와 야간관광 경쟁력을 높이는 대표적인 문화관광축제로 자리매김하고 있다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>1. 메인프로그램</span></dd></div><div><dt>·</dt><dd><span>국제불꽃쇼(한국, 일본, 프랑스), 미디어파사드, 나이트카니발 (퍼레이드+나이트워크)</span></dd></div><div><dt>·</dt><dd><span>2. 부대프로그램</span></dd></div><div><dt>·</dt><dd><span>프린지&amp;버스킹 공연, EDM 애프터파티, 불빛라디오, 시민합창제, 시민불꽃쇼, 불빛 카운트다운, 퐝스토랑, 농특산물 판매존</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>메인프로그램</h3><div class="chips"><span>국제불꽃쇼(한국, 일본, 프랑스)</span><span>미디어파사드</span><span>나이트카니발 (퍼레이드+나이트워크)</span></div></div><div class="pgroup"><h3>부대프로그램</h3><div class="chips"><span>프린지&amp;버스킹 공연</span><span>EDM 애프터파티</span><span>불빛라디오</span><span>시민합창제</span><span>시민불꽃쇼</span><span>불빛 카운트다운</span><span>퐝스토랑</span><span>농특산물 판매존</span></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/52/4130852_image2_1.jpg" alt="2026 포항국제불빛축제 (3).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/72/4134672_image2_1.jpg" alt="2026 포항국제불빛축제 포스터.jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/53/4130853_image2_1.JPG" alt="2026 포항국제불빛축제 (4).JPG" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/57/4130857_image2_1.jpg" alt="2026 포항국제불빛축제 (8).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/85/3484785_image2_1.jpg" alt="2025 포항국제불빛축제 1" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/54/4130854_image2_1.JPG" alt="2026 포항국제불빛축제 (5).JPG" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/55/4130855_image2_1.jpg" alt="2026 포항국제불빛축제 (6).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/56/4130856_image2_1.jpg" alt="2026 포항국제불빛축제 (7).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4153641/"><b>2026 럭키칠곡 크리스마스 마켓</b><span>경북 · 12.01~01.10</span></a><a href="/festival/3302537/"><b>상주곶감축제</b><span>경북 · 01.22~01.24</span></a><a href="/festival/2048902/"><b>해운대 빛축제</b><span>부산 · 11.28~01.10</span></a><a href="/festival/3576410/"><b>광복로 겨울빛 트리축제</b><span>부산 · 12.04~01.31</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

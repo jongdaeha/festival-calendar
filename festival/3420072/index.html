@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#2e3592}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2027 선양 맨몸마라톤" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2027 선양 맨몸마라톤,36.3760605845,127.3797537407" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2027 선양 맨몸마라톤,36.3760605845,127.3797537407" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>선양 맨몸마라톤은 2015년 1월 1일 대전 갑천변에서 시작된 새해맞이 이색 행사로, 추운 겨울 맨몸으로 자연을 느끼며 건강하고 활기찬 새해를 맞이하자는 취지로 기획되었다. 2016년부터 공식 마라톤 대회로 발전해 매년 1월 1일 개최되는 대표적인 새해맞이 축제로 자리 잡았다. 참가자들은 새해 첫날 함께 달리며 건강과 도전 정신을 다지고, 다양한 이벤트와 교류를 통해 즐거움과 공동체의 에너지를 나눈다. 2027년 대회는 더욱 풍성한 프로그램과 체계적인 안전 관리를 통해 모두가 함께 즐기고 새로운 희망을 다지는 특별한 축제의 장으로 운영될 예정이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>마라톤</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>선양오페라단 공연 / 떡국 나눔 / 박 깨기 이벤트 / 체험 프로그램 / 포토존 등</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">마라톤</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>선양오페라단 공연</span><span>떡국 나눔</span><span>박 깨기 이벤트</span><span>체험 프로그램</span><span>포토존 등</span></div></div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/2915307/"><b>유성온천 크리스마스축제</b><span>대전 · 12.04~12.06</span></a><a href="/festival/4108260/"><b>2026 HUG RUN 허그런</b><span>서울 · 12.05~12.05</span></a><a href="/festival/4095478/"><b>부산브릿지마라톤</b><span>부산 · 12.06~12.06</span></a><a href="/festival/1882134/"><b>철원 한탄강 얼음트레킹 축제</b><span>강원 · 01.16~02.14</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

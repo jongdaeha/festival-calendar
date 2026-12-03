@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#2e3592}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/부산브릿지마라톤" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/부산브릿지마라톤,35.1690637155,129.1360182683" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/부산브릿지마라톤,35.1690637155,129.1360182683" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>부산브릿지마라톤은 아름다운 해양 도시 부산의 매력을 만끽할 수 있는 러닝 축제이다.  행사 집결지는 부산의 랜드마크인 벡스코 제1전시장이며, 전국의 러너들이 모여 활기찬 열기를 나누는 화합의 장이다. 대회 종목은 자신의 체력과 목표에 맞추어 선택할 수 있도록 구성되어 있다. 자신의 한계에 도전하는 풀코스와 누구나 건강하게 즐길 수 있는 10㎞로 운영된다. 특히 풀코스의 경우, 안전하고 내실 있는 대회를 위해 타 대회 공식 기록증 기준 4시간 30분 이내의 완주 기록을 소지해야하며  10㎞ 코스는 만 18세 이상의 건강한 남녀라면 누구나 참여할 수 있다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>풀코스 마라톤 대회 / 10㎞ 로드레이스 대회</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>협찬사 이벤트 / 사전 웜업 퍼포먼스 / 개회식 / 포토존 운영 등</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>풀코스 마라톤 대회</span><span>10㎞ 로드레이스 대회</span></div></div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>협찬사 이벤트</span><span>사전 웜업 퍼포먼스</span><span>개회식</span><span>포토존 운영 등</span></div></div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3437916/"><b>크리스마스 빌리지 부산 2026</b><span>부산 · 11.26~12.25</span></a><a href="/festival/2048902/"><b>해운대 빛축제</b><span>부산 · 11.28~01.10</span></a><a href="/festival/3576410/"><b>광복로 겨울빛 트리축제</b><span>부산 · 12.04~01.31</span></a><a href="/festival/4088149/"><b>발코니 뮤직쇼 앤 스트릿 페스타</b><span>부산 · 12.12~12.12</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

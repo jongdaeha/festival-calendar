@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4c1d95}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 안성맞춤 상설공연 “톡톡달콤 페스티벌”" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 안성맞춤 상설공연 “톡톡달콤 페스티벌”,37.0563847422,127.4516587664" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 안성맞춤 상설공연 “톡톡달콤 페스티벌”,37.0563847422,127.4516587664" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>2026 안성맞춤 상설공연 ‘톡톡달콤 페스티벌(톡톡 튀는 공연+달콤한 체험)’은 안성 예총의 대표적인 문화예술 축제로, 지역민과 가족 단위 관객 모두가 함께 즐길 수 있는 세대 통합형 프로그램으로 기획되어 지역 문화예술 활성화와 가족친화형 문화향유 기회를 제공하기 위해 마련된 행사이다. 관객이 단순히 보는 공연을 넘어 직접 참여하고 어울릴 수 있는 무대를 마련하고, 아이들이 신나고 안전하게 즐길 수 있는 놀이공간이 준비되어 있다. 야외 무대에서는 뮤지컬 갈라 공연과 버스킹 무대를 준비하여 다채로운 장르의 공연을 즐길 수 있으며, 동시에 지역 예술인과 함께하는 체험 프로그램을 통해 지역 예술인과 안성시민들이 직접 교류할 수 있는 장을 마련하였다. 이처럼 2026 안성맞춤 상설공연 ‘톡톡달콤 페스티벌’은 공연·체험·놀이가 어우러진 종합 문화축제로서, 안성의 문화예술 저변을 넓히고 시민들에게 즐거움과 추억을 선사하는 안성 예총의 대표 브랜드 행사이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>실내 공연 / 야외 버스킹 공연 / 놀이형 체험 부스 / 아트마켓 / 버블쇼 ㄷ등</span></dd></div><div><dt>·</dt><dd><span>1. 감각을 깨우는 달콤한 무대 “라이브 컬러 스테이지”</span></dd></div><div><dt>11</dt><dd><span>00~11:10 = 동심 속 사랑스러운 아이들의 공연! “아이세움 국악예술단”</span></dd></div><div><dt>11</dt><dd><span>30~12:30 = 마술</span><span>버블</span><span>레이져! 모두 모여라! “매직벌룬버블쇼1”</span></dd></div><div><dt>13</dt><dd><span>00~13:40 = 어린이들의 동심 속 환상의 나라! “뮤지컬 갈라쇼”</span></dd></div><div><dt>14</dt><dd><span>00~15:00 = 마술</span><span>버블</span><span>레이져! 모두 모여라! “매직벌룬버블쇼2”</span></dd></div><div><dt>·</dt><dd><span>2. 일상 속에서 만나는 공연 “도심 공감 사운드 스테이지”</span></dd></div><div><dt>11</dt><dd><span>00~16:00 = 통기타 버스킹 &amp; 버스킹 공연</span></dd></div><div><dt>·</dt><dd><span>3. 예술로 연결되는 시민 참여 공간</span></dd></div><div><dt>11</dt><dd><span>00~16:00 상시운영</span></dd></div><div><dt>·</dt><dd><span>톡톡 감정 인형 키링 만들기_(사)안성미술협회</span></dd></div><div><dt>·</dt><dd><span>행운의 구슬 팔찌 만들기_(사)안성국악협회</span></dd></div><div><dt>·</dt><dd><span>닮안닮 캐리커쳐_(사)안성연극협회</span></dd></div><div><dt>·</dt><dd><span>나만의 악기 만들기_(사)안성음악협회</span></dd></div><div><dt>·</dt><dd><span>퍼즐놀이, 해적왕 나왔다_(사)안성문인협회</span></dd></div><div><dt>·</dt><dd><span>글라스데코 만들기_(사)안성사진작가협회</span></dd></div><div><dt>·</dt><dd><span>텅드럼 연주하기_계절담은 수제청</span></dd></div><div><dt>·</dt><dd><span>수제 손도장 만들기_글소리</span></dd></div><div><dt>·</dt><dd><span>볼펜꾸미기_더몬드리안</span></dd></div><div><dt>·</dt><dd><span>비즈 키링 만들기_해롸별공방</span></dd></div><div><dt>·</dt><dd><span>고양이&amp;강아지 네임택 만들기_하늘정원</span></dd></div><div><dt>·</dt><dd><span>꽃가지 헤어핀 만들기_베체르아</span></dd></div><div><dt>·</dt><dd><span>※ 세부 내용은 상황에 따라 변경될 수 있음</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>실내 공연</span><span>야외 버스킹 공연</span><span>놀이형 체험 부스</span><span>아트마켓</span><span>버블쇼 ㄷ등</span></div></div></div></div><div class="pgroup"><h3>감각을 깨우는 달콤한 무대 “라이브 컬러 스테이지”</h3><ul class="plist"><li>11:00~11:10 = 동심 속 사랑스러운 아이들의 공연! “아이세움 국악예술단”</li><li>11:30~12:30 = 마술,버블,레이져! 모두 모여라! “매직벌룬버블쇼1”</li><li>13:00~13:40 = 어린이들의 동심 속 환상의 나라! “뮤지컬 갈라쇼”</li><li>14:00~15:00 = 마술,버블,레이져! 모두 모여라! “매직벌룬버블쇼2”</li></ul></div><div class="pgroup"><h3>일상 속에서 만나는 공연 “도심 공감 사운드 스테이지”</h3><ul class="plist"><li>11:00~16:00 = 통기타 버스킹 &amp; 버스킹 공연</li></ul></div><div class="pgroup"><h3>예술로 연결되는 시민 참여 공간</h3><ul class="plist"><li>11:00~16:00 상시운영</li><li>톡톡 감정 인형 키링 만들기_(사)안성미술협회</li><li>행운의 구슬 팔찌 만들기_(사)안성국악협회</li><li>닮안닮 캐리커쳐_(사)안성연극협회</li><li>나만의 악기 만들기_(사)안성음악협회</li><li>퍼즐놀이, 해적왕 나왔다_(사)안성문인협회</li><li>글라스데코 만들기_(사)안성사진작가협회</li><li>텅드럼 연주하기_계절담은 수제청</li><li>수제 손도장 만들기_글소리</li><li>볼펜꾸미기_더몬드리안</li><li>비즈 키링 만들기_해롸별공방</li><li>고양이&amp;강아지 네임택 만들기_하늘정원</li><li>꽃가지 헤어핀 만들기_베체르아</li></ul><p class="pnote">※ 세부 내용은 상황에 따라 변경될 수 있음</p></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3352452/"><b>코믹월드 WINTER 2026</b><span>경기 · 12.12~12.13</span></a><a href="/festival/4076709/"><b>문구전 2026 겨울</b><span>경기 · 12.19~12.20</span></a><a href="/festival/2802702/"><b>포천백운계곡 동장군축제</b><span>경기 · 12.24~02.09</span></a><a href="/festival/3049823/"><b>제4회 겨울엔 양평</b><span>경기 · 12.31~12.31</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

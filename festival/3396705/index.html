@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#115e67}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/울산문화박람회" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/울산문화박람회,35.5556181512,129.1316552505" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/울산문화박람회,35.5556181512,129.1316552505" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>2026 울산문화박람회는 「나의 울산, 우리의 도시」를 슬로건으로, 시민 한 사람 한 사람의 일상과 이야기가 모여 도시의 문화가 되는 과정을 함께 나누는 종합 문화축제이다. 2025년 7월 「반구천의 암각화」가 유네스코 세계유산에 등재되면서 울산은 오랜 역사와 현대 문화가 공존하는 도시로 주목받고 있다. 선사시대 사람들이 바위에 자신들의 삶을 새겼듯, 오늘의 울산 사람들도 각자의 자리에서 저마다의 방식으로 도시의 문화를 새겨 가고 있다. 올해 박람회는 「나의 울산」에서 출발한 개개인의 문화가 「우리의 도시」라는 공동의 자산으로 이어지는 흐름에 주목한다. 이번 박람회의 핵심 가치는 「함께 성장하는 문화 거버넌스」이다. 시민과 지역 문화예술인, 문화기업, 대학, 공공기관이 기획부터 운영까지 함께 참여해, 일방적으로 보여주는 전시를 넘어 모두가 함께 만들어 가는 문화의 장을 펼친다. 아울러 전국 문화도시 관계자들과의 교류 프로그램을 통해 울산의 문화도시 경험을 나누고 지역 간 협력의 폭을 넓혀 간다. 2026 울산문화박람회는 시민이 문화의 주체로서 도시의 내일을 그려 가는 문화도시 울산의 대표 문화 플랫폼으로 자리매김하고자 한다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요프로그램</dt><dd><span>문화콘텐츠관 전시(미래도시관 / 지역문화관 등)</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>문화도시 울산 포럼 / 비즈니스 매칭 프로그램 / 시민 참여형 프로그램(5개 구·군 대표 콘텐츠) / 이벤트 존 / 문화공연 등</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요프로그램</span><div class="v">문화콘텐츠관 전시(미래도시관 / 지역문화관 등)</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>문화도시 울산 포럼</span><span>비즈니스 매칭 프로그램</span><span>시민 참여형 프로그램(5개 구·군 대표 콘텐츠)</span><span>이벤트 존</span><span>문화공연 등</span></div></div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3578130/"><b>울산 크리스마스 마켓</b><span>울산 · 11.27~12.26</span></a><a href="/festival/2933428/"><b>울산 성남동 눈꽃축제</b><span>울산 · 12.24~12.27</span></a><a href="/festival/141375/"><b>간절곶 해맞이</b><span>울산 · 12.31~01.01</span></a><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

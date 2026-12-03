@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4c1d95}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/제9회 전주가족영화제" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/제9회 전주가족영화제,35.8210538273,127.1422469345" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/제9회 전주가족영화제,35.8210538273,127.1422469345" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>전주가족영화제는 가족을 주제로 한 영화를 함께 관람하고 가족의 의미를 생각해보는 행사이다. 영화제는 개막식을 시작으로 5일 핵가족섹션은 청소년섹션으로 전북 지역 청소년들이 직접 제작한 영화로 부모님과 함께 관람하는 섹션이다. 전가족섹션은 전북 감독과 국내 감독이 함께 상영하는 섹션이다. 대가족섹션(대한민국을 대표하는 감독들로 구성된 섹션이다. 폐막식에는 시상식이 진행되며 모든 섹션은 상영 후 GV가 진행된다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>1. 개막식</span></dd></div><div><dt>기간</dt><dd><span>12월 4일 (금)</span></dd></div><div><dt>주요 프로그램</dt><dd><span>〈영광세탁소〉 / 〈입에서 손 떼기〉 / 〈국일다방〉 (이진우 감독·사회</span><span>최재성 외 3명 공연 개막작)</span></dd></div><div><dt>·</dt><dd><span>2. 핵가족섹션</span></dd></div><div><dt>기간</dt><dd><span>12월 5일 (토)</span></dd></div><div><dt>주요 프로그램</dt><dd><span>〈민들레를 피우는 방법〉 / 〈캐모마일〉 / 〈어쩌라고 빙빙〉 / 〈자격지심〉 / 〈틴트〉</span></dd></div><div><dt>·</dt><dd><span>3. 전가족섹션</span></dd></div><div><dt>기간</dt><dd><span>12월 5일 (토)</span></dd></div><div><dt>주요 프로그램</dt><dd><span>〈유등놀이〉 / 〈생일〉 / 〈영광세탁소〉 / 〈국일다방〉 / 〈입에서 손 떼기〉 / 〈잘가</span><span>안녕〉</span></dd></div><div><dt>·</dt><dd><span>4. 대가족섹션·폐막식</span></dd></div><div><dt>기간</dt><dd><span>12월 5일 (토)</span></dd></div><div><dt>주요 프로그램</dt><dd><span>〈그 여자가 데려갔어〉 / 〈엄마딸〉 / 〈슈퍼맨을 죽이는 법〉 / 〈예감은 틀리지 않는다〉</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>개막식</h3><div class="kv"><span class="k">기간</span><div class="v">12월 4일 (금)</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>〈영광세탁소〉</span><span>〈입에서 손 떼기〉</span><span>〈국일다방〉 (이진우 감독·사회, 최재성 외 3명 공연 개막작)</span></div></div></div></div><div class="pgroup"><h3>핵가족섹션</h3><div class="kv"><span class="k">기간</span><div class="v">12월 5일 (토)</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>〈민들레를 피우는 방법〉</span><span>〈캐모마일〉</span><span>〈어쩌라고 빙빙〉</span><span>〈자격지심〉</span><span>〈틴트〉</span></div></div></div></div><div class="pgroup"><h3>전가족섹션</h3><div class="kv"><span class="k">기간</span><div class="v">12월 5일 (토)</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>〈유등놀이〉</span><span>〈생일〉</span><span>〈영광세탁소〉</span><span>〈국일다방〉</span><span>〈입에서 손 떼기〉</span><span>〈잘가, 안녕〉</span></div></div></div></div><div class="pgroup"><h3>대가족섹션·폐막식</h3><div class="kv"><span class="k">기간</span><div class="v">12월 5일 (토)</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>〈그 여자가 데려갔어〉</span><span>〈엄마딸〉</span><span>〈슈퍼맨을 죽이는 법〉</span><span>〈예감은 틀리지 않는다〉</span></div></div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/2930662/"><b>부안 설(雪)숭어축제</b><span>전북 · 12.11~12.12</span></a><a href="/festival/4178087/"><b>제3회 익산 크리스마스 마켓</b><span>전북 · 12.18~12.25</span></a><a href="/festival/4115275/"><b>쿼드, 연극의 질문들：〈화염〉</b><span>서울 · 11.14~12.06</span></a><a href="/festival/4144190/"><b>2026 인천공항 온-아트 페스티벌</b><span>인천 · 12.05~12.05</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

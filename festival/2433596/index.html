@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#5b4523}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/왕가의 산책" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/왕가의 산책,37.458350712273,126.427699293474" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/왕가의 산책,37.458350712273,126.427699293474" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>인천국제공항에서 출국 전 만날 수 있는 전통문화행사인 왕가의 산책은 조선시대 궁중생활을 재현하는 행사이다. 제1여객터미널에서는 왕과 왕비가 궁궐을 산책하는 모습이 재현된다. 제2여객터미널에서는 조선 후기 무과 전시장에 거둥 왕과 무관의 행렬이 재현된다. 행사 종료 후 궁중 복식 및 의장물을 착용한 출연자들과 함께 기념사진을 찍을 수 있어 색다른 경험을 할 수 있다. </p><p>조선시대의 생활을 눈앞에서 직접 관람할 수 있어 특별한 재미를 선사하며 공항에서 진행되는 행사로 공항 방문객들에게 볼거리를 제공한다. 가족들과 함께 관람하기에도 좋은 행사이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>기간</dt><dd><span>2026/1/5~2026/12/31</span></dd></div><div><dt>장소</dt><dd><span>인천국제공항 제1여객터미널 출국장 면세구역</span></dd></div><div><dt>주요 프로그램</dt><dd><span>왕과 왕비가 궁궐을 산책하는 모습 재현</span></dd></div><div><dt>(11</dt><dd><span>00 16번게이트 → 한국전통문화센터 동관 / 14:00 14번 게이트 → 한국전통문화센터 서관)</span></dd></div><div><dt>기간</dt><dd><span>2026/1/5~2026/12/31</span></dd></div><div><dt>장소</dt><dd><span>인천국제공항 제2여객터미널 출국장 면세구역 한국 전통문화센터 동관 일대</span></dd></div><div><dt>주요 프로그램</dt><dd><span>조선시대 후기 무과 전시장에 거둥한 무관의 행렬 재현</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">기간</span><div class="v">2026/1/5~2026/12/31</div></div><div class="kv"><span class="k">장소</span><div class="v">인천국제공항 제1여객터미널 출국장 면세구역</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v">왕과 왕비가 궁궐을 산책하는 모습 재현 (11:00 16번게이트 → 한국전통문화센터 동관 / 14:00 14번 게이트 → 한국전통문화센터 서관)</div></div></div><div class="pgroup"><div class="kv"><span class="k">기간</span><div class="v">2026/1/5~2026/12/31</div></div><div class="kv"><span class="k">장소</span><div class="v">인천국제공항 제2여객터미널 출국장 면세구역 한국 전통문화센터 동관 일대</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v">조선시대 후기 무과 전시장에 거둥한 무관의 행렬 재현</div></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/75/4029575_image2_1.jpg" alt="인천_왕가의산책2026 (4).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/74/4029574_image2_1.jpg" alt="인천_왕가의산책2026 (3).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/54/4025154_image2_1.jpg" alt="인천_왕가의산책 (1).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/73/4029573_image2_1.jpg" alt="인천_왕가의산책2026 (2).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/72/4029572_image2_1.jpg" alt="인천_왕가의산책2026 (1).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3522322/"><b>오슬로우 빈티지 크리스마스 마켓</b><span>인천 · 12.04~12.20</span></a><a href="/festival/4144190/"><b>2026 인천공항 온-아트 페스티벌</b><span>인천 · 12.05~12.05</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#115e67}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/비건·할랄뷰티페어" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/비건·할랄뷰티페어,37.5118651508,127.0592035846" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/비건·할랄뷰티페어,37.5118651508,127.0592035846" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>&#x27;비건·할랄뷰티페어&#x27;는 2027년 5월 12일(수)부터 14일(금)까지 3일간 서울 코엑스 B홀에서 개최된다. 비건과 할랄을 비롯해 다양한 가치와 기준을 담은 뷰티 브랜드와 제품을 한자리에서 만나볼 수 있는 뷰티 전문 전시회로, 스킨케어, 메이크업, 이너뷰티 등 다양하 ㄴ분야의 제품을 직접 살펴보고 체험할 수 있다. 특히 평소 접하기 어려웠던 새로운 브랜드와 제품을 한자리에서 만나 직접 경험하고, 변화하는 뷰티 트렌드와 새로운 K-Beauty의 흐름을 가까이에서 발견할 수 있는 특별한 기회를 제공한다. 비건·할랄 뷰티에 관심 있는 소비자는 물론 새로운 뷰티 브랜드와 제품을 찾는 관람객, 바이어 및 업계 관계자까지 다양한 참여자가 함께하며, 다양한 뷰티의 가치와 가능성을 경험할 수 있는 자리이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>주요 프로그램</dt><dd><span>비건·할랄뷰티 관련 브랜드 및 제품 전시</span></dd></div><div><dt>부대 행사 및 프로그램</dt><dd><span>뷰티 제품 체험프로그램 / 현장 참여 이벤트 / 비건·할랄뷰티 관련 경품 이벤트(예정) / 온라인 연계 이벤트 운영 등</span></dd></div><div><dt>·</dt><dd><span>※ 상기 내용은 주최 측 사정에 의해 변경될 수 있음</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">비건·할랄뷰티 관련 브랜드 및 제품 전시</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>뷰티 제품 체험프로그램</span><span>현장 참여 이벤트</span><span>비건·할랄뷰티 관련 경품 이벤트(예정)</span><span>온라인 연계 이벤트 운영 등</span></div></div></div><p class="pnote">※ 상기 내용은 주최 측 사정에 의해 변경될 수 있음</p></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/4115275/"><b>쿼드, 연극의 질문들：〈화염〉</b><span>서울 · 11.14~12.06</span></a><a href="/festival/4108260/"><b>2026 HUG RUN 허그런</b><span>서울 · 12.05~12.05</span></a><a href="/festival/4178037/"><b>서울한국춤페스티벌</b><span>서울 · 12.07~12.08</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

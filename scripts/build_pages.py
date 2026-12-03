@@ -103,18 +103,164 @@ def homepage_url(raw: str) -> str:
     return url if re.match(r"https?://[\w.-]+", url) else ""
 
 
-def program_rows(text: str) -> list[tuple[str, list[str]]]:
-    rows = []
-    for line in clean(text).splitlines():
-        line = line.strip(" -•·")
-        if not line:
+# ── 프로그램 글 정리 ─────────────────────────────────────────────
+# 관광공사 '프로그램' 칸은 축제마다 형식이 제각각이다. 흔한 모양을 알아보고 구조로 바꾼다.
+#   "1. 메인프로그램" / "[이용요금]"          → 소제목
+#   "1. 메인프로그램 : 가, 나, 다"            → 소제목 + 항목
+#   "- 기간 : 12월 5일" / "산천어 체험 : …"   → 이름-값 줄
+#   "- 눈썰매" / "▸ …"                        → 항목
+#   "(11:00 16번 게이트 → …)"                  → 앞 줄에 이어 붙임
+#   "※ …"                                     → 작은 안내문
+#   빈 줄 뒤에 다시 "- 기간 : …"이 나오면      → 새 묶음
+SECTION_RE = re.compile(r"^(?:\d{1,2}[.)]|[①-⑳])\s*(.+)$")
+BRACKET_RE = re.compile(r"^[\[【<〈]\s*([^\]】>〉]{1,30})\s*[\]】>〉]\s*(.*)$")
+BULLET_RE = re.compile(r"^[-–•·*▸▶►◦○●□■]\s*(.+)$")
+KV_RE = re.compile(r"^([^:：]{1,22}?)\s*[:：]\s*(.+)$")
+PAREN_TAG_RE = re.compile(r"^\(([^()]{1,20})\)\s*(\S.+)$")
+CHIP_KEYS = ("프로그램", "내용", "행사", "체험", "구성", "운영")
+
+
+def split_parts(text: str, seps: tuple[str, ...]) -> list[str]:
+    """괄호 안은 건드리지 않고 구분자로 나눈다. '전시(캐릭터전, 콜라보전)'가 쪼개지지 않게."""
+    parts, buf, depth, i = [], "", 0, 0
+    while i < len(text):
+        ch = text[i]
+        if ch in "([〈「『":
+            depth += 1
+        elif ch in ")]〉」』" and depth:
+            depth -= 1
+        sep = next((s for s in seps if depth == 0 and text.startswith(s, i)), None)
+        if sep == "," and 0 < i < len(text) - 1 and text[i - 1].isdigit() and text[i + 1].isdigit():
+            sep = None  # 19,000원 같은 숫자 쉼표
+        if sep:
+            parts.append(buf.strip())
+            buf, i = "", i + len(sep)
             continue
-        if ":" in line:
-            head, body = line.split(":", 1)
-            rows.append((head.strip(), [x.strip() for x in body.split(",") if x.strip()]))
+        buf += ch
+        i += 1
+    parts.append(buf.strip())
+    return [p for p in parts if p]
+
+
+def as_chips(value: str, force: bool = False) -> list[str] | None:
+    """' / ' 또는 ', '로 나열된 값이면 항목 목록으로, 아니면 None."""
+    for seps in ((" / ", "/ ", " /"), (", ", ",")):
+        parts = split_parts(value, seps)
+        if len(parts) >= (2 if force else 3) and all(len(p) <= 40 for p in parts):
+            return parts
+    return None
+
+
+def good_key(k: str) -> bool:
+    """'이름 : 값'의 이름으로 볼 만한가. 시각(19:30)이나 괄호·따옴표 안의 콜론은 제외."""
+    if not re.search(r"[가-힣A-Za-z]", k) or re.match(r"^\d", k):
+        return False
+    if k.count("(") != k.count(")") or k.count("〈") != k.count("〉"):
+        return False
+    return k.count("'") % 2 == 0 and k.count("‘") == k.count("’")
+
+
+def parse_program(text: str) -> list[dict]:
+    sections: list[dict] = []
+    cur: dict | None = None
+    gap = False
+
+    def new(title: str = "") -> dict:
+        sec = {"title": title, "rows": []}
+        sections.append(sec)
+        return sec
+
+    for raw in clean(text).splitlines():
+        line = raw.strip()
+        if not line:
+            gap = bool(cur and cur["rows"])
+            continue
+        m = SECTION_RE.match(line) or BRACKET_RE.match(line)
+        if m and not re.match(r"^\d{1,2}[.)]\s*\d{1,2}[.)]", line):  # "12. 5." 같은 날짜는 제외
+            title, rest = m.group(1).strip(), (m.group(2) if m.re is BRACKET_RE else "")
+            title = title.rstrip(" :：")
+            kv = KV_RE.match(title) if m.re is SECTION_RE else None
+            if kv and good_key(kv.group(1)):
+                title, rest = kv.group(1).strip(), kv.group(2).strip()
+            cur, gap = new(title), False
+            if rest:
+                cur["rows"].append(("item", rest))
+            continue
+        if cur is None:
+            cur = new()
+        if line.startswith("※"):
+            cur["rows"].append(("note", line.lstrip("※ ").strip()))
+            continue
+        bm = BULLET_RE.match(line)
+        body = (bm.group(1).strip() if bm else line).lstrip(":： ")
+        if not body:
+            continue
+        if not bm and body.startswith("(") and body.endswith(")") and cur["rows"]:
+            kind, *vals = cur["rows"][-1]  # 앞 줄의 괄호 설명 → 이어 붙임
+            cur["rows"][-1] = (kind, *vals[:-1], vals[-1] + " " + body)
+            continue
+        if gap and not cur["title"]:
+            cur = new()
+        gap = False
+        kv = KV_RE.match(body)
+        tag = PAREN_TAG_RE.match(body)
+        if kv and good_key(kv.group(1)):
+            cur["rows"].append(("kv", kv.group(1).strip(), kv.group(2).strip()))
+        elif tag:  # "(원예체험) 국화심기, …" → 이름-값
+            cur["rows"].append(("kv", re.sub(r"\s+", " ", tag.group(1).strip()), tag.group(2).strip()))
         else:
-            rows.append(("", [line]))
-    return rows
+            cur["rows"].append(("item", body))
+    return [s for s in sections if s["title"] or s["rows"]]
+
+
+def render_program(text: str) -> str:
+    sections = parse_program(text)
+    if not sections:
+        return ""
+    # 소제목만 나열된 경우 ("1. 전시 2. 공연 …") → 번호 목록
+    if all(not s["rows"] for s in sections):
+        return '<ol class="plist">' + "".join(f"<li>{e(s['title'])}</li>" for s in sections) + "</ol>"
+    out = []
+    for s in sections:
+        body, items = [], []
+
+        def flush(before_kv: bool = False) -> None:
+            if not items:
+                return
+            if before_kv and len(items) == 1 and len(items[0]) <= 20:
+                body.append(f'<p class="plabel">{e(items[0])}</p>')  # 아래 목록의 머리말
+                items.clear()
+                return
+            short = all(len(x) <= 22 for x in items)
+            if len(items) == 1 and (chips := as_chips(items[0])):
+                body.append('<div class="chips">' + "".join(f"<span>{e(c)}</span>" for c in chips) + "</div>")
+            elif short and len(items) >= 3:
+                body.append('<div class="chips">' + "".join(f"<span>{e(c)}</span>" for c in items) + "</div>")
+            elif len(items) == 1 and len(items[0]) > 60:
+                body.append(f"<p>{e(items[0])}</p>")
+            else:
+                body.append('<ul class="plist">' + "".join(f"<li>{e(c)}</li>" for c in items) + "</ul>")
+            items.clear()
+
+        for row in s["rows"]:
+            if row[0] == "item":
+                items.append(row[1])
+                continue
+            flush(before_kv=row[0] == "kv")
+            if row[0] == "note":
+                body.append(f'<p class="pnote">※ {e(row[1])}</p>')
+            else:
+                _, k, v = row
+                chips = as_chips(v, force=any(w in k for w in CHIP_KEYS))
+                val = ('<div class="chips">' + "".join(f"<span>{e(c)}</span>" for c in chips) + "</div>") if chips else e(v)
+                body.append(f'<div class="kv"><span class="k">{e(k)}</span><div class="v">{val}</div></div>')
+        flush()
+        if not body:  # 내용 없는 소제목은 카드 없이 제목만
+            out.append(f'<h3 class="psub">{e(s["title"])}</h3>')
+            continue
+        head = f"<h3>{e(s['title'])}</h3>" if s["title"] else ""
+        out.append(f'<div class="pgroup">{head}{"".join(body)}</div>')
+    return '<div class="program">' + "".join(out) + "</div>"
 
 
 def related(items: list[dict], f: dict, today: str, n: int = 4) -> list[dict]:
@@ -139,7 +285,7 @@ def render(f: dict, d: dict, items: list[dict], today: str) -> str:
     tel = clean(it.get("sponsor1tel")) or f.get("tel", "")
     home = homepage_url(it.get("eventhomepage") or c.get("homepage", ""))
     lat, lng = c.get("mapy"), c.get("mapx")
-    programs = program_rows(it.get("program", ""))
+    programs = render_program(it.get("program", ""))
     sub = clean(it.get("subevent"))
     def usable(p: dict) -> bool:
         name_ = p.get("imgname") or ""
@@ -198,11 +344,9 @@ def render(f: dict, d: dict, items: list[dict], today: str) -> str:
 
     prog_html = ""
     if programs:
-        prog_html = "<section><h2>프로그램</h2><dl class=\"prog\">" + "".join(
-            f"<div><dt>{e(h) or '·'}</dt><dd>{''.join(f'<span>{e(x)}</span>' for x in xs)}</dd></div>"
-            for h, xs in programs) + "</dl></section>"
-    if sub:
-        prog_html += f"<section><h2>부대 행사</h2><p>{e(sub)}</p></section>"
+        prog_html = f"<section><h2>프로그램</h2>{programs}</section>"
+    if sub and (sub_html := render_program(sub)):
+        prog_html += f"<section><h2>부대 행사</h2>{sub_html}</section>"
 
     gallery = ""
     if photos:
@@ -270,9 +414,20 @@ section{{margin-top:34px}}
 h2{{font-size:20px;margin:0 0 12px}}
 .notice{{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}}
 .about p{{margin:0 0 12px;max-width:70ch}}
-dl.prog{{margin:0;display:flex;flex-direction:column;gap:12px}}
-dl.prog dt{{font-weight:700;font-size:14px}} dl.prog dd{{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}}
-dl.prog span{{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}}
+.program{{display:flex;flex-direction:column;gap:12px}}
+.pgroup{{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}}
+.pgroup h3{{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}}
+.pgroup h3::before{{content:"";width:4px;height:16px;border-radius:2px;background:{g2}}}
+.pgroup p{{margin:0;max-width:70ch}}
+.kv{{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}}
+.kv .k{{color:var(--muted);font-size:13px;padding-top:1px}}
+@media (max-width:560px){{.kv{{grid-template-columns:1fr;gap:2px}}}}
+.chips{{display:flex;flex-wrap:wrap;gap:6px}}
+.chips span{{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}}
+ul.plist,ol.plist{{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}}
+.pnote{{font-size:12px;color:var(--muted)}}
+.plabel{{font-weight:700;font-size:14px;margin-top:4px !important}}
+h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .gal{{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}}
 @media (max-width:600px){{.gal{{grid-template-columns:1fr 1fr}}}}
 .gal figure{{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}}

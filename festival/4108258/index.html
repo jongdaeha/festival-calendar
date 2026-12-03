@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#115e67}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 한글문화특별기획전 〈세종과 남준〉" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 한글문화특별기획전 〈세종과 남준〉,36.4917742203,127.2717369032" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 한글문화특별기획전 〈세종과 남준〉,36.4917742203,127.2717369032" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>2026 한글문화특별기획전 《세종과 남준》은 500여 년의 시간을 뛰어 넘어 두 인물을 조명한다. 세종대왕의 한글창제, 백남준의 비디오아트를 통해 소통의 혁신을 이뤄낸 두 혁신가의 창의성과 혁신성을 다루는 기획 전시이다. 오는 10월 9일부터 11월 8일까지 비엔날레전시관에서 경험할 수 있으며, 화~일 14시, 16시 시민도슨트의 전시해설도 들을 수 있다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>1. 개막식</span></dd></div><div><dt>기간</dt><dd><span>2026.10.09.(금) 15:00</span></dd></div><div><dt>장소</dt><dd><span>비엔날레전시관 일원</span></dd></div><div><dt>주요 프로그램</dt><dd><span>전시 투어 및 작품 소개 등</span></dd></div><div><dt>·</dt><dd><span>2. 주말체험 - 나도 한글장난감아티스트</span></dd></div><div><dt>기간</dt><dd><span>2026.10.09.(금)~2026.11.08.(일) 매주 주말</span></dd></div><div><dt>장소</dt><dd><span>비엔날레 전시관</span></dd></div><div><dt>주요 프로그램</dt><dd><span>장난감 분해 및 조립을 통해 창의력을 키우는 새활용 체험 프로그램</span></dd></div><div><dt>·</dt><dd><span>※ 사전 신청자 대상 (온라인 사전 신청 예정)</span></dd></div><div><dt>·</dt><dd><span>3. 한글 시민 도슨트</span></dd></div><div><dt>기간</dt><dd><span>2026.10.09.(금)~2026.11.08.(일) / 화요일~일요일 14:00</span><span>16:00</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>개막식</h3><div class="kv"><span class="k">기간</span><div class="v">2026.10.09.(금) 15:00</div></div><div class="kv"><span class="k">장소</span><div class="v">비엔날레전시관 일원</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v">전시 투어 및 작품 소개 등</div></div></div><div class="pgroup"><h3>주말체험 - 나도 한글장난감아티스트</h3><div class="kv"><span class="k">기간</span><div class="v">2026.10.09.(금)~2026.11.08.(일) 매주 주말</div></div><div class="kv"><span class="k">장소</span><div class="v">비엔날레 전시관</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v">장난감 분해 및 조립을 통해 창의력을 키우는 새활용 체험 프로그램</div></div><p class="pnote">※ 사전 신청자 대상 (온라인 사전 신청 예정)</p></div><div class="pgroup"><h3>한글 시민 도슨트</h3><div class="kv"><span class="k">기간</span><div class="v">2026.10.09.(금)~2026.11.08.(일) / 화요일~일요일 14:00, 16:00</div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/2515174/"><b>2026 전국민 AI 페스티벌</b><span>서울 · 12.11~12.13</span></a><a href="/festival/3352452/"><b>코믹월드 WINTER 2026</b><span>경기 · 12.12~12.13</span></a><a href="/festival/3367405/"><b>비건·할랄뷰티페어</b><span>서울 · 05.12~05.14</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

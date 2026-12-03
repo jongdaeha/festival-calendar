@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4a5068}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/2026 라온페스타" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/2026 라온페스타,35.1474235264676,126.91694835998" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 라온페스타,35.1474235264676,126.91694835998" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>충장 라온페스타는 지난 2022년부터 충장상권활성화 사업 일환으로 충장로와 지하 상점가의 소비 촉진과 상권 내 방문객을 유도해 지역경제를 활성화 하기 위해 마련된 상권페스타이다. 남녀노소 누구나 함께 즐길 수 있는다양한 문화·체험 프로그램이 준비되어 있다. 라온페스타는 4월부터 매달 첫째 주 토요일에 진행되며 시간은 프로그램 별로 상이하다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>[상설]</span></dd></div><div><dt>·</dt><dd><span>충장K스타 챌린지 (금남로 차 없는 거리)</span></dd></div><div><dt>·</dt><dd><span>지하상가 문화의 날 (지하상가 만남의 광장)</span></dd></div><div><dt>·</dt><dd><span>도깨비장터 (충장로4-5가)</span></dd></div><div><dt>·</dt><dd><span>[특화]</span></dd></div><div><dt>·</dt><dd><span>8월의 크리스마스 (충장우체국)</span></dd></div><div><dt>·</dt><dd><span>온누리 페이백 이벤트 (충장우체국)</span></dd></div><div><dt>·</dt><dd><span>[메인콘서트]</span></dd></div><div><dt>·</dt><dd><span>라온락페스타 (금남로)</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>상설</h3><ul class="plist"><li>충장K스타 챌린지 (금남로 차 없는 거리)</li><li>지하상가 문화의 날 (지하상가 만남의 광장)</li><li>도깨비장터 (충장로4-5가)</li></ul></div><div class="pgroup"><h3>특화</h3><ul class="plist"><li>8월의 크리스마스 (충장우체국)</li><li>온누리 페이백 이벤트 (충장우체국)</li></ul></div><div class="pgroup"><h3>메인콘서트</h3><ul class="plist"><li>라온락페스타 (금남로)</li></ul></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3432658/"><b>함평 겨울빛축제</b><span>전남 · 12.18~12.31</span></a><a href="/festival/2614198/"><b>2027 ACE Fair</b><span>전남 · 09.23~09.26</span></a><a href="/festival/2828431/"><b>한강페스티벌</b><span>서울 · 12.19~12.27</span></a><a href="/festival/2802077/"><b>2026 과학영재교육 페스티벌</b><span>서울 · 12.23~12.23</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

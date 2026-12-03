@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#4a5068}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/김포 해병대 문화축제 in 대명항" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/김포 해병대 문화축제 in 대명항,37.6400140918,126.5394517250" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/김포 해병대 문화축제 in 대명항,37.6400140918,126.5394517250" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>김포 해병대 문화축제 in 대명항은 해병대 제2사단 주둔지라는 지역적 특성을 살려 해병대의 강인한 정신과 전통을 기리는 축제이다. 해병대 장비 전시와 군악대·의장대 공연을 비롯해 강철근육 선발대회, 군번줄·팔각모 만들기 등 다양한 프로그램이 펼쳐지며, 시민들이 해병대 문화를 직접 보고 느끼며 소통할 수 있는 자리가 마련된다. 또한 수산물직판장 옥상 광장에서는 제철 수산물과 로컬푸드, 셀프 바비큐 등 김포의 먹거리를 즐길 수 있는 &#x27;선셋야장&#x27;이 함께 운영된다. 해 질 무렵 대명항의 노을을 배경으로 야시장 분위기의 먹거리장터와 버스킹이 이어진다. 낮에는 해병대 문화를, 밤에는 노을과 먹거리를 즐기는 두 가지 테마의 축제를 한 공간에서 모두 만날 수 있는 특별한 시간이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>1. 주요 프로그램</span></dd></div><div><dt>·</dt><dd><span>해병대 장비 전시 및 체험, 군악대·의장대 공연, 선셋야장(대명항 직판장 옥상) 등</span></dd></div><div><dt>·</dt><dd><span>2. 부대 행사 및 프로그램</span></dd></div><div><dt>·</dt><dd><span>군복체험, 군번줄 만들기, 팔각모 만들기, 레이저 사격 체험 등</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>주요 프로그램</h3><div class="chips"><span>해병대 장비 전시 및 체험</span><span>군악대·의장대 공연</span><span>선셋야장(대명항 직판장 옥상) 등</span></div></div><div class="pgroup"><h3>부대 행사 및 프로그램</h3><div class="chips"><span>군복체험</span><span>군번줄 만들기</span><span>팔각모 만들기</span><span>레이저 사격 체험 등</span></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/73/4131173_image2_1.JPG" alt="2026 김포 해병대 문화축제 (4).JPG" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/74/4131174_image2_1.jpg" alt="2026 김포 해병대 문화축제 포스터.jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/72/4131172_image2_1.JPG" alt="2026 김포 해병대 문화축제 (3).JPG" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/70/4131170_image2_1.jpg" alt="2026 김포 해병대 문화축제 (1).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3352452/"><b>코믹월드 WINTER 2026</b><span>경기 · 12.12~12.13</span></a><a href="/festival/4076709/"><b>문구전 2026 겨울</b><span>경기 · 12.19~12.20</span></a><a href="/festival/2802702/"><b>포천백운계곡 동장군축제</b><span>경기 · 12.24~02.09</span></a><a href="/festival/3049823/"><b>제4회 겨울엔 양평</b><span>경기 · 12.31~12.31</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>

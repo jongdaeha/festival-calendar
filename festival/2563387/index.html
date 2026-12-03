@@ -47,9 +47,20 @@ section{margin-top:34px}
 h2{font-size:20px;margin:0 0 12px}
 .notice{font-size:13px;color:var(--muted);background:var(--surface-2);border-radius:10px;padding:8px 12px}
 .about p{margin:0 0 12px;max-width:70ch}
-dl.prog{margin:0;display:flex;flex-direction:column;gap:12px}
-dl.prog dt{font-weight:700;font-size:14px} dl.prog dd{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-dl.prog span{font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2px 9px}
+.program{display:flex;flex-direction:column;gap:12px}
+.pgroup{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pgroup h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.pgroup h3::before{content:"";width:4px;height:16px;border-radius:2px;background:#14532d}
+.pgroup p{margin:0;max-width:70ch}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px}
+.kv .k{color:var(--muted);font-size:13px;padding-top:1px}
+@media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;background:var(--surface-2);border-radius:8px;padding:3px 10px}
+ul.plist,ol.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.pnote{font-size:12px;color:var(--muted)}
+.plabel{font-weight:700;font-size:14px;margin-top:4px !important}
+h3.psub{margin:6px 0 -4px;font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 @media (max-width:600px){.gal{grid-template-columns:1fr 1fr}}
 .gal figure{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}
@@ -75,7 +86,7 @@ footer{padding-block:40px;color:var(--muted);font-size:12px}
     <div class="maps"><a class="btn" href="https://map.naver.com/p/search/단풍나무숲길 힐링축제" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/link/map/단풍나무숲길 힐링축제,36.7818719998,127.2303981117" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/단풍나무숲길 힐링축제,36.7818719998,127.2303981117" target="_blank" rel="noopener">길찾기</a></div>
   </div>
   <section class="about"><h2>축제 소개</h2><p>독립기념관 단풍나무숲길은 천안의 대표적인 가을 명소로, 약 3.2km 구간에 걸쳐 수천 그루의 단풍나무가 터널을 이루는 산책로이다. 10월 16일부터 11월 15일까지 매주 금, 토, 일 진행되는 독립기념관 단풍나무숲길 힐링축제는 가을철 독립기념관 일대의 자연경관과 역사를 결합하여 운영하는 문화 축제이다. 축제 기간에는 붉게 물든 단풍나무숲길을 중심으로 자연을 감상할 수 있는 산책 코스가 개방되며 다채로운 문화 행사가 함께 진행된다. 조선총독부철거부재전시공원 야간해설을 운영하여 역사적 교훈과 독립정신을 전달한다. 백범 김구 탄생 150주년을 기념하는 특별 야간 경관조명을 설치하고, 겨레의 탑을 배경으로 최신 미디어아트를 접목한 미디어파사드를 전시하여 관람객에게 특화된 야간 볼거리를 제공한다. 낮 시간의 숲길 힐링뿐만 아니라, 밤 시간의 조명과 미디어아트, 역사 해설이 어우러진 문화 공간을 제공한다. 이처럼 자연 속 휴식과 역사적 상징 공간이 결합하여 전 세대가 함께 즐길 수 있는 복합 힐링 축제이다.</p></section>
-  <section><h2>프로그램</h2><dl class="prog"><div><dt>·</dt><dd><span>1. 메인프로그램</span></dd></div><div><dt>·</dt><dd><span>단풍나무숲길 야간개장</span></dd></div><div><dt>·</dt><dd><span>2. 부대프로그램</span></dd></div><div><dt>·</dt><dd><span>단풍나무슾길 발자국 남기기, 겨레의 탑 미디어파사드, 문화공연</span></dd></div><div><dt>·</dt><dd><span>3. 소비자 참여 프로그램</span></dd></div><div><dt>·</dt><dd><span>단풍나무숲길 발자국 남기기, 단풍나무숲길 상시 포토존, 야광 페이스페인팅, 쓱쓱존</span></dd></div><div><dt>·</dt><dd><span>4. 기타 내용</span></dd></div><div><dt>·</dt><dd><span>대규모 유치행사, 지역상생 판매전, 태권도진흥재단 공연 등</span></dd></div></dl></section>
+  <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>메인프로그램</h3><ul class="plist"><li>단풍나무숲길 야간개장</li></ul></div><div class="pgroup"><h3>부대프로그램</h3><div class="chips"><span>단풍나무슾길 발자국 남기기</span><span>겨레의 탑 미디어파사드</span><span>문화공연</span></div></div><div class="pgroup"><h3>소비자 참여 프로그램</h3><div class="chips"><span>단풍나무숲길 발자국 남기기</span><span>단풍나무숲길 상시 포토존</span><span>야광 페이스페인팅</span><span>쓱쓱존</span></div></div><div class="pgroup"><h3>기타 내용</h3><div class="chips"><span>대규모 유치행사</span><span>지역상생 판매전</span><span>태권도진흥재단 공연 등</span></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/58/4132358_image2_1.png" alt="2026 단풍나무숲 힐링축제 포스터.png" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/1139979/"><b>논산양촌곶감축제</b><span>충남 · 12.11~12.13</span></a><a href="/festival/3067459/"><b>대천겨울바다사랑축제</b><span>충남 · 12.24~12.27</span></a><a href="/festival/2531702/"><b>겨울공주 군밤축제</b><span>충남 · 01.20~01.24</span></a><a href="/festival/2802702/"><b>포천백운계곡 동장군축제</b><span>경기 · 12.24~02.09</span></a></div></section>
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
