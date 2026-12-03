@@ -248,6 +248,21 @@ def fill_fees(items: list[dict], key: str | None, today: date) -> None:
     print(f"  요금 상세 조회 {calls}건")
 
 
+SITE = "https://gabolkka.com/"
+
+
+def write_sitemap(today: date) -> None:
+    """검색엔진에 알려 줄 페이지 목록. 매일 갱신 날짜(lastmod)를 바꿔 '내용이 바뀌었다'고 알린다."""
+    xml = "\n".join([
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        f"  <url><loc>{SITE}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>",
+        "</urlset>",
+        "",
+    ])
+    (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--from-file", help="API 대신 저장된 searchFestival2 응답(JSON)을 읽는다")
@@ -283,6 +298,8 @@ def main() -> None:
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"저장 완료: {OUT.relative_to(ROOT)} ({len(items)}건)")
+    if not args.from_file:
+        write_sitemap(today)
 
 
 if __name__ == "__main__":
