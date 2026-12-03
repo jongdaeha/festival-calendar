@@ -73,6 +73,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @media (max-width:640px){#themes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}#themes::-webkit-scrollbar{display:none}}
 select,.search input{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
 .search{margin-left:auto;flex:0 1 240px;min-width:0}
+@media (max-width:640px){.search{margin-left:0;flex:1 1 100%}}
 .search input{width:100%}
 .toggle{display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;user-select:none}
 .toggle input{accent-color:var(--lantern);width:16px;height:16px}
