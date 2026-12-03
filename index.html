@@ -118,6 +118,15 @@ select,.search input{font:inherit;color:var(--fg);background:var(--surface);bord
 .it .m{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
 .free{color:var(--good);font-weight:700}
 .none{padding:32px 16px;color:var(--muted);text-align:center}
+.results{margin-top:16px;overflow:hidden}
+.results-h{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.results-h b{font-size:15px}.results-h small{color:var(--muted);margin-right:auto}
+.results-h button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:3px 10px;font-size:12px}
+.rlist{max-height:340px;overflow:auto}
+.ri{display:grid;grid-template-columns:4px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;padding:10px 16px;text-align:left}
+.ri:hover{background:var(--surface-2)}.ri .s{align-self:stretch;border-radius:2px}
+.ri b{display:block;font-size:14px}.ri .m{font-size:12px;color:var(--muted)}
+.ri .dd{font-size:12px;font-weight:700;color:var(--lantern);white-space:nowrap}
 
 .sec{margin-top:44px}
 .sec-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
@@ -177,6 +186,7 @@ footer{padding-block:36px;color:var(--muted);font-size:12px}
 </div>
 
 <main class="wrap">
+  <section class="results box" id="results" aria-live="polite" hidden></section>
   <section class="main">
     <div class="box">
       <div class="cal-h">
@@ -235,7 +245,20 @@ const wd=TODAY.getUTCDay(), SAT=wd===0?add(TODAY,-1):add(TODAY,6-wd), SUN=add(SA
 let F=[];
 window.F_ALL=[];
 const S={theme:"all",region:"all",free:false,long:false,q:"",y:TODAY.getUTCFullYear(),m:TODAY.getUTCMonth(),sel:TODAY,shown:PAGE};
-const list=()=>{const q=S.q.trim();return F.filter(f=>(S.long||!f.long)&&(S.theme==="all"||f.tags.includes(S.theme))&&(S.region==="all"||f.region===S.region)&&(!S.free||f.free===true)&&(!q||(f.name+f.place).includes(q)))};
+const norm=s=>String(s||"").replace(/\s+/g,"").toLowerCase(); // 띄어쓰기 없이 비교 ("산천어 축제" = "산천어축제")
+const hit=(f,q)=>norm(f.name+f.place+f.region).includes(q);
+const list=()=>{const q=norm(S.q);return F.filter(f=>(S.long||!f.long)&&(S.theme==="all"||f.tags.includes(S.theme))&&(S.region==="all"||f.region===S.region)&&(!S.free||f.free===true)&&(!q||hit(f,q)))};
+// 검색어가 있으면 날짜·필터와 상관없이 끝나지 않은 축제 전체에서 찾아 목록으로 보여준다
+function results(){
+  const q=norm(S.q), box=$("results");
+  if(!q){box.hidden=true;return}
+  const L=F.filter(f=>f.end>=TODAY&&hit(f,q)).sort((a,b)=>a.start-b.start);
+  const dd=f=>{const t=Math.round((f.start-TODAY)/DAY);return t>0?`D-${t}`:"진행 중"};
+  box.innerHTML=`<div class="results-h"><b>‘${esc(S.q.trim())}’ 검색 결과 ${L.length}개</b><small>누르면 달력에서 그 날짜로 이동해요</small><button type="button" id="qClear">지우기</button></div>`+
+    (L.length?`<div class="rlist">${L.map(f=>`<button type="button" class="ri" data-go="${esc(f.id)}"><span class="s" style="background:${THEMES[f.theme][1]}"></span><span><b>${esc(f.name)}</b><span class="m">${esc(f.region)} · <span class="mono">${md(f.start)}–${md(f.end)}</span></span></span><span class="dd">${dd(f)}</span></button>`).join("")}</div>`
+      :`<div class="none">‘${esc(S.q.trim())}’(이)가 들어간 축제가 없어요. 다른 이름으로 찾아보세요.</div>`);
+  box.hidden=false;
+}
 const feeHtml=f=>f.free===true?'<span class="free">무료</span>':f.fee?esc(f.fee):"요금 정보 없음";
 const detailUrl=f=>"https://search.naver.com/search.naver?query="+encodeURIComponent(f.name);
 
@@ -295,16 +318,18 @@ function cards(){
   $("more").hidden=L.length<=S.shown;
   $("more").textContent=`더 보기 (${L.length-S.shown}개 남음)`;
 }
-function render(){filters();calendar();dayPanel();cards()}
+function render(){filters();results();calendar();dayPanel();cards()}
 
 document.addEventListener("click",e=>{
+  if(e.target.closest("#qClear")){S.q="";$("q").value="";render();return}
+  const go=e.target.closest("[data-go]"); if(go){const f=F.find(x=>x.id===go.dataset.go);if(f){S.sel=f.start<TODAY?TODAY:f.start;S.y=S.sel.getUTCFullYear();S.m=S.sel.getUTCMonth();if(f.long&&!S.long){S.long=true;$("longToo").checked=true}calendar();dayPanel();$("cal").scrollIntoView({behavior:"smooth",block:"start"})}return}
   const th=e.target.closest("[data-th]"); if(th){S.theme=th.dataset.th;S.shown=PAGE;render();return}
   const c=e.target.closest("[data-d]"); if(c){S.sel=new Date(+c.dataset.d);if(S.sel.getUTCMonth()!==S.m){S.y=S.sel.getUTCFullYear();S.m=S.sel.getUTCMonth()}calendar();dayPanel()}
 });
 $("region").onchange=e=>{S.region=e.target.value;S.shown=PAGE;render()};
 $("freeOnly").onchange=e=>{S.free=e.target.checked;S.shown=PAGE;render()};
 $("longToo").onchange=e=>{S.long=e.target.checked;S.shown=PAGE;render()};
-$("q").oninput=e=>{S.q=e.target.value;S.shown=PAGE;calendar();dayPanel();cards()};
+$("q").oninput=e=>{S.q=e.target.value;S.shown=PAGE;results();calendar();dayPanel();cards()};
 $("prev").onclick=()=>{S.m--;if(S.m<0){S.m=11;S.y--}calendar()};
 $("next").onclick=()=>{S.m++;if(S.m>11){S.m=0;S.y++}calendar()};
 $("goToday").onclick=()=>{S.sel=TODAY;S.y=TODAY.getUTCFullYear();S.m=TODAY.getUTCMonth();calendar();dayPanel()};
