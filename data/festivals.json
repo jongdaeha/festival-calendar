@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T14:35+09:00",
+ "updatedAt": "2026-12-03T15:05+09:00",
  "source": "tourapi",
  "count": 156,
  "items": [
@@ -11,7 +11,11 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 중구 정동길 3 (정동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4060301_image2_1.png",
    "tel": "02-766-7848",
    "free": false,
@@ -25,7 +29,11 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 중구 세종대로 40 (남대문로4가)",
-   "theme": "culture",
+   "theme": "tradition",
+   "tags": [
+    "tradition"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/99/4001599_image2_1.jpg",
    "tel": "02-3789-7402",
    "free": true,
@@ -39,7 +47,11 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 중구 을지로 281 (을지로7가)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/09/4046009_image2_1.png",
    "tel": "02-2153-0310, 0311 (12:00~13:00 점심시간)",
    "free": false,
@@ -53,7 +65,11 @@
    "region": "부산",
    "long": true,
    "place": "부산광역시 수영구 광안해변로 219 (광안동)",
-   "theme": "culture",
+   "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/97/4163097_image2_1.jpg",
    "tel": "051-610-6518",
    "free": true,
@@ -67,7 +83,11 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 종로구 인사동5길 10 (인사동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/4060435_image2_1.jpg",
    "tel": "02-953-0515",
    "free": false,
@@ -81,7 +101,12 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 종로구 종로 54 (관철동)",
-   "theme": "culture",
+   "theme": "tradition",
+   "tags": [
+    "tradition",
+    "perform"
+   ],
+   "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/57/4001657_image2_1.jpg",
    "tel": "행사장 02-319-1220운영사 02-737-6444",
    "free": true,
@@ -95,7 +120,12 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 중구 세종대로 99 (정동)",
-   "theme": "culture",
+   "theme": "tradition",
+   "tags": [
+    "tradition",
+    "perform"
+   ],
+   "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/79/4039379_image2_1.jpg",
    "tel": "02-6242-7402",
    "free": true,
@@ -109,7 +139,11 @@
    "region": "인천",
    "long": true,
    "place": "인천광역시 영종구 공항로 272 (운서동)",
-   "theme": "culture",
+   "theme": "tradition",
+   "tags": [
+    "tradition"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/76/4029576_image2_1.jpg",
    "tel": "032-743-0468",
    "free": true,
@@ -123,7 +157,11 @@
    "region": "전남",
    "long": true,
    "place": "전남광주통합특별시 여수시 선어시장길 6 (중앙동)",
-   "theme": "culture",
+   "theme": "nature",
+   "tags": [
+    "nature"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4067313_image2_1.jpg",
    "tel": "070-4337-5058",
    "free": true,
@@ -137,7 +175,11 @@
    "region": "경기",
    "long": true,
    "place": "경기도 안양시 만안구 예술공원로 180 (안양동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4054469_image2_1.jpg",
    "tel": "031-687-0548",
    "free": null,
@@ -151,7 +193,11 @@
    "region": "전남",
    "long": true,
    "place": "전남광주통합특별시 북구 하서로 50 (운암동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/85/4039885_image2_1.jpg",
    "tel": "062-412-1197",
    "free": true,
@@ -165,7 +211,11 @@
    "region": "경기",
    "long": true,
    "place": "경기도 파주시 탄현면 헤이리로 16",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image2_1.jpg",
    "tel": "031-870-9110",
    "free": true,
@@ -179,7 +229,11 @@
    "region": "인천",
    "long": true,
    "place": "인천광역시 제물포구 송현동",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020700",
    "image": "https://tong.visitkorea.or.kr/cms/resource/82/4055582_image2_1.png",
    "tel": "032-575-2526, 070-5001-0265",
    "free": null,
@@ -193,7 +247,11 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 강남구 봉은사로 531 (삼성동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4054090_image2_1.jpg",
    "tel": "010-8441-2371",
    "free": null,
@@ -207,7 +265,11 @@
    "region": "전남",
    "long": true,
    "place": "전남광주통합특별시 동구 금남로 245 (금남로1가)",
-   "theme": "culture",
+   "theme": "sport",
+   "tags": [
+    "sport"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/37/4040737_image2_1.jpg",
    "tel": "062-413-2535",
    "free": null,
@@ -221,7 +283,11 @@
    "region": "전남",
    "long": true,
    "place": "전남광주통합특별시 동구 충장로 94 (충장로2가)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4067301_image2_1.jpg",
    "tel": "062-413-1274",
    "free": null,
@@ -235,7 +301,11 @@
    "region": "경기",
    "long": true,
    "place": "경기도 안성시 보개면 남사당로 198-2",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/32/4039532_image2_1.jpg",
    "tel": "031-678-2518",
    "free": null,
@@ -249,7 +319,11 @@
    "region": "경기",
    "long": true,
    "place": "경기도 수원시 영통구 도청로 지하36 (이의동)",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/21/4058721_image2_1.png",
    "tel": "031-259-4724",
    "free": true,
@@ -263,7 +337,11 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 영등포구 여의동로 330 (여의도동)",
-   "theme": "culture",
+   "theme": "tradition",
+   "tags": [
+    "tradition"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/4058449_image2_1.png",
    "tel": "02-6953-9239",
    "free": null,
@@ -277,7 +355,11 @@
    "region": "충북",
    "long": true,
    "place": "충청북도 괴산군 괴산읍 충민로검승1길 6",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/07/4063007_image2_1.jpg",
    "tel": "043-299-9314",
    "free": true,
@@ -291,7 +373,11 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 종로구 세종대로 지하172 (세종로)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/74/4060474_image2_1.png",
    "tel": "02-2088-7218",
    "free": true,
@@ -305,7 +391,11 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 중구 을지로 지하12 (을지로1가)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/68/4059668_image2_1.jpg",
    "tel": "02-2133-2543",
    "free": true,
@@ -319,7 +409,11 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 종로구 효자로13길 45 (효자동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/70/4082670_image2_1.png",
    "tel": "02-723-0300",
    "free": true,
@@ -333,7 +427,11 @@
    "region": "부산",
    "long": true,
    "place": "부산광역시 해운대구 수영강변대로 120 (우동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/20/4064420_image2_1.jpg",
    "tel": "051-626-7002",
    "free": null,
@@ -347,7 +445,11 @@
    "region": "대전",
    "long": true,
    "place": "대전광역시 유성구 온천로 89 (봉명동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/30/4098430_image2_1.jpg",
    "tel": "042-383-6855042-672-6857",
    "free": null,
@@ -361,7 +463,11 @@
    "region": "제주",
    "long": true,
    "place": "제주특별자치도 제주시 1100로 2894-78 (연동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4073777_image2_1.jpg",
    "tel": "064-710-4300",
    "free": null,
@@ -375,7 +481,11 @@
    "region": "충남",
    "long": true,
    "place": "충청남도 홍성군 서부면 남당항로213번길 1-1",
-   "theme": "culture",
+   "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/72/4100472_image2_1.JPG",
    "tel": "",
    "free": null,
@@ -389,7 +499,11 @@
    "region": "전남",
    "long": true,
    "place": "전남광주통합특별시 북구 비엔날레로 111 (용봉동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/66/4105666_image2_1.jpg",
    "tel": "062-608-4500",
    "free": null,
@@ -403,7 +517,11 @@
    "region": "경기",
    "long": true,
    "place": "경기도 광명시 오리로347번길 5-6 (소하동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/72/4096372_image2_1.jpg",
    "tel": "02-6015-2592",
    "free": null,
@@ -417,7 +535,11 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 부산진구 시민공원로 73 (범전동)",
-   "theme": "culture",
+   "theme": "sport",
+   "tags": [
+    "sport"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/24/4109324_image2_1.jpg",
    "tel": "070-8065-4592",
    "free": null,
@@ -431,7 +553,11 @@
    "region": "경기",
    "long": false,
    "place": "경기도 가평군 가평읍 대곡리 174-3",
-   "theme": "culture",
+   "theme": "sport",
+   "tags": [
+    "sport"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/96/4105196_image2_1.jpg",
    "tel": "02-458-3315",
    "free": null,
@@ -445,7 +571,11 @@
    "region": "세종",
    "long": false,
    "place": "세종특별자치시 중앙공원로 60 (세종동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/46/4108746_image2_1.jpg",
    "tel": "044-850-8952",
    "free": null,
@@ -460,6 +590,11 @@
    "long": false,
    "place": "전남광주통합특별시 여수시 동문로 11 (군자동)",
    "theme": "light",
+   "tags": [
+    "light",
+    "tradition"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/84/4116784_image2_1.jpg",
    "tel": "070-8064-0807",
    "free": null,
@@ -473,7 +608,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 서초구 양재천로 33 (양재동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4120813_image2_1.jpg",
    "tel": "02-3486-4043",
    "free": null,
@@ -487,7 +626,11 @@
    "region": "경기",
    "long": false,
    "place": "경기도 파주시 문산읍 임진각로 148-40",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/23/4116823_image2_1.jpg",
    "tel": "02-6288-9245",
    "free": null,
@@ -502,6 +645,10 @@
    "long": false,
    "place": "충청남도 천안시 동남구 목천읍 독립기념관로 1",
    "theme": "nature",
+   "tags": [
+    "nature"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/58/4132358_image2_1.png",
    "tel": "041-560-0114",
    "free": null,
@@ -515,7 +662,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 종로구 동숭길 3 (동숭동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image2_1.jpg",
    "tel": "02-760-4850",
    "free": true,
@@ -530,6 +681,10 @@
    "long": false,
    "place": "서울특별시 노원구 동일로 1322-70 (상계동)",
    "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/3547735_image2_1.jpg",
    "tel": "02-2289-346102-2116-7143",
    "free": null,
@@ -543,7 +698,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 강동구 선사로 83-19 (천호동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/63/4147163_image2_1.jpg",
    "tel": "1644-6155",
    "free": null,
@@ -557,7 +716,11 @@
    "region": "전북",
    "long": false,
    "place": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-   "theme": "culture",
+   "theme": "tradition",
+   "tags": [
+    "tradition"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/62/4123062_image2_1.jpg",
    "tel": "063-232-9938",
    "free": null,
@@ -571,7 +734,12 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 중구 퇴계로34길 28 (필동2가)",
-   "theme": "culture",
+   "theme": "light",
+   "tags": [
+    "light",
+    "sport"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/48/4127748_image2_1.jpg",
    "tel": "02-6052-1002",
    "free": null,
@@ -585,7 +753,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 중구 회현동1가 100-115",
-   "theme": "culture",
+   "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/54/4120454_image2_1.jpg",
    "tel": "070-5226-0759",
    "free": null,
@@ -599,7 +771,11 @@
    "region": "전남",
    "long": false,
    "place": "전남광주통합특별시 함평군 함평읍 곤재로 27",
-   "theme": "culture",
+   "theme": "nature",
+   "tags": [
+    "nature"
+   ],
+   "code": "EV010500",
    "image": "https://tong.visitkorea.or.kr/cms/resource/06/4114406_image2_1.JPG",
    "tel": "061-320-2247",
    "free": null,
@@ -613,7 +789,11 @@
    "region": "경북",
    "long": false,
    "place": "경상북도 포항시 북구 선착로 78 (동빈1가)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/02/4117502_image2_1.jpg",
    "tel": "054-289-7852",
    "free": null,
@@ -627,7 +807,11 @@
    "region": "대구",
    "long": false,
    "place": "대구광역시 수성구 무학로 112 (두산동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/75/4116875_image2_1.jpg",
    "tel": "053-668-1541",
    "free": null,
@@ -641,7 +825,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 종로구 동숭길 122 (동숭동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/02/4115302_image2_1.png",
    "tel": "1577-0369",
    "free": null,
@@ -655,7 +843,11 @@
    "region": "경북",
    "long": false,
    "place": "경상북도 안동시 경동로 684 (운흥동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/52/4134352_image2_1.jpeg",
    "tel": "02-6678-9000",
    "free": null,
@@ -669,7 +861,12 @@
    "region": "충남",
    "long": false,
    "place": "충청남도 당진시 합덕읍 덕평로 379-9",
-   "theme": "nature",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit",
+    "nature"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4130047_image2_1.jpg",
    "tel": "041-360-6332",
    "free": null,
@@ -684,6 +881,10 @@
    "long": false,
    "place": "충청남도 부여군 부여읍 동남리",
    "theme": "nature",
+   "tags": [
+    "nature"
+   ],
+   "code": "EV010500",
    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4124969_image2_1.jpg",
    "tel": "041-830-2591",
    "free": null,
@@ -698,6 +899,10 @@
    "long": false,
    "place": "경상남도 창원시 마산합포구 월남동1가",
    "theme": "nature",
+   "tags": [
+    "nature"
+   ],
+   "code": "EV010500",
    "image": "https://tong.visitkorea.or.kr/cms/resource/54/4114954_image2_1.jpg",
    "tel": "055-225-2341",
    "free": null,
@@ -712,6 +917,10 @@
    "long": true,
    "place": "경기도 파주시 소리천로 67 (와동동)",
    "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/81/3566581_image2_1.jpg",
    "tel": "031-950-8433",
    "free": true,
@@ -726,6 +935,10 @@
    "long": false,
    "place": "서울특별시 중구 을지로 지하12 (을지로1가)",
    "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/12/4132112_image2_1.jpg",
    "tel": "대경사과원예농협 053-740-3033경상북도 스마트농업혁신과 054-880-3376",
    "free": null,
@@ -739,7 +952,12 @@
    "region": "경남",
    "long": false,
    "place": "경상남도 진주시 동진로 415 (충무공동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit",
+    "food"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/79/4136379_image2_1.jpg",
    "tel": "055-263-9637",
    "free": null,
@@ -753,7 +971,12 @@
    "region": "경북",
    "long": false,
    "place": "경상북도 안동시 도산면 월천길 301",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit",
+    "tradition"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/31/4109731_image2_1.jpg",
    "tel": "02-6951-0289",
    "free": null,
@@ -768,6 +991,10 @@
    "long": false,
    "place": "경북 청송군 청송읍 월막리 484-1",
    "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4117301_image2_1.JPG",
    "tel": "054-873-3686",
    "free": null,
@@ -781,7 +1008,11 @@
    "region": "경기",
    "long": false,
    "place": "경기도 수원시 영통구 광교중앙로 140 (하동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/86/4114586_image2_1.jpg",
    "tel": "02-6121-6229",
    "free": null,
@@ -795,7 +1026,11 @@
    "region": "울산",
    "long": false,
    "place": "울산광역시 울주군 울산역로 255",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/48/4128848_image2_1.jpg",
    "tel": "070-5080-2804",
    "free": null,
@@ -809,7 +1044,11 @@
    "region": "충북",
    "long": false,
    "place": "충청북도 괴산군 괴산읍 임꺽정로 92",
-   "theme": "culture",
+   "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/64/4127264_image2_1.jpg",
    "tel": "043-830-3463",
    "free": null,
@@ -823,7 +1062,12 @@
    "region": "제주",
    "long": false,
    "place": "제주특별자치도 서귀포시 서호남로 19-30 (서호동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit",
+    "nature"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/4114835_image2_1.png",
    "tel": "043-212-7893",
    "free": null,
@@ -837,7 +1081,12 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 부산진구 시민공원로 73 (범전동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit",
+    "tradition"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/63/4142163_image2_1.jpg",
    "tel": "070-8893-2437",
    "free": null,
@@ -851,7 +1100,11 @@
    "region": "충남",
    "long": false,
    "place": "충청남도 천안시 동남구 목천읍 독립기념관로 1",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/62/4130962_image2_1.jpg",
    "tel": "041-569-8013",
    "free": null,
@@ -865,7 +1118,11 @@
    "region": "경북",
    "long": false,
    "place": "경상북도 구미시 역전로",
-   "theme": "culture",
+   "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/59/4124759_image2_1.jpg",
    "tel": "054-480-2651~3",
    "free": null,
@@ -879,7 +1136,11 @@
    "region": "경남",
    "long": false,
    "place": "경상남도 김해시 장유로 551 (신문동)",
-   "theme": "culture",
+   "theme": "tradition",
+   "tags": [
+    "tradition"
+   ],
+   "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/3546549_image2_1.jpg",
    "tel": "055-330-3244",
    "free": null,
@@ -893,7 +1154,11 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 금정구 장전로12번길 55 (장전동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4184243_image2_1.jpg",
    "tel": "051-714-1469",
    "free": null,
@@ -907,7 +1172,11 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 해운대구 APEC로 55 (우동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/80/4093280_image2_1.jpg",
    "tel": "02-2602-8602",
    "free": null,
@@ -921,7 +1190,11 @@
    "region": "제주",
    "long": false,
    "place": "제주특별자치도 제주시 서광로2길 24 (오라일동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4132213_image2_1.jpg",
    "tel": "064-711-1002",
    "free": null,
@@ -936,6 +1209,10 @@
    "long": false,
    "place": "경상북도 울진군 죽변면 죽변항길 150",
    "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/26/4131426_image2_1.jpg",
    "tel": "054-789-5485~6",
    "free": null,
@@ -949,7 +1226,11 @@
    "region": "충남",
    "long": false,
    "place": "충청남도 공주시 당간지주길 21 (반죽동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/68/4140168_image2_1.jpg",
    "tel": "041-852-1321",
    "free": null,
@@ -963,7 +1244,11 @@
    "region": "경기",
    "long": false,
    "place": "경기도 안성시 죽산면 용설호수길 101",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/50/4130950_image2_1.jpg",
    "tel": "031-677-2554",
    "free": null,
@@ -977,7 +1262,11 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 중구 세종대로 119 (태평로1가)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/31/4144231_image2_1.jpg",
    "tel": "070-7178-5840",
    "free": true,
@@ -991,7 +1280,11 @@
    "region": "경기",
    "long": false,
    "place": "경기도 김포시 대곶면 대명항1로 110-36",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/71/4131171_image2_1.jpg",
    "tel": "031-980-5110",
    "free": null,
@@ -1005,7 +1298,11 @@
    "region": "경남",
    "long": false,
    "place": "경상남도 창원시 마산합포구 용마산길 12 (산호동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/68/4127768_image2_1.png",
    "tel": "055-240-4522",
    "free": null,
@@ -1020,6 +1317,10 @@
    "long": false,
    "place": "부산광역시 수영구 광안해변로 219 (광안동)",
    "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/92/4107992_image2_1.jpg",
    "tel": "051-713-5000",
    "free": null,
@@ -1033,7 +1334,11 @@
    "region": "경기",
    "long": false,
    "place": "경기도 여주시 산북면 금품1로 36",
-   "theme": "culture",
+   "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/83/4116983_image2_1.jpg",
    "tel": "031-883-0031",
    "free": null,
@@ -1047,7 +1352,11 @@
    "region": "경기",
    "long": false,
    "place": "경기도 안산시 상록구 한양대학로 55 (사동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4133513_image2_1.jpg",
    "tel": "02-780-6881",
    "free": null,
@@ -1061,7 +1370,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 종로구 북촌로5길 48 (화동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/36/4128436_image2_1.jpg",
    "tel": "02-2011-5742",
    "free": null,
@@ -1075,7 +1388,11 @@
    "region": "경북",
    "long": false,
    "place": "경상북도 경주시 황남동 104-1",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/09/4133309_image2_1.png",
    "tel": "02-6958-7225",
    "free": null,
@@ -1089,7 +1406,11 @@
    "region": "전남",
    "long": false,
    "place": "전남광주통합특별시 서구 천변좌로 238 (양동)",
-   "theme": "culture",
+   "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/65/4142165_image2_1.jpg",
    "tel": "062-413-1271",
    "free": null,
@@ -1103,7 +1424,12 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 서초구 강남대로 27 (양재동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit",
+    "food"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/38/4132038_image2_1.jpg",
    "tel": "02-6952-9498",
    "free": null,
@@ -1118,6 +1444,10 @@
    "long": false,
    "place": "서울 중구 태평로1가 1",
    "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/85/4139585_image2_1.jpg",
    "tel": "054-630-8706",
    "free": null,
@@ -1131,7 +1461,11 @@
    "region": "세종",
    "long": false,
    "place": "세종특별자치시 중앙공원로 60 (세종동)",
-   "theme": "culture",
+   "theme": "sport",
+   "tags": [
+    "sport"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/78/4137578_image2_1.jpg",
    "tel": "044-251-7113",
    "free": null,
@@ -1145,7 +1479,11 @@
    "region": "경남",
    "long": false,
    "place": "경상남도 창원시 마산합포구 돝섬1길 275 (월영동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/96/4142596_image2_1.jpg",
    "tel": "02-6953-7101",
    "free": null,
@@ -1159,7 +1497,11 @@
    "region": "충남",
    "long": false,
    "place": "충청남도 아산시 염치읍 은행나무길 293",
-   "theme": "light",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/37/4144137_image2_1.jpg",
    "tel": "041-540-2428",
    "free": null,
@@ -1173,7 +1515,11 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 동구 이순신대로 164 (초량동)",
-   "theme": "culture",
+   "theme": "sport",
+   "tags": [
+    "sport"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/4139461_image2_1.jpg",
    "tel": "070-4659-0409",
    "free": null,
@@ -1187,7 +1533,11 @@
    "region": "전남",
    "long": false,
    "place": "전남광주통합특별시 순천시 별미길 18 (남내동)",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/46/4147846_image2_1.jpg",
    "tel": "070-4902-8266",
    "free": null,
@@ -1201,7 +1551,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 종로구 동숭길 122 (동숭동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4115301_image2_1.png",
    "tel": "1577-0369",
    "free": false,
@@ -1215,7 +1569,11 @@
    "region": "대전",
    "long": false,
    "place": "대전광역시 서구 둔산대로 169 (만년동)",
-   "theme": "culture",
+   "theme": "sport",
+   "tags": [
+    "sport"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/02/4115202_image2_1.jpg",
    "tel": "010-4439-9252",
    "free": null,
@@ -1229,7 +1587,11 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 부산진구 시민공원로 73 (범전동)",
-   "theme": "culture",
+   "theme": "tradition",
+   "tags": [
+    "tradition"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/75/4113275_image2_1.jpg",
    "tel": "051-714-1508",
    "free": null,
@@ -1243,7 +1605,11 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 해운대구 APEC로 30 (우동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/26/4135926_image2_1.png",
    "tel": "02-546-7378",
    "free": null,
@@ -1258,6 +1624,10 @@
    "long": false,
    "place": "경상북도 포항시 북구 해안로 48 (항구동)",
    "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/51/4130851_image2_1.jpg",
    "tel": "054-289-7852~6",
    "free": null,
@@ -1271,7 +1641,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 중구 을지로 281 (을지로7가)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/4135249_image2_1.jpg",
    "tel": "010-3489-3637",
    "free": null,
@@ -1285,7 +1659,11 @@
    "region": "인천",
    "long": false,
    "place": "인천광역시 남동구 예술로 149 (구월동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/00/4118300_image2_1.jpg",
    "tel": "070-4895-0879",
    "free": null,
@@ -1299,7 +1677,11 @@
    "region": "강원",
    "long": false,
    "place": "강원특별자치도 원주시 남산로218번길 7 (학성동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/75/4163075_image2_1.png",
    "tel": "033-250-2987",
    "free": null,
@@ -1314,6 +1696,10 @@
    "long": false,
    "place": "서울특별시 서초구 강남대로 27 (양재동)",
    "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/59/4155259_image2_1.jpg",
    "tel": "02-6405-3641",
    "free": null,
@@ -1327,7 +1713,12 @@
    "region": "서울",
    "long": true,
    "place": "서울특별시 중구 세종대로21길 30 (태평로1가)",
-   "theme": "light",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit",
+    "light"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/4103061_image2_1.jpg",
    "tel": "02-724-6319",
    "free": false,
@@ -1341,7 +1732,11 @@
    "region": "전남",
    "long": false,
    "place": "전남광주통합특별시 무안군 삼향읍 대죽서로16번길 16",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/08/4131308_image2_1.JPG",
    "tel": "061-450-5474",
    "free": null,
@@ -1355,7 +1750,11 @@
    "region": "경남",
    "long": false,
    "place": "경상남도 남해군 삼동면 독일로 182",
-   "theme": "culture",
+   "theme": "sport",
+   "tags": [
+    "sport"
+   ],
+   "code": "EV030300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/48/4136448_image2_1.png",
    "tel": "051-740-4116",
    "free": null,
@@ -1369,7 +1768,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 강남구 남부순환로 3104 (대치동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/27/4118327_image2_1.png",
    "tel": "070-8611-9803",
    "free": null,
@@ -1383,7 +1786,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 종로구 인사동9길 26 (견지동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/60/4163260_image2_1.jpg",
    "tel": "02-6429-3818",
    "free": null,
@@ -1397,7 +1804,11 @@
    "region": "인천",
    "long": false,
    "place": "인천광역시 제물포구 월미로 33 (북성동1가)",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/10/4151210_image2_1.jpg",
    "tel": "010-9265-3796",
    "free": null,
@@ -1411,7 +1822,12 @@
    "region": "경기",
    "long": false,
    "place": "경기도 수원시 권선구 세화로134번길 37 (서둔동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit",
+    "food"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/09/4106209_image2_1.jpg",
    "tel": "031-774-3312",
    "free": null,
@@ -1426,6 +1842,10 @@
    "long": false,
    "place": "전북특별자치도 순창군 순창읍 장류로 55",
    "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/39/3515039_image2_1.jpg",
    "tel": "063-653-1827",
    "free": null,
@@ -1439,7 +1859,11 @@
    "region": "전북",
    "long": false,
    "place": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-   "theme": "culture",
+   "theme": "tradition",
+   "tags": [
+    "tradition"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/25/4151225_image2_1.jpg",
    "tel": "063-232-9938",
    "free": null,
@@ -1453,7 +1877,11 @@
    "region": "강원",
    "long": false,
    "place": "강원특별자치도 강릉시 단오장길 1 (노암동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/82/4124982_image2_1.jpg",
    "tel": "033-641-1593",
    "free": null,
@@ -1467,7 +1895,11 @@
    "region": "울산",
    "long": false,
    "place": "울산광역시 울주군 삼남읍 울산역로 255",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/24/4144124_image2_1.jpg",
    "tel": "052-255-1946",
    "free": null,
@@ -1481,7 +1913,11 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 해운대구 수영강변대로 120 (우동)",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/4130849_image2_1.png",
    "tel": "070-4680-1718",
    "free": null,
@@ -1495,7 +1931,11 @@
    "region": "경남",
    "long": false,
    "place": "경상남도 거제시 옥포로6길 16 (옥포동)",
-   "theme": "culture",
+   "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
    "tel": "0507-1312-9577",
    "free": null,
@@ -1509,7 +1949,11 @@
    "region": "울산",
    "long": false,
    "place": "울산광역시 남구 대공원로 94 (옥동)",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/40/4153340_image2_1.jpg",
    "tel": "052-271-8701",
    "free": true,
@@ -1523,7 +1967,12 @@
    "region": "경남",
    "long": false,
    "place": "경상남도 통영시 산양읍",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform",
+    "nature"
+   ],
+   "code": "EV020800",
    "image": "https://tong.visitkorea.or.kr/cms/resource/10/4163310_image2_1.png",
    "tel": "051-790-9433",
    "free": null,
@@ -1538,6 +1987,10 @@
    "long": false,
    "place": "부산광역시 해운대구 중동 1411-14",
    "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/41/4155841_image2_1.jpg",
    "tel": "051-749-4062",
    "free": true,
@@ -1551,7 +2004,11 @@
    "region": "전북",
    "long": false,
    "place": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/65/4163165_image2_1.jpg",
    "tel": "063-232-9938",
    "free": null,
@@ -1565,7 +2022,11 @@
    "region": "경북",
    "long": false,
    "place": "경상북도 칠곡군 왜관읍 중앙로8길 10",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4153643_image2_1.jpg",
    "tel": "054-979-3211",
    "free": true,
@@ -1580,6 +2041,11 @@
    "long": false,
    "place": "부산광역시 중구 광복로 72-1 (광복동2가)",
    "theme": "light",
+   "tags": [
+    "light",
+    "winter"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/83/4182583_image2_1.JPG",
    "tel": "051-600-4085",
    "free": true,
@@ -1593,7 +2059,11 @@
    "region": "인천",
    "long": false,
    "place": "인천광역시 제물포구 월미로 33 (북성동1가)",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/24/4136124_image2_1.jpg",
    "tel": "010-2258-9475",
    "free": false,
@@ -1607,7 +2077,11 @@
    "region": "대전",
    "long": false,
    "place": "대전광역시 유성구 어은로 27 (봉명동)",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/18/4181818_image2_1.jpg",
    "tel": "042-611-6134",
    "free": true,
@@ -1621,7 +2095,11 @@
    "region": "전북",
    "long": false,
    "place": "전북특별자치도 전주시 완산구 전주객사3길 74-25 (고사동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020800",
    "image": "https://tong.visitkorea.or.kr/cms/resource/79/4180879_image2_1.jpg",
    "tel": "062-253-4045",
    "free": true,
@@ -1635,7 +2113,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 마포구 월드컵로 251 (성산동)",
-   "theme": "culture",
+   "theme": "sport",
+   "tags": [
+    "sport"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/70/4109170_image2_1.jpg",
    "tel": "02-332-3997",
    "free": null,
@@ -1649,7 +2131,11 @@
    "region": "인천",
    "long": false,
    "place": "인천광역시 영종구 공항로 271 (운서동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/92/4144192_image2_1.jpg",
    "tel": "02-2138-0094",
    "free": true,
@@ -1664,6 +2150,10 @@
    "long": true,
    "place": "경기도 양평군 곱다니길 55-2",
    "theme": "winter",
+   "tags": [
+    "winter"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/82/4164382_image2_1.JPG",
    "tel": "031-775-5205",
    "free": null,
@@ -1677,7 +2167,11 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 해운대구 APEC로 55 (우동)",
-   "theme": "culture",
+   "theme": "sport",
+   "tags": [
+    "sport"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/64/4095564_image2_1.png",
    "tel": "070-4111-5620",
    "free": false,
@@ -1691,7 +2185,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 중구 퇴계로34길 28 (필동2가)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/40/4178040_image2_1.JPG",
    "tel": "1800-4746",
    "free": true,
@@ -1705,7 +2203,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 중구 을지로 281 (을지로7가)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/18/4165118_image2_1.jpg",
    "tel": "02-336-1876",
    "free": true,
@@ -1719,7 +2221,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 종로구 세종대로 지하172 (세종로)",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/78/4153378_image2_1.png",
    "tel": "02-3788-8168",
    "free": true,
@@ -1734,6 +2240,10 @@
    "long": false,
    "place": "충청남도 논산시 양촌면 양촌리",
    "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
    "tel": "041-730-2982, 2952, 2928",
    "free": true,
@@ -1747,7 +2257,11 @@
    "region": "전북",
    "long": false,
    "place": "전북특별자치도 부안군 부안읍 서외리",
-   "theme": "culture",
+   "theme": "winter",
+   "tags": [
+    "winter"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4181801_image2_1.jpg",
    "tel": "010-4679-3810",
    "free": true,
@@ -1761,7 +2275,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 종로구 세종대로 지하172 (세종로)",
-   "theme": "culture",
+   "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image2_1.jpg",
    "tel": "02-2133-1936",
    "free": true,
@@ -1776,6 +2294,10 @@
    "long": false,
    "place": "서울특별시 중구 태평로1가",
    "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
    "tel": "02-3788-8168",
    "free": true,
@@ -1790,6 +2312,10 @@
    "long": false,
    "place": "서울특별시 중구 태평로 1가 1",
    "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image2_1.jpg",
    "tel": "02-904-1159",
    "free": true,
@@ -1803,7 +2329,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 중구 퇴계로34길 28 (필동2가)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020500",
    "image": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
    "tel": "02-6406-6009",
    "free": false,
@@ -1817,7 +2347,11 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 중구 광복로 72-1 (광복동2가)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/37/4166437_image2_1.jpg",
    "tel": "051-780-4151",
    "free": true,
@@ -1831,7 +2365,11 @@
    "region": "경기",
    "long": false,
    "place": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
    "tel": "02-6010-9536",
    "free": false,
@@ -1845,7 +2383,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 종로구 동숭길 122 (동숭동)",
-   "theme": "culture",
+   "theme": "perform",
+   "tags": [
+    "perform"
+   ],
+   "code": "EV020200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/4115261_image2_1.png",
    "tel": "1577-0369",
    "free": false,
@@ -1859,7 +2401,11 @@
    "region": "전북",
    "long": false,
    "place": "전북특별자치도 익산시 중앙로 12-151 (중앙동2가)",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/91/4178091_image2_1.png",
    "tel": "063-853-6783",
    "free": true,
@@ -1874,6 +2420,11 @@
    "long": false,
    "place": "전남광주통합특별시 함평군 함평읍 곤재로 27",
    "theme": "light",
+   "tags": [
+    "light",
+    "winter"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg",
    "tel": "061-320-2247",
    "free": true,
@@ -1887,7 +2438,12 @@
    "region": "강원",
    "long": false,
    "place": "강원특별자치도 횡성군 횡성읍 문예로 75",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas",
+    "light"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
    "tel": "033-808-8007033-808-8009",
    "free": true,
@@ -1901,7 +2457,11 @@
    "region": "경기",
    "long": false,
    "place": "경기도 고양시 일산서구 킨텍스로 217-59 (대화동)",
-   "theme": "culture",
+   "theme": "winter",
+   "tags": [
+    "winter"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image2_1.jpg",
    "tel": "02-6010-9536",
    "free": false,
@@ -1915,7 +2475,11 @@
    "region": "서울",
    "long": false,
    "place": "서울시 영등포구 여의도동 8",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
    "tel": "02-120",
    "free": true,
@@ -1929,7 +2493,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 강남구 테헤란로7길 22 (역삼동)",
-   "theme": "culture",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg",
    "tel": "02-559-3887",
    "free": true,
@@ -1943,7 +2511,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 중구 명동길 14 (명동2가)",
-   "theme": "culture",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/66/4113266_image2_1.jpg",
    "tel": "1644-7855",
    "free": true,
@@ -1957,7 +2529,12 @@
    "region": "충남",
    "long": false,
    "place": "충청남도 보령시 고잠2길 55 (신흑동)",
-   "theme": "culture",
+   "theme": "winter",
+   "tags": [
+    "winter",
+    "nature"
+   ],
+   "code": "EV010500",
    "image": "https://tong.visitkorea.or.kr/cms/resource/66/4184066_image2_1.jpg",
    "tel": "041-930-0891",
    "free": true,
@@ -1972,6 +2549,10 @@
    "long": false,
    "place": "대구광역시 수성구 무학로 112 (두산동)",
    "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/58/4173758_image2_1.JPG",
    "tel": "053-668-1504",
    "free": true,
@@ -1986,6 +2567,10 @@
    "long": false,
    "place": "울산광역시 중구 젊음의거리 15 (성남동)",
    "theme": "winter",
+   "tags": [
+    "winter"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image2_1.jpg",
    "tel": "010-4825-0560",
    "free": true,
@@ -1999,7 +2584,12 @@
    "region": "경기",
    "long": false,
    "place": "경기도 포천시 이동면 포화로 259",
-   "theme": "culture",
+   "theme": "winter",
+   "tags": [
+    "winter",
+    "nature"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/21/3580521_image2_1.jpg",
    "tel": "031-536-9917",
    "free": null,
@@ -2014,6 +2604,10 @@
    "long": false,
    "place": "울산광역시 울주군 서생면 대송리",
    "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/59/4180859_image2_1.jpg",
    "tel": "052-980-2236",
    "free": true,
@@ -2028,6 +2622,10 @@
    "long": false,
    "place": "강원특별자치도 강릉시 경포로 515 (안현동)",
    "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
    "tel": "033-640-5130",
    "free": true,
@@ -2041,7 +2639,11 @@
    "region": "경기",
    "long": false,
    "place": "경기도 양평군 양평읍 양평시장길 11-1",
-   "theme": "culture",
+   "theme": "winter",
+   "tags": [
+    "winter"
+   ],
+   "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/63/4173763_image2_1.jpg",
    "tel": "031-770-1072",
    "free": true,
@@ -2055,7 +2657,11 @@
    "region": "부산",
    "long": false,
    "place": "부산광역시 수영구 광안해변로 219 (광안동)",
-   "theme": "culture",
+   "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
    "tel": "051-987-1924",
    "free": true,
@@ -2069,7 +2675,11 @@
    "region": "대전",
    "long": false,
    "place": "대전광역시 유성구 대덕대로 480 (도룡동)",
-   "theme": "culture",
+   "theme": "sport",
+   "tags": [
+    "sport"
+   ],
+   "code": "EV030300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/4169049_image2_1.jpg",
    "tel": "042-580-1827",
    "free": false,
@@ -2084,6 +2694,10 @@
    "long": false,
    "place": "강원특별자치도 평창군 진부면 경강로 3562",
    "theme": "winter",
+   "tags": [
+    "winter"
+   ],
+   "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image2_1.jpg",
    "tel": "033-336-4000",
    "free": null,
@@ -2098,6 +2712,10 @@
    "long": false,
    "place": "강원특별자치도 화천군 화천읍 산천어길 137",
    "theme": "winter",
+   "tags": [
+    "winter"
+   ],
+   "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image2_1.jpg",
    "tel": "1688-3005",
    "free": null,
@@ -2112,6 +2730,11 @@
    "long": false,
    "place": "강원특별자치도 철원군 동송읍 장흥리 725",
    "theme": "winter",
+   "tags": [
+    "winter",
+    "sport"
+   ],
+   "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/18/4016918_image2_1.jpg",
    "tel": "033-455-7072",
    "free": false,
@@ -2125,7 +2748,12 @@
    "region": "충남",
    "long": false,
    "place": "충청남도 공주시 금벽로 368 (신관동)",
-   "theme": "culture",
+   "theme": "food",
+   "tags": [
+    "food",
+    "winter"
+   ],
+   "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image2_1.jpg",
    "tel": "041-840-8401",
    "free": true,
@@ -2140,6 +2768,10 @@
    "long": false,
    "place": "경상북도 상주시 삼백로 323 (복룡동)",
    "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/4184161_image2_1.jpg",
    "tel": "054-537-7529",
    "free": true,
@@ -2154,6 +2786,10 @@
    "long": false,
    "place": "충청북도 영동군 영동읍 영동천2길 1",
    "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
    "tel": "043-745-8922",
    "free": true,
@@ -2167,7 +2803,11 @@
    "region": "서울",
    "long": false,
    "place": "서울특별시 강남구 영동대로 513 (삼성동)",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/07/4105707_image2_1.jpg",
    "tel": "02-761-2586",
    "free": null,
@@ -2181,7 +2821,11 @@
    "region": "전남",
    "long": false,
    "place": "전남광주통합특별시 서구 상무누리로 30",
-   "theme": "culture",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/34/4147834_image2_1.jpg",
    "tel": "062-611-2242",
    "free": null,

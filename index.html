@@ -18,7 +18,9 @@
   --bg:#f4f6fa; --surface:#fff; --surface-2:#edf0f6; --line:#dfe3ec;
   --fg:#16192a; --muted:#646a82;
   --night:#14205a; --night-fg:#f2f4ff; --lantern:#ff6b4a;
-  --t-light:#f2a20c; --t-winter:#2f8fe0; --t-food:#e5484d; --t-culture:#8b5cf6; --t-nature:#1f9d6b;
+  --sun:#e5484d; --sat:#2f8fe0; --good:#1f9d6b;
+  --t-xmas:#d63a4a; --t-light:#e8a600; --t-food:#f07b1f; --t-winter:#29a8e0; --t-sport:#4f5bd5;
+  --t-perform:#8b5cf6; --t-exhibit:#0e9aa7; --t-tradition:#8a6d3b; --t-nature:#1f9d6b; --t-etc:#9aa0b4;
   --f-display:"Black Han Sans","Noto Sans KR",system-ui,sans-serif;
   --f-body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;
   --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
@@ -66,6 +68,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .theme{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:13px;display:flex;align-items:center;gap:6px}
 .theme i{width:8px;height:8px;border-radius:2px}
 .theme.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.theme small{font-size:11px;opacity:.6;font-variant-numeric:tabular-nums}
+.theme{white-space:nowrap;flex:none}
+@media (max-width:640px){#themes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}#themes::-webkit-scrollbar{display:none}}
 select,.search input{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
 .search{margin-left:auto;flex:0 1 240px;min-width:0}
 .search input{width:100%}
@@ -81,13 +86,13 @@ select,.search input{font:inherit;color:var(--fg);background:var(--surface);bord
 .nb:hover{border-color:var(--lantern)}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line)}
 .dow{font-size:11px;color:var(--muted);text-align:center;padding:6px 0}
-.dow.su{color:var(--t-food)}.dow.sa{color:var(--t-winter)}
+.dow.su{color:var(--sun)}.dow.sa{color:var(--sat)}
 .cell{border:0;border-top:1px solid var(--line);background:transparent;min-height:78px;padding:6px;text-align:left;display:flex;flex-direction:column;gap:5px;position:relative;min-width:0}
 .cell:hover{background:var(--surface-2)}
 .cell.out{opacity:.35}
 .cell.wk{background:color-mix(in srgb,var(--lantern) 4%,transparent)}
 .cell .n{font-family:var(--f-mono);font-size:12px}
-.cell.su .n{color:var(--t-food)}.cell.sa .n{color:var(--t-winter)}
+.cell.su .n{color:var(--sun)}.cell.sa .n{color:var(--sat)}
 .cell.today .n{background:var(--lantern);color:#fff;border-radius:6px;padding:0 5px;align-self:flex-start}
 .cell.sel{box-shadow:inset 0 0 0 2px var(--lantern);border-radius:6px}
 .dots{display:flex;flex-wrap:wrap;gap:3px}
@@ -108,7 +113,7 @@ select,.search input{font:inherit;color:var(--fg);background:var(--surface);bord
 .it .s{border-radius:2px}
 .it b{display:block;font-size:14px}
 .it .m{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
-.free{color:var(--t-nature);font-weight:700}
+.free{color:var(--good);font-weight:700}
 .none{padding:32px 16px;color:var(--muted);text-align:center}
 
 .sec{margin-top:44px}
@@ -194,13 +199,24 @@ footer{padding-block:36px;color:var(--muted);font-size:12px}
 
   <section class="src">
     <b>데이터 출처</b> · 한국관광공사 국문 관광정보 서비스(TourAPI). 매일 새벽 5시(한국 시간)에 자동으로 다시 받아와요.
-    테마는 축제 이름으로 자동 분류해서 일부 틀릴 수 있어요.
+    테마는 축제 이름과 관광공사 분류를 보고 자동으로 나눠서 일부 틀릴 수 있어요. 한 축제가 여러 테마에 같이 나올 수 있어요.
   </section>
   <footer>가볼까 · 일정은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 
 <script>
-const THEMES={all:["전체"],light:["빛·불꽃","var(--t-light)","#f2a20c","#c2410c"],winter:["겨울·눈","var(--t-winter)","#2f8fe0","#1e3a8a"],food:["먹거리","var(--t-food)","#e5484d","#9f1239"],culture:["문화·공연","var(--t-culture)","#8b5cf6","#4c1d95"],nature:["꽃·자연","var(--t-nature)","#1f9d6b","#14532d"]};
+// [이름, 점·막대 색, 카드 그라데이션 시작, 끝] — 순서대로 필터 버튼이 나온다
+const THEMES={all:["전체"],
+  xmas:["크리스마스·마켓","var(--t-xmas)","#e2556a","#8c1d2f"],
+  light:["빛·불꽃","var(--t-light)","#f2b01c","#b45309"],
+  winter:["겨울·눈","var(--t-winter)","#46b6e8","#1e4f8a"],
+  food:["먹거리","var(--t-food)","#f5893a","#9a3412"],
+  perform:["공연·영화","var(--t-perform)","#9b74f7","#4c1d95"],
+  exhibit:["전시·박람회","var(--t-exhibit)","#22b3bf","#115e67"],
+  tradition:["전통·역사","var(--t-tradition)","#a88a52","#5b4523"],
+  nature:["꽃·자연","var(--t-nature)","#34b27d","#14532d"],
+  sport:["걷기·달리기","var(--t-sport)","#6f79e6","#2e3592"],
+  etc:["체험·기타","var(--t-etc)","#8f96ad","#4a5068"]};
 const DAY=864e5, DOW="일월화수목금토", PAGE=12;
 const now=new Date(Date.now()+9*36e5);
 const TODAY=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()));
@@ -216,7 +232,7 @@ const wd=TODAY.getUTCDay(), SAT=wd===0?add(TODAY,-1):add(TODAY,6-wd), SUN=add(SA
 let F=[], heatMin=8;
 window.F_ALL=[];
 const S={theme:"all",region:"all",free:false,long:false,q:"",y:TODAY.getUTCFullYear(),m:TODAY.getUTCMonth(),sel:TODAY,shown:PAGE};
-const list=()=>{const q=S.q.trim();return F.filter(f=>(S.long||!f.long)&&(S.theme==="all"||f.theme===S.theme)&&(S.region==="all"||f.region===S.region)&&(!S.free||f.free===true)&&(!q||(f.name+f.place).includes(q)))};
+const list=()=>{const q=S.q.trim();return F.filter(f=>(S.long||!f.long)&&(S.theme==="all"||f.tags.includes(S.theme))&&(S.region==="all"||f.region===S.region)&&(!S.free||f.free===true)&&(!q||(f.name+f.place).includes(q)))};
 const feeHtml=f=>f.free===true?'<span class="free">무료</span>':f.fee?esc(f.fee):"요금 정보 없음";
 const detailUrl=f=>"https://search.naver.com/search.naver?query="+encodeURIComponent(f.name);
 
@@ -231,7 +247,9 @@ function kpis(){
   $("wkSub").textContent=`${md(SAT)}(토) – ${md(SUN)}(일) 기간에 열리는 축제`;
 }
 function filters(){
-  $("themes").innerHTML=Object.entries(THEMES).map(([k,v])=>`<button type="button" class="theme ${S.theme===k?"on":""}" data-th="${k}">${v[1]?`<i style="background:${v[1]}"></i>`:""}${v[0]}</button>`).join("");
+  const base=F.filter(f=>(S.long||!f.long)&&(S.region==="all"||f.region===S.region)&&(!S.free||f.free===true)&&f.end>=TODAY);
+  const cnt=k=>k==="all"?base.length:base.filter(f=>f.tags.includes(k)).length;
+  $("themes").innerHTML=Object.entries(THEMES).map(([k,v])=>`<button type="button" class="theme ${S.theme===k?"on":""}" data-th="${k}">${v[1]?`<i style="background:${v[1]}"></i>`:""}${v[0]} <small>${cnt(k)}</small></button>`).join("");
   const regs=[...new Set(F.map(f=>f.region))].sort((a,b)=>a.localeCompare(b,"ko"));
   $("region").innerHTML=`<option value="all">전국</option>`+regs.map(r=>`<option ${S.region===r?"selected":""}>${esc(r)}</option>`).join("");
   $("legend").innerHTML=Object.entries(THEMES).filter(([k])=>k!=="all").map(([,v])=>`<span><i style="background:${v[1]}"></i>${v[0]}</span>`).join("")+`<span><i style="background:var(--lantern);height:3px"></i>아래 선 = 축제가 특히 많은 날</span>`;
@@ -296,7 +314,7 @@ async function load(){
     const r=await fetch("data/festivals.json",{cache:"no-cache"});
     if(!r.ok) throw new Error(r.status);
     const data=await r.json();
-    F=data.items.map(f=>({...f,start:iso(f.start),end:iso(f.end),theme:THEMES[f.theme]?f.theme:"culture"}));
+    F=data.items.map(f=>({...f,start:iso(f.start),end:iso(f.end),theme:THEMES[f.theme]?f.theme:"etc",tags:((f.tags||[]).filter(t=>THEMES[t]).length?f.tags.filter(t=>THEMES[t]):[THEMES[f.theme]?f.theme:"etc"])}));
     window.F_ALL=F;
     const t=new Date(data.updatedAt);
     $("updated").textContent=`${t.getMonth()+1}월 ${t.getDate()}일 ${String(t.getHours()).padStart(2,"0")}:${String(t.getMinutes()).padStart(2,"0")} 갱신 · ${F.length}개`;

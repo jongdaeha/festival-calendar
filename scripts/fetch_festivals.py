@@ -44,12 +44,32 @@ REGIONS = [  # (주소 첫 단어 접두어, 짧은 이름) — 위에서부터 
     ("제주", "제주"),
 ]
 
-THEMES = [  # 제목 키워드로 테마 분류 — 위에서부터 먼저 맞는 것, 없으면 culture
-    ("light", ["빛", "불꽃", "일루미", "트리", "루미", "야경", "등불", "연등", "유등", "해맞이", "일출", "랜턴", "미디어아트"]),
-    ("winter", ["눈꽃", "눈썰매", "얼음", "송어", "산천어", "빙어", "썰매", "스키", "겨울축제", "겨울 축제", "눈 축제", "눈축제"]),
-    ("food", ["맛", "먹거리", "음식", "장터", "굴", "대게", "과메기", "방어", "김치", "한우", "딸기", "사과", "젓갈",
-              "전어", "꼬막", "막걸리", "와인", "커피", "빵", "떡", "곶감", "인삼", "고구마", "감귤", "수산물"]),
-    ("nature", ["꽃", "매화", "철쭉", "유채", "단풍", "억새", "갈대", "튤립", "국화", "철새", "숲", "생태", "동백"]),
+# 테마 분류: 제목 키워드가 먼저, 맞는 게 없으면 API 분류 코드(lclsSystm3)로 정한다.
+# 한 행사에 여러 테마가 붙을 수 있고(tags), 첫 번째가 대표 테마(theme)다. 위에 있을수록 우선.
+THEMES = [
+    ("xmas", ["크리스마스", "산타", "성탄", "마켓", "장터", "장(場)", "플리", "판매전", "그랜드세일", "야시장"]),
+    ("light", ["빛", "불꽃", "라이트", "일루미", "트리", "트윙클", "루미", "야경", "등불", "연등", "유등", "초롱",
+               "드론", "레이저", "미디어아트", "해맞이", "일출", "랜턴", "나이트", "밤길", "카운트다운"]),
+    ("food", ["맛", "먹거리", "음식", "푸드", "라면", "떡볶이", "디저트", "김장", "김치", "곶감", "사과", "군밤",
+              "대하", "수산물", "굴축제", "굴구이", "대게", "과메기", "방어", "한우", "딸기", "젓갈", "전어", "꼬막", "막걸리",
+              "우리술", "와인", "커피", "빵", "떡", "인삼", "고구마", "감귤", "홍탁", "농식품"]),
+    ("winter", ["겨울", "얼음", "눈꽃", "설(雪)", "송어", "산천어", "빙어", "썰매", "스키", "동장군", "윈터"]),
+    ("sport", ["마라톤", "러닝", "런트립", "허그런", "RUN", "걷기", "걷자", "트레킹", "트래킹", "체조", "레이스"]),
+    ("perform", ["공연", "콘서트", "뮤직", "음악", "영화제", "연극", "춤", "국악", "매직", "버스킹", "라이브",
+                 "거리예술", "페스티벌 청춘마이크"]),
+    ("exhibit", ["전시", "비엔날레", "박람회", "페어", "Fair", "기획전", "사진", "작품", "투어", "코믹"]),
+    ("tradition", ["전통", "민속", "수문장", "파수", "봉수", "의식", "국가유산", "역사", "왕궁", "왕가", "독립",
+                   "관찰사", "도자기", "분청"]),
+    ("nature", ["꽃", "국화", "매화", "철쭉", "유채", "단풍", "억새", "갈대", "튤립", "철새", "숲", "생태", "동백",
+                "정원", "계곡", "바다", "섬 "]),
+]
+CODE_THEME = [  # (분류 코드 접두어, 테마) — 키워드로 못 정했을 때
+    ("EV0103", "food"),     # 특산물 축제
+    ("EV0105", "nature"),   # 자연·꽃 축제
+    ("EV02", "perform"),    # 공연
+    ("EV0301", "exhibit"),  # 전시
+    ("EV0302", "exhibit"),  # 박람회
+    ("EV0303", "sport"),    # 스포츠
 ]
 
 
@@ -69,11 +89,20 @@ def region_of(addr: str, ldong: str = "") -> str:
     return LDONG.get(str(ldong or "").strip(), "기타")
 
 
-def theme_of(title: str) -> str:
-    for theme, words in THEMES:
-        if any(w in title for w in words):
-            return theme
-    return "culture"
+def themes_of(title: str, code: str = "") -> list[str]:
+    text = title.replace("스트리트", "")  # '스트리트' 안의 '트리'가 빛 테마로 잡히지 않게
+    flower_text = text.replace("불꽃", "").replace("눈꽃", "")  # '불꽃'·'눈꽃'의 '꽃'은 꽃 축제가 아님
+    tags = [t for t, words in THEMES if any(w in (flower_text if t == "nature" else text) for w in words)]
+    code = (code or "").strip()
+    for prefix, t in CODE_THEME:
+        if code.startswith(prefix):
+            if t not in tags:
+                tags.append(t)
+            if t == "exhibit":  # 전시·박람회로 등록된 행사는 전시를 대표 테마로
+                tags.remove(t)
+                tags.insert(0, t)
+            break
+    return tags or ["etc"]
 
 
 def ymd(s: str | None) -> str | None:
@@ -180,7 +209,9 @@ def normalize(raw: list[dict], today: date) -> list[dict]:
             "region": region_of(addr, it.get("lDongRegnCd", "")),
             "long": (date.fromisoformat(end) - date.fromisoformat(start)).days + 1 > LONG_DAYS,
             "place": addr,
-            "theme": theme_of(title),
+            "theme": (tags := themes_of(title, it.get("lclsSystm3", "")))[0],
+            "tags": tags,
+            "code": (it.get("lclsSystm3") or "").strip(),
             "image": (it.get("firstimage") or "").replace("http://", "https://"),
             "tel": (it.get("tel") or "").strip(),
             "free": None,
