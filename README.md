@@ -20,6 +20,9 @@ GitHub Actions (매일 05:00)
 | `scripts/fetch_festivals.py` | TourAPI 축제 목록 호출 → 지역·테마 분류 → JSON 저장 (표준 라이브러리만 사용) |
 | `scripts/build_pages.py` | 축제별 상세 페이지 + sitemap.xml 생성 (바뀐 축제만 상세 API 호출) |
 | `festival/<id>/` | 생성된 축제 상세 페이지 |
+| `scripts/build_site.py` | 모아보기(월·지역·테마), 블로그, 소개·개인정보처리방침·약관·문의 페이지 생성 (build_pages.py 가 끝에서 부름) |
+| `content/` | 직접 쓰는 블로그 글과 모아보기 소개글. 쓰는 법은 `content/README.md` |
+| `guide/` `month/` `region/` `theme/` `blog/` `about/` `privacy/` `terms/` `contact/` | 생성된 페이지 (직접 고치지 말 것, 매일 다시 만듦) |
 | `.github/workflows/update.yml` | 매일 자동 실행 + Pages 배포 |
 | `data/festivals.json` | 현재 데이터. 처음엔 테스트용 예시가 들어 있음 |
 | `tests/sample_response.json` | API 응답 모양의 예시. 키 없이 스크립트를 시험할 때 사용 |

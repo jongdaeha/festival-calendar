@@ -39,8 +39,18 @@ THEME = {  # index.html 의 THEMES 와 같은 이름·색
     "tradition": ("전통·역사", "#a88a52", "#5b4523"), "nature": ("꽃·자연", "#34b27d", "#14532d"),
     "sport": ("걷기·달리기", "#6f79e6", "#2e3592"), "etc": ("체험·기타", "#8f96ad", "#4a5068"),
 }
+REGION_SLUG = {  # build_site.py 의 지역 페이지 주소와 같게
+    "서울": "seoul", "부산": "busan", "대구": "daegu", "인천": "incheon", "광주": "gwangju", "대전": "daejeon",
+    "울산": "ulsan", "세종": "sejong", "경기": "gyeonggi", "강원": "gangwon", "충북": "chungbuk", "충남": "chungnam",
+    "전북": "jeonbuk", "전남": "jeonnam", "경북": "gyeongbuk", "경남": "gyeongnam", "제주": "jeju",
+}
 COMMERCIAL_OK = {"Type1", "Type3"}  # 공공누리 1·3유형만 광고가 붙은 사이트에 사용 가능
 DOW = "월화수목금토일"
+HUBS: set[str] = set()  # 실제로 만들어지는 지역·테마 페이지 주소 (main 에서 채움)
+
+
+def hub_link(path: str, text: str) -> str:
+    return f'<a href="{path}">{e(text)}</a>' if path in HUBS else e(text)
 
 
 def e(s) -> str:
@@ -276,6 +286,7 @@ def render(f: dict, d: dict, items: list[dict], today: str) -> str:
     name = f["name"]
     year = f["start"][:4]
     th_name, g1, g2 = THEME.get(f["theme"], THEME["etc"])
+    region_path = f"/region/{REGION_SLUG.get(f['region'], '-')}/"
     notice, overview = split_notice(clean(c.get("overview", "")))
     place = clean(it.get("eventplace")) or f["place"]
     addr = c.get("addr1") or f["place"]
@@ -325,7 +336,7 @@ def render(f: dict, d: dict, items: list[dict], today: str) -> str:
                               "availability": "https://schema.org/InStock"}
     crumbs_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "가볼까", "item": f"{SITE}/"},
-        {"@type": "ListItem", "position": 2, "name": f"{f['region']} 축제", "item": f"{SITE}/"},
+        {"@type": "ListItem", "position": 2, "name": f"{f['region']} 축제", "item": f"{SITE}{region_path if region_path in HUBS else '/'}"},
         {"@type": "ListItem", "position": 3, "name": name, "item": url}]}
 
     info = [("기간", f"{period} · {days}일간"), ("운영 시간", hours), ("장소", place),
@@ -438,7 +449,8 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .rel a:hover{{border-color:var(--lantern)}} .rel span{{font-size:12px;color:var(--muted)}}
 .cta{{margin-top:34px;text-align:center}}
 .cta a{{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}}
-footer{{padding-block:40px;color:var(--muted);font-size:12px}}
+footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}}
+.fnav{{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px}} .fnav a{{text-decoration:none}} .fnav a:hover{{text-decoration:underline}}
 </style>
 </head>
 <body>
@@ -446,7 +458,7 @@ footer{{padding-block:40px;color:var(--muted);font-size:12px}}
 <div class="hero" role="img" aria-label="{e(name)} 대표 사진"></div>
 <main class="wrap">
   <div class="head">
-    <p class="crumbs"><a href="/">가볼까</a> › {e(f['region'])} 축제 › {e(th_name)}</p>
+    <p class="crumbs"><a href="/">가볼까</a> › {hub_link(region_path, f"{f['region']} 축제")} › {hub_link(f"/theme/{f['theme']}/", th_name)}</p>
     <h1>{e(name)}</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">{e(th_name)}</span><span class="chip">{e(f['region'])}</span>{'<span class="chip">무료</span>' if f.get('free') is True else ''}</div>
     <dl class="info">{info_html}</dl>
@@ -457,7 +469,7 @@ footer{{padding-block:40px;color:var(--muted);font-size:12px}}
   {gallery}
   {rel_html}
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
-  <footer>정보 출처: 한국관광공사 TourAPI · 마지막 확인 {e(today)}<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
+  <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a>{hub_link(region_path, f"{f['region']} 축제") if region_path in HUBS else ""}<a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 {e(today)}<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
 (function(){{
@@ -477,8 +489,9 @@ def lastmod(f: dict, fallback: str) -> str:
     return f"{m[:4]}-{m[4:6]}-{m[6:8]}" if re.fullmatch(r"\d{8,14}", m) else fallback
 
 
-def write_sitemap(items: list[dict], today: str) -> None:
+def write_sitemap(items: list[dict], today: str, extra: list[tuple[str, str, str]] = ()) -> None:
     urls = [f"  <url><loc>{SITE}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq></url>"]
+    urls += [f"  <url><loc>{SITE}{p}</loc><lastmod>{lm}</lastmod><changefreq>{cf}</changefreq></url>" for p, lm, cf in extra]
     urls += [f"  <url><loc>{SITE}/festival/{f['id']}/</loc><lastmod>{lastmod(f, today)}</lastmod></url>" for f in items]
     xml = "\n".join(['<?xml version="1.0" encoding="UTF-8"?>',
                      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', *urls, "</urlset>", ""])
@@ -498,6 +511,8 @@ def main() -> None:
     if not targets:
         sys.exit(f"{args.only} 축제를 찾지 못했어요.")
 
+    import build_site  # 모아보기·블로그·소개 페이지 (API 호출 없음)
+    HUBS.update(build_site.hub_paths(items, today))
     fetcher = Fetcher(key)
     for f in targets:
         d = fetcher.get(f)
@@ -515,7 +530,7 @@ def main() -> None:
             if page_dir.is_dir() and page_dir.name not in keep:
                 shutil.rmtree(page_dir)
                 removed += 1
-        write_sitemap(items, today)
+        write_sitemap(items, today, build_site.build(items, today))
         print(f"  목록에서 빠진 축제 페이지 {removed}개 삭제, sitemap.xml 갱신")
     data_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"페이지 {len(targets)}개 생성 · 상세 새로 받음 {fetcher.fetched}건(API {fetcher.fetched * 3}회) · 저장본 재사용 {fetcher.reused}건")
