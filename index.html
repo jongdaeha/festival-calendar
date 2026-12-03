@@ -3,8 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>주말축제 캘린더</title>
+<title>가볼까 | 이번 주말 전국 축제 캘린더</title>
 <meta name="description" content="전국 지역 축제 일정을 날짜·지역·테마별로 모아 보는 캘린더. 한국관광공사 관광정보를 매일 자동으로 받아와요.">
+<meta property="og:title" content="가볼까 | 이번 주말 전국 축제 캘린더">
+<meta property="og:description" content="전국 지역 축제 일정을 날짜·지역·테마별로 한눈에. 매일 자동 갱신돼요.">
+<meta property="og:url" content="https://gabolkka.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
@@ -47,7 +52,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hero h1{font-family:var(--f-display);font-weight:400;font-size:clamp(34px,6vw,58px);line-height:1.1;margin:0;text-wrap:balance}
 .hero h1 span{color:var(--lantern)}
 .hero p{margin:10px 0 0;opacity:.8;max-width:44ch}
-.kpis{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:26px;max-width:640px}
 .kpi{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 16px;min-width:130px}
 .kpi small{display:block;font-size:11px;opacity:.75}
 .kpi b{font-family:var(--f-display);font-weight:400;font-size:28px}
@@ -72,7 +77,7 @@ select,.search input{font:inherit;color:var(--fg);background:var(--surface);bord
 .box{background:var(--surface);border:1px solid var(--line);border-radius:16px}
 .cal-h{display:flex;align-items:center;gap:8px;padding:14px 16px}
 .cal-h h2{margin:0;font-family:var(--f-display);font-weight:400;font-size:24px;margin-right:auto}
-.nb{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 10px}
+.nb{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 10px;white-space:nowrap}
 .nb:hover{border-color:var(--lantern)}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line)}
 .dow{font-size:11px;color:var(--muted);text-align:center;padding:6px 0}
@@ -87,7 +92,8 @@ select,.search input{font:inherit;color:var(--fg);background:var(--surface);bord
 .cell.sel{box-shadow:inset 0 0 0 2px var(--lantern);border-radius:6px}
 .dots{display:flex;flex-wrap:wrap;gap:3px}
 .dots i{width:7px;height:7px;border-radius:2px}
-.cnt{font-size:11px;color:var(--muted);margin-top:auto}
+.cnt{font-size:11px;color:var(--muted);margin-top:auto;white-space:nowrap}
+@media (max-width:560px){.cnt .u{display:none}.cell{min-height:64px;padding:5px 3px}.cal-h h2{font-size:20px}}
 .heat{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--lantern)}
 .legend{display:flex;gap:12px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
 .legend span{display:flex;align-items:center;gap:5px}
@@ -137,7 +143,7 @@ footer{padding-block:36px;color:var(--muted);font-size:12px}
 <header class="hero">
   <canvas id="sky" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div class="bar"><span class="logo">주말<b>축제</b></span><span class="sp"></span><span class="pill" id="updated">불러오는 중…</span></div>
+    <div class="bar"><span class="logo">가볼<b>까</b></span><span class="sp"></span><span class="pill" id="updated">불러오는 중…</span></div>
     <h1>이번 주말, <span>어디로</span> 갈까?</h1>
     <p>전국 지역 축제 일정을 날짜별로 모았어요. 날짜를 누르면 그날 열리는 축제를 볼 수 있어요.</p>
     <div class="kpis">
@@ -190,7 +196,7 @@ footer{padding-block:36px;color:var(--muted);font-size:12px}
     <b>데이터 출처</b> · 한국관광공사 국문 관광정보 서비스(TourAPI). 매일 새벽 5시(한국 시간)에 자동으로 다시 받아와요.
     테마는 축제 이름으로 자동 분류해서 일부 틀릴 수 있어요.
   </section>
-  <footer>주말축제 · 일정은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
+  <footer>가볼까 · 일정은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 
 <script>
@@ -242,7 +248,7 @@ function calendar(){
     const w=d.getUTCDay();
     const cls=[d.getUTCMonth()!==S.m&&"out",same(d,TODAY)&&"today",same(d,S.sel)&&"sel",w===0&&"su",w===6&&"sa",(w===0||w===6)&&"wk"].filter(Boolean).join(" ");
     const dots=ev.slice(0,8).map(f=>`<i style="background:${THEMES[f.theme][1]}"></i>`).join("");
-    h+=`<button type="button" class="cell ${cls}" data-d="${d.getTime()}" aria-label="${md(d)} 축제 ${ev.length}개"><span class="n">${d.getUTCDate()}</span><span class="dots">${dots}</span>${ev.length?`<span class="cnt">${ev.length}개</span>`:""}${ev.length>=heatMin?'<span class="heat"></span>':""}</button>`;
+    h+=`<button type="button" class="cell ${cls}" data-d="${d.getTime()}" aria-label="${md(d)} 축제 ${ev.length}개"><span class="n">${d.getUTCDate()}</span><span class="dots">${dots}</span>${ev.length?`<span class="cnt">${ev.length}<span class="u">개</span></span>`:""}${ev.length>=heatMin?'<span class="heat"></span>':""}</button>`;
   }
   $("cal").innerHTML=h;
 }
