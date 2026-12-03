@@ -100,7 +100,6 @@ select,.search input{font:inherit;color:var(--fg);background:var(--surface);bord
 .dots i{width:7px;height:7px;border-radius:2px}
 .cnt{font-size:11px;color:var(--muted);margin-top:auto;white-space:nowrap}
 @media (max-width:560px){.cnt .u{display:none}.cell{min-height:64px;padding:5px 3px}.cal-h h2{font-size:20px}}
-.heat{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--lantern)}
 .legend{display:flex;gap:12px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
 .legend span{display:flex;align-items:center;gap:5px}
 .legend i{width:8px;height:8px;border-radius:2px}
@@ -230,7 +229,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const $=id=>document.getElementById(id);
 const wd=TODAY.getUTCDay(), SAT=wd===0?add(TODAY,-1):add(TODAY,6-wd), SUN=add(SAT,1);
 
-let F=[], heatMin=8;
+let F=[];
 window.F_ALL=[];
 const S={theme:"all",region:"all",free:false,long:false,q:"",y:TODAY.getUTCFullYear(),m:TODAY.getUTCMonth(),sel:TODAY,shown:PAGE};
 const list=()=>{const q=S.q.trim();return F.filter(f=>(S.long||!f.long)&&(S.theme==="all"||f.tags.includes(S.theme))&&(S.region==="all"||f.region===S.region)&&(!S.free||f.free===true)&&(!q||(f.name+f.place).includes(q)))};
@@ -253,21 +252,19 @@ function filters(){
   $("themes").innerHTML=Object.entries(THEMES).map(([k,v])=>`<button type="button" class="theme ${S.theme===k?"on":""}" data-th="${k}">${v[1]?`<i style="background:${v[1]}"></i>`:""}${v[0]} <small>${cnt(k)}</small></button>`).join("");
   const regs=[...new Set(F.map(f=>f.region))].sort((a,b)=>a.localeCompare(b,"ko"));
   $("region").innerHTML=`<option value="all">전국</option>`+regs.map(r=>`<option ${S.region===r?"selected":""}>${esc(r)}</option>`).join("");
-  $("legend").innerHTML=Object.entries(THEMES).filter(([k])=>k!=="all").map(([,v])=>`<span><i style="background:${v[1]}"></i>${v[0]}</span>`).join("")+`<span><i style="background:var(--lantern);height:3px"></i>아래 선 = 축제가 특히 많은 날</span>`;
+  $("legend").innerHTML=Object.entries(THEMES).filter(([k])=>k!=="all").map(([,v])=>`<span><i style="background:${v[1]}"></i>${v[0]}</span>`).join("");
 }
 function calendar(){
   const L=list(), first=new Date(Date.UTC(S.y,S.m,1)), last=new Date(Date.UTC(S.y,S.m+1,0));
   $("mLabel").textContent=`${S.y}.${String(S.m+1).padStart(2,"0")}`;
   const g0=add(first,-first.getUTCDay()), weeks=Math.ceil((first.getUTCDay()+last.getUTCDate())/7);
   const days=[...Array(weeks*7)].map((_,i)=>{const d=add(g0,i);return {d,ev:L.filter(f=>on(f,d))}});
-  const counts=days.map(x=>x.ev.length).filter(Boolean).sort((a,b)=>a-b);
-  heatMin=Math.max(5,counts[Math.floor(counts.length*.8)]||5); // 이 달에서 상위 20% 정도인 날만 강조
   let h=DOW.split("").map((x,i)=>`<div class="dow ${i===0?"su":i===6?"sa":""}">${x}</div>`).join("");
   for(const {d,ev} of days){
     const w=d.getUTCDay();
     const cls=[d.getUTCMonth()!==S.m&&"out",same(d,TODAY)&&"today",same(d,S.sel)&&"sel",w===0&&"su",w===6&&"sa",(w===0||w===6)&&"wk"].filter(Boolean).join(" ");
     const dots=ev.slice(0,8).map(f=>`<i style="background:${THEMES[f.theme][1]}"></i>`).join("");
-    h+=`<button type="button" class="cell ${cls}" data-d="${d.getTime()}" aria-label="${md(d)} 축제 ${ev.length}개"><span class="n">${d.getUTCDate()}</span><span class="dots">${dots}</span>${ev.length?`<span class="cnt">${ev.length}<span class="u">개</span></span>`:""}${ev.length>=heatMin?'<span class="heat"></span>':""}</button>`;
+    h+=`<button type="button" class="cell ${cls}" data-d="${d.getTime()}" aria-label="${md(d)} 축제 ${ev.length}개"><span class="n">${d.getUTCDate()}</span><span class="dots">${dots}</span>${ev.length?`<span class="cnt">${ev.length}<span class="u">개</span></span>`:""}</button>`;
   }
   $("cal").innerHTML=h;
 }
