@@ -17,7 +17,9 @@ GitHub Actions (매일 05:00)
 | 파일 | 역할 |
 |---|---|
 | `index.html` | 사이트 화면. `data/festivals.json`을 불러와 달력·카드로 보여줌 |
-| `scripts/fetch_festivals.py` | TourAPI 호출 → 지역·테마 분류 → JSON 저장 (표준 라이브러리만 사용) |
+| `scripts/fetch_festivals.py` | TourAPI 축제 목록 호출 → 지역·테마 분류 → JSON 저장 (표준 라이브러리만 사용) |
+| `scripts/build_pages.py` | 축제별 상세 페이지 + sitemap.xml 생성 (바뀐 축제만 상세 API 호출) |
+| `festival/<id>/` | 생성된 축제 상세 페이지 |
 | `.github/workflows/update.yml` | 매일 자동 실행 + Pages 배포 |
 | `data/festivals.json` | 현재 데이터. 처음엔 테스트용 예시가 들어 있음 |
 | `tests/sample_response.json` | API 응답 모양의 예시. 키 없이 스크립트를 시험할 때 사용 |
@@ -58,9 +60,12 @@ python -m http.server 8000
 
 ## 동작 메모
 - **기간**: 120일 전에 시작한 축제부터 조회해서 진행 중인 축제도 잡아요. 끝난 지 31일 넘은 축제는 버려요.
-- **입장료**: 목록 API에는 요금이 없어서 `detailIntro2`로 따로 조회해요. 하루 호출 한도를 넘지 않도록
-  앞으로 60일 안에 열리는 축제만, 최대 200건까지 조회하고, 한 번 받은 요금은 다음 날 재사용해요.
-  필요 없으면 `--no-detail` 옵션을 붙이세요.
+- **축제 상세 페이지**: `scripts/build_pages.py`가 축제마다 `festival/<id>/index.html`을 만들어요.
+  상세 API(소개·프로그램·사진)는 **관광공사 목록의 수정 시각(`modified`)이 바뀐 축제나 새 축제만** 다시 불러요.
+  받은 상세는 `data/details/<id>.json`에 저장해 두고 재사용해요. 평소 하루 호출은 목록 6회 + 바뀐 축제 수 × 3회예요.
+  한 번에 새로 받는 축제는 최대 200개(`MAX_FETCH_PER_RUN`)이고, 호출이 실패하면 그날은 저장본으로 만들어요.
+- **입장료**: 별도 호출 없이 상세 정보(`usetimefestival`)에서 가져와요.
+- **사이트맵**: `build_pages.py`가 메인 + 축제 페이지 전체로 `sitemap.xml`을 만들어요. 목록에서 빠진 축제 페이지는 지워요.
 - **테마**: 제목 키워드(`THEMES`)로 먼저 나누고, 없으면 관광공사 분류 코드(`CODE_THEME`, `lclsSystm3`)로 정해요.
   한 축제에 여러 테마(`tags`)가 붙을 수 있고 첫 번째가 대표 테마예요. 틀린 게 보이면 키워드를 추가하면 돼요.
 - **지역**: 주소 첫 단어로 분류해요(`REGIONS` 목록).

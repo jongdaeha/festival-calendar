@@ -1,0 +1,92 @@
+{
+ "modified": "20261201142204",
+ "fetchedAt": "2026-12-03T17:01:19",
+ "common": {
+  "contentid": "3576410",
+  "contenttypeid": "15",
+  "title": "광복로 겨울빛 트리축제",
+  "createdtime": "20251128171222",
+  "modifiedtime": "20261201142204",
+  "tel": "051-600-4085",
+  "telname": "부산광역시 중구청",
+  "homepage": "https://litt.ly/gwangbok_treefestival",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/83/4182583_image2_1.JPG",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/83/4182583_image3_1.JPG",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "26",
+  "lDongSignguCd": "110",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "부산광역시 중구 광복로 72-1 (광복동2가)",
+  "addr2": "부산 광복로, 광복중앙로 일원",
+  "zipcode": "48954",
+  "mapx": "129.0327114585",
+  "mapy": "35.0985979131",
+  "mlevel": "6",
+  "overview": "부산의 겨울을 밝히는 대표 트리축제가 설레임과 찬란한 겨울빛을 담아 돌아왔다. 2026년 12월 4일 올해 단 한번의 하이라이트, 카운트다운과 함께 광복로가 빛으로 깨어나는 점등식을 시작으로 27년 1월 31일까지 '2026 광복로 겨울빛 트리축제'를 만나볼 수 있다. 축제 기간 동안 부산 지역 뮤지션들의 버스킹 공연, 시민이 직접 트리 불빛을 켜볼 수 있는 시민 참여 점등식 등 다채로운 거리 이벤트가 준비되어 있다. 12월 25일~26일 크리스마스 기간에는 크리스마스 아크릴 종 오너먼트 만들기, LED 미니 트리 만들기, 모루 오너먼트 키링 만들기와 같은 크리스마스 체험프로그램도 펼쳐지니 빠짐없이 즐길 수 있다."
+ },
+ "intro": {
+  "contentid": "3576410",
+  "contenttypeid": "15",
+  "sponsor1": "부산광역시 중구청",
+  "sponsor1tel": "051-600-4085",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20270131",
+  "playtime": "17:30 ~ 22:30",
+  "eventplace": "부산 광복로, 광복중앙로 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 점등식\n- 부산 대표 트리축제의 찬란한 겨울빛이 처음 켜지는 순간을 기념하여 다양한 공연과 퍼포먼스가 진행됩니다.\n\n2. 광복로 겨울빛 콘서트\n- 부산지역에서 활동하고 있는 뮤지션을이 연말연초, 크리스마스의 분위기와 어울리는 공연을 선보이는 버스킹 프로그램\n\n3. 체험 프로그램\n- 12월 25일~26일 누구나 참여할 수 있는 크리스마스 아크릴 종 오너먼트 만들기, LED 미니 트리 만들기, 모루 오너먼트 키링 만들기 프로그램(사전 예약 오픈 예정)\n\n4. 이벤트 프로그램\n- 시민 참여 점등식 :  시민들이 직접 트리의 불빛을 켜볼 수 있는 프로그램(사전 신청)\n- 산타클로스의 광복로 산책 : 12월 24일~25일 광복로 겨울빛 트리축제의 빛 조형물을 따라 산책하는 산타클로스를 만나볼 수 있는 프로그램",
+  "eventstartdate": "20261204",
+  "usetimefestival": "입장 무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3576410",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/82/4182582_image2_1.JPG",
+   "imgname": "2026 광복로 겨울빛 트리축제 (2).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/82/4182582_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4182582_1"
+  },
+  {
+   "contentid": "3576410",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/85/4182585_image2_1.png",
+   "imgname": "2026 광복로 겨울빛 트리축제 포스터.png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/85/4182585_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4182585_1"
+  },
+  {
+   "contentid": "3576410",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/81/4182581_image2_1.jpg",
+   "imgname": "2026 광복로 겨울빛 트리축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/81/4182581_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4182581_2"
+  },
+  {
+   "contentid": "3576410",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/84/4182584_image2_1.JPG",
+   "imgname": "2026 광복로 겨울빛 트리축제 (4).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/84/4182584_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4182584_3"
+  }
+ ]
+}

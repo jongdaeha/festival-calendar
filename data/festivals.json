@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T15:05+09:00",
+ "updatedAt": "2026-12-03T17:01+09:00",
  "source": "tourapi",
  "count": 156,
  "items": [
@@ -18,6 +18,7 @@
    "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4060301_image2_1.png",
    "tel": "02-766-7848",
+   "modified": "20260427103638",
    "free": false,
    "fee": "VIP석 70,000원 · R석 60,000원 · S석 50,000원"
   },
@@ -36,6 +37,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/99/4001599_image2_1.jpg",
    "tel": "02-3789-7402",
+   "modified": "20260119155233",
    "free": true,
    "fee": "무료"
   },
@@ -54,6 +56,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/09/4046009_image2_1.png",
    "tel": "02-2153-0310, 0311 (12:00~13:00 점심시간)",
+   "modified": "20260804095512",
    "free": false,
    "fee": "일반 10,000원 · 국가유공자 / 군인 / 장애인 / 청소년 단체 8,000원 · 어린이 5,000원"
   },
@@ -72,6 +75,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/97/4163097_image2_1.jpg",
    "tel": "051-610-6518",
+   "modified": "20261117170859",
    "free": true,
    "fee": "무료"
   },
@@ -90,6 +94,7 @@
    "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/4060435_image2_1.jpg",
    "tel": "02-953-0515",
+   "modified": "20260427151557",
    "free": false,
    "fee": "일반 65,000원 · 장애인 50% 할인※ 무료 : 24개월 미만"
   },
@@ -109,6 +114,7 @@
    "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/57/4001657_image2_1.jpg",
    "tel": "행사장 02-319-1220운영사 02-737-6444",
+   "modified": "20260127161947",
    "free": true,
    "fee": "무료"
   },
@@ -128,6 +134,7 @@
    "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/79/4039379_image2_1.jpg",
    "tel": "02-6242-7402",
+   "modified": "20260312090840",
    "free": true,
    "fee": "무료"
   },
@@ -146,6 +153,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/76/4029576_image2_1.jpg",
    "tel": "032-743-0468",
+   "modified": "20260630184428",
    "free": true,
    "fee": "무료"
   },
@@ -164,6 +172,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4067313_image2_1.jpg",
    "tel": "070-4337-5058",
+   "modified": "20260630184428",
    "free": true,
    "fee": "무료"
   },
@@ -182,8 +191,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4054469_image2_1.jpg",
    "tel": "031-687-0548",
-   "free": null,
-   "fee": ""
+   "modified": "20260331103623",
+   "free": false,
+   "fee": "일반 3,000원 · 청소년(만 19세 이하) 1,000원※ 스페셜 투어 금액 별도"
   },
   {
    "id": "3488655",
@@ -200,6 +210,7 @@
    "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/85/4039885_image2_1.jpg",
    "tel": "062-412-1197",
+   "modified": "20260630184428",
    "free": true,
    "fee": "무료"
   },
@@ -218,6 +229,7 @@
    "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image2_1.jpg",
    "tel": "031-870-9110",
+   "modified": "20261117173306",
    "free": true,
    "fee": "무료"
   },
@@ -236,8 +248,9 @@
    "code": "EV020700",
    "image": "https://tong.visitkorea.or.kr/cms/resource/82/4055582_image2_1.png",
    "tel": "032-575-2526, 070-5001-0265",
-   "free": null,
-   "fee": ""
+   "modified": "20260630184428",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3377038",
@@ -254,8 +267,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4054090_image2_1.jpg",
    "tel": "010-8441-2371",
-   "free": null,
-   "fee": ""
+   "modified": "20260330113621",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3478890",
@@ -272,8 +286,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/37/4040737_image2_1.jpg",
    "tel": "062-413-2535",
-   "free": null,
-   "fee": ""
+   "modified": "20260630184428",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "2865136",
@@ -290,8 +305,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4067301_image2_1.jpg",
    "tel": "062-413-1274",
-   "free": null,
-   "fee": ""
+   "modified": "20260630184428",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "293030",
@@ -308,8 +324,9 @@
    "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/32/4039532_image2_1.jpg",
    "tel": "031-678-2518",
-   "free": null,
-   "fee": ""
+   "modified": "20260407152926",
+   "free": false,
+   "fee": "성인 12,000원 · 청소년 6,000원 · 어린이 3,000원※ 안성시민, 경로 할인 50%"
   },
   {
    "id": "4058556",
@@ -326,6 +343,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/21/4058721_image2_1.png",
    "tel": "031-259-4724",
+   "modified": "20260417101807",
    "free": true,
    "fee": "무료"
   },
@@ -344,8 +362,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/4058449_image2_1.png",
    "tel": "02-6953-9239",
-   "free": null,
-   "fee": ""
+   "modified": "20260601162947",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4062805",
@@ -362,6 +381,7 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/07/4063007_image2_1.jpg",
    "tel": "043-299-9314",
+   "modified": "20260508135106",
    "free": true,
    "fee": "무료"
   },
@@ -380,6 +400,7 @@
    "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/74/4060474_image2_1.png",
    "tel": "02-2088-7218",
+   "modified": "20260427132654",
    "free": true,
    "fee": "무료"
   },
@@ -398,6 +419,7 @@
    "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/68/4059668_image2_1.jpg",
    "tel": "02-2133-2543",
+   "modified": "20260422105729",
    "free": true,
    "fee": "무료"
   },
@@ -416,6 +438,7 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/70/4082670_image2_1.png",
    "tel": "02-723-0300",
+   "modified": "20260707134715",
    "free": true,
    "fee": "무료"
   },
@@ -434,6 +457,7 @@
    "code": "EV020900",
    "image": "https://tong.visitkorea.or.kr/cms/resource/20/4064420_image2_1.jpg",
    "tel": "051-626-7002",
+   "modified": "20261103143055",
    "free": null,
    "fee": "프로그램별 상이"
   },
@@ -452,6 +476,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/30/4098430_image2_1.jpg",
    "tel": "042-383-6855042-672-6857",
+   "modified": "20260813102611",
    "free": null,
    "fee": "※ 자세한 이용요금은 공식 홈페이지 참조"
   },
@@ -470,8 +495,9 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4073777_image2_1.jpg",
    "tel": "064-710-4300",
-   "free": null,
-   "fee": ""
+   "modified": "20260611132042",
+   "free": false,
+   "fee": "[제주도립미술관]- 성인 8,000원 · 청소년 4,000원 · 소인 2,000원[제주돌문화공원 오백장군갤러리]- 제주비엔날레 티켓 소지 시 무료[제주아트플랫폼/예술공간 이아/갤러리 레미콘]- 무료"
   },
   {
    "id": "140911",
@@ -488,8 +514,9 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/72/4100472_image2_1.JPG",
    "tel": "",
-   "free": null,
-   "fee": ""
+   "modified": "20261124091623",
+   "free": true,
+   "fee": "무료(먹거리 및 체험 프로그램 일부 유료)"
   },
   {
    "id": "617992",
@@ -506,8 +533,9 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/66/4105666_image2_1.jpg",
    "tel": "062-608-4500",
-   "free": null,
-   "fee": ""
+   "modified": "20260831101143",
+   "free": false,
+   "fee": "본판매권 20,000원 · 사전예매 17,000원 · 전남광주통합특별할인 14,000원※ 자세한 이용요금은 공식 홈페이지 참조"
   },
   {
    "id": "4056606",
@@ -524,8 +552,9 @@
    "code": "EV020200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/72/4096372_image2_1.jpg",
    "tel": "02-6015-2592",
-   "free": null,
-   "fee": ""
+   "modified": "20260811150046",
+   "free": false,
+   "fee": "참여형 연극 6,000원 · 한옥 탐구 8,000원 · 천연염색 10,000원 · 연극+한옥탐구 9,000원 · 연극+천연염색 11,000원※ 가야금 연주회 무료※ 유료 프로그램은 8/10부터, 무료 프로그램은 10/20부터 예약가능"
   },
   {
    "id": "4109305",
@@ -542,8 +571,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/24/4109324_image2_1.jpg",
    "tel": "070-8065-4592",
-   "free": null,
-   "fee": ""
+   "modified": "20260909161137",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3355698",
@@ -560,8 +590,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/96/4105196_image2_1.jpg",
    "tel": "02-458-3315",
-   "free": null,
-   "fee": ""
+   "modified": "20260827180058",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4108258",
@@ -578,8 +609,9 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/46/4108746_image2_1.jpg",
    "tel": "044-850-8952",
-   "free": null,
-   "fee": ""
+   "modified": "20260908112830",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4116779",
@@ -597,8 +629,9 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/84/4116784_image2_1.jpg",
    "tel": "070-8064-0807",
-   "free": null,
-   "fee": ""
+   "modified": "20261006155717",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4120802",
@@ -615,8 +648,9 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4120813_image2_1.jpg",
    "tel": "02-3486-4043",
-   "free": null,
-   "fee": ""
+   "modified": "20261027153811",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "2987791",
@@ -633,8 +667,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/23/4116823_image2_1.jpg",
    "tel": "02-6288-9245",
-   "free": null,
-   "fee": ""
+   "modified": "20261013132443",
+   "free": true,
+   "fee": "무료※ 일부 유료"
   },
   {
    "id": "2563387",
@@ -651,8 +686,9 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/58/4132358_image2_1.png",
    "tel": "041-560-0114",
-   "free": null,
-   "fee": ""
+   "modified": "20261021170051",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4127713",
@@ -669,6 +705,7 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image2_1.jpg",
    "tel": "02-760-4850",
+   "modified": "20261016092505",
    "free": true,
    "fee": "무료"
   },
@@ -687,8 +724,9 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/3547735_image2_1.jpg",
    "tel": "02-2289-346102-2116-7143",
-   "free": null,
-   "fee": ""
+   "modified": "20261015140207",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4124907",
@@ -705,8 +743,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/63/4147163_image2_1.jpg",
    "tel": "1644-6155",
-   "free": null,
-   "fee": ""
+   "modified": "20261106091317",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3468240",
@@ -723,8 +762,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/62/4123062_image2_1.jpg",
    "tel": "063-232-9938",
-   "free": null,
-   "fee": ""
+   "modified": "20261013172847",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4127746",
@@ -742,8 +782,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/48/4127748_image2_1.jpg",
    "tel": "02-6052-1002",
-   "free": null,
-   "fee": ""
+   "modified": "20261016095844",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4120452",
@@ -760,8 +801,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/54/4120454_image2_1.jpg",
    "tel": "070-5226-0759",
-   "free": null,
-   "fee": ""
+   "modified": "20261012110109",
+   "free": true,
+   "fee": "무료 (사전 예약 시 보증금 납부 후 참석 시 전액 환불)"
   },
   {
    "id": "638576",
@@ -778,8 +820,9 @@
    "code": "EV010500",
    "image": "https://tong.visitkorea.or.kr/cms/resource/06/4114406_image2_1.JPG",
    "tel": "061-320-2247",
+   "modified": "20261019175115",
    "free": null,
-   "fee": ""
+   "fee": "유료"
   },
   {
    "id": "1748721",
@@ -796,8 +839,9 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/02/4117502_image2_1.jpg",
    "tel": "054-289-7852",
-   "free": null,
-   "fee": ""
+   "modified": "20261006105731",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3370452",
@@ -814,8 +858,9 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/75/4116875_image2_1.jpg",
    "tel": "053-668-1541",
-   "free": null,
-   "fee": ""
+   "modified": "20261015164834",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4115269",
@@ -832,8 +877,9 @@
    "code": "EV020200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/02/4115302_image2_1.png",
    "tel": "1577-0369",
-   "free": null,
-   "fee": ""
+   "modified": "20260928135640",
+   "free": false,
+   "fee": "전석 50,000원※ 자세한 이용요금 및 할인정보는 공식 홈페이지 참조"
   },
   {
    "id": "4134331",
@@ -850,8 +896,9 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/52/4134352_image2_1.jpeg",
    "tel": "02-6678-9000",
-   "free": null,
-   "fee": ""
+   "modified": "20261026164150",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "1118296",
@@ -869,8 +916,9 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4130047_image2_1.jpg",
    "tel": "041-360-6332",
-   "free": null,
-   "fee": ""
+   "modified": "20261020092815",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3012116",
@@ -887,8 +935,9 @@
    "code": "EV010500",
    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4124969_image2_1.jpg",
    "tel": "041-830-2591",
-   "free": null,
-   "fee": ""
+   "modified": "20261022153219",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "637693",
@@ -905,8 +954,9 @@
    "code": "EV010500",
    "image": "https://tong.visitkorea.or.kr/cms/resource/54/4114954_image2_1.jpg",
    "tel": "055-225-2341",
-   "free": null,
-   "fee": ""
+   "modified": "20261028171537",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "2789700",
@@ -923,6 +973,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/81/3566581_image2_1.jpg",
    "tel": "031-950-8433",
+   "modified": "20261020180336",
    "free": true,
    "fee": "무료"
   },
@@ -941,8 +992,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/12/4132112_image2_1.jpg",
    "tel": "대경사과원예농협 053-740-3033경상북도 스마트농업혁신과 054-880-3376",
-   "free": null,
-   "fee": ""
+   "modified": "20261021162448",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "1738695",
@@ -960,8 +1012,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/79/4136379_image2_1.jpg",
    "tel": "055-263-9637",
-   "free": null,
-   "fee": ""
+   "modified": "20261027182831",
+   "free": false,
+   "fee": "1,000원"
   },
   {
    "id": "4109730",
@@ -979,8 +1032,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/31/4109731_image2_1.jpg",
    "tel": "02-6951-0289",
-   "free": null,
-   "fee": ""
+   "modified": "20260911085628",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "921212",
@@ -997,8 +1051,9 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4117301_image2_1.JPG",
    "tel": "054-873-3686",
-   "free": null,
-   "fee": ""
+   "modified": "20261111084803",
+   "free": true,
+   "fee": "무료(일부 체험 프로그램 유료)"
   },
   {
    "id": "3552019",
@@ -1015,8 +1070,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/86/4114586_image2_1.jpg",
    "tel": "02-6121-6229",
-   "free": null,
-   "fee": ""
+   "modified": "20260922135644",
+   "free": false,
+   "fee": "10,000원 (사전 등록 시 무료)"
   },
   {
    "id": "2918621",
@@ -1033,8 +1089,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/48/4128848_image2_1.jpg",
    "tel": "070-5080-2804",
-   "free": null,
-   "fee": ""
+   "modified": "20261019112110",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "2754421",
@@ -1051,8 +1108,9 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/64/4127264_image2_1.jpg",
    "tel": "043-830-3463",
-   "free": null,
-   "fee": ""
+   "modified": "20261106113942",
+   "free": false,
+   "fee": "무료 (일부 체험비 부분유료 5,000원)"
   },
   {
    "id": "4114621",
@@ -1070,8 +1128,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/4114835_image2_1.png",
    "tel": "043-212-7893",
-   "free": null,
-   "fee": ""
+   "modified": "20260923100608",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "2868776",
@@ -1089,8 +1148,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/63/4142163_image2_1.jpg",
    "tel": "070-8893-2437",
-   "free": null,
-   "fee": ""
+   "modified": "20261102161228",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3021814",
@@ -1107,8 +1167,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/62/4130962_image2_1.jpg",
    "tel": "041-569-8013",
-   "free": null,
-   "fee": ""
+   "modified": "20261102155437",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3028462",
@@ -1125,8 +1186,9 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/59/4124759_image2_1.jpg",
    "tel": "054-480-2651~3",
-   "free": null,
-   "fee": ""
+   "modified": "20261127102927",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "506470",
@@ -1143,8 +1205,9 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/3546549_image2_1.jpg",
    "tel": "055-330-3244",
+   "modified": "20261102170820",
    "free": null,
-   "fee": ""
+   "fee": "유료 (도자기 전품목 20% 할인, 요식업 사업자 : 추가 10% 할인)"
   },
   {
    "id": "4143368",
@@ -1161,8 +1224,9 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4184243_image2_1.jpg",
    "tel": "051-714-1469",
-   "free": null,
-   "fee": ""
+   "modified": "20261202163509",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3492576",
@@ -1179,8 +1243,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/80/4093280_image2_1.jpg",
    "tel": "02-2602-8602",
-   "free": null,
-   "fee": ""
+   "modified": "20260728095735",
+   "free": false,
+   "fee": "성인/청소년 11,000원 · 국가유공자 5,500 · 장애인/아동 무료 · 슈퍼 얼리버드 할인(성인/청소년) 6,000원 ※ 한정 수량 소진 시, 조기 마감 ※ 국가유공자/장애인 증빙서류 지참 필수"
   },
   {
    "id": "2997830",
@@ -1197,8 +1262,9 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4132213_image2_1.jpg",
    "tel": "064-711-1002",
-   "free": null,
-   "fee": ""
+   "modified": "20261102163944",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3563389",
@@ -1215,8 +1281,9 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/26/4131426_image2_1.jpg",
    "tel": "054-789-5485~6",
-   "free": null,
-   "fee": ""
+   "modified": "20261026170226",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3524290",
@@ -1233,8 +1300,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/68/4140168_image2_1.jpg",
    "tel": "041-852-1321",
-   "free": null,
-   "fee": ""
+   "modified": "20261029164324",
+   "free": true,
+   "fee": "무료 (일부 체험비 별도)"
   },
   {
    "id": "3399435",
@@ -1251,8 +1319,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/50/4130950_image2_1.jpg",
    "tel": "031-677-2554",
-   "free": null,
-   "fee": ""
+   "modified": "20261020101744",
+   "free": true,
+   "fee": "무료(일부 프로그램 유료)"
   },
   {
    "id": "4144229",
@@ -1269,6 +1338,7 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/31/4144231_image2_1.jpg",
    "tel": "070-7178-5840",
+   "modified": "20261104110619",
    "free": true,
    "fee": "무료"
   },
@@ -1287,8 +1357,9 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/71/4131171_image2_1.jpg",
    "tel": "031-980-5110",
-   "free": null,
-   "fee": ""
+   "modified": "20261105101546",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4127761",
@@ -1305,8 +1376,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/68/4127768_image2_1.png",
    "tel": "055-240-4522",
-   "free": null,
-   "fee": ""
+   "modified": "20261016103429",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "235076",
@@ -1323,8 +1395,9 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/92/4107992_image2_1.jpg",
    "tel": "051-713-5000",
+   "modified": "20261027091333",
    "free": null,
-   "fee": ""
+   "fee": "유료"
   },
   {
    "id": "4116982",
@@ -1341,8 +1414,9 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/83/4116983_image2_1.jpg",
    "tel": "031-883-0031",
-   "free": null,
-   "fee": ""
+   "modified": "20261105094239",
+   "free": true,
+   "fee": "입장료 무료"
   },
   {
    "id": "3555835",
@@ -1359,8 +1433,9 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4133513_image2_1.jpg",
    "tel": "02-780-6881",
-   "free": null,
-   "fee": ""
+   "modified": "20261106132145",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3113222",
@@ -1377,8 +1452,9 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/36/4128436_image2_1.jpg",
    "tel": "02-2011-5742",
-   "free": null,
-   "fee": ""
+   "modified": "20261113101843",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4063702",
@@ -1395,8 +1471,9 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/09/4133309_image2_1.png",
    "tel": "02-6958-7225",
-   "free": null,
-   "fee": ""
+   "modified": "20261022160854",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4142164",
@@ -1413,8 +1490,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/65/4142165_image2_1.jpg",
    "tel": "062-413-1271",
-   "free": null,
-   "fee": ""
+   "modified": "20261102162607",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "2769990",
@@ -1432,8 +1510,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/38/4132038_image2_1.jpg",
    "tel": "02-6952-9498",
-   "free": null,
-   "fee": ""
+   "modified": "20261021150141",
+   "free": false,
+   "fee": "15,000원"
   },
   {
    "id": "2613615",
@@ -1450,8 +1529,9 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/85/4139585_image2_1.jpg",
    "tel": "054-630-8706",
-   "free": null,
-   "fee": ""
+   "modified": "20261111091250",
+   "free": true,
+   "fee": "무료(일부 체험프로그램 유료)"
   },
   {
    "id": "4137577",
@@ -1468,8 +1548,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/78/4137578_image2_1.jpg",
    "tel": "044-251-7113",
-   "free": null,
-   "fee": ""
+   "modified": "20261027184740",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4113301",
@@ -1486,8 +1567,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/96/4142596_image2_1.jpg",
    "tel": "02-6953-7101",
-   "free": null,
-   "fee": ""
+   "modified": "20261105123249",
+   "free": false,
+   "fee": "입장료 무료 · 돝섬 입도 유람선 도선료 9,000원 (행사기간 한정 할인가, 정상가 12,000원) · Trace247 미션투어(1인) 5,000원 · 요트 체험 프로그램(1인) 15,000원 (11/14~15 한정 운영)"
   },
   {
    "id": "3557873",
@@ -1504,8 +1586,9 @@
    "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/37/4144137_image2_1.jpg",
    "tel": "041-540-2428",
-   "free": null,
-   "fee": ""
+   "modified": "20261104094631",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4115096",
@@ -1522,8 +1605,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/4139461_image2_1.jpg",
    "tel": "070-4659-0409",
-   "free": null,
-   "fee": ""
+   "modified": "20261029125420",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4147845",
@@ -1540,8 +1624,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/46/4147846_image2_1.jpg",
    "tel": "070-4902-8266",
-   "free": null,
-   "fee": ""
+   "modified": "20261106173342",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4115275",
@@ -1558,6 +1643,7 @@
    "code": "EV020200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4115301_image2_1.png",
    "tel": "1577-0369",
+   "modified": "20260928154640",
    "free": false,
    "fee": "전석 50,000원※ 자세한 이용요금 및 할인정보는 공식 홈페이지 참조"
   },
@@ -1576,8 +1662,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/02/4115202_image2_1.jpg",
    "tel": "010-4439-9252",
-   "free": null,
-   "fee": ""
+   "modified": "20260928113159",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3016659",
@@ -1594,8 +1681,9 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/75/4113275_image2_1.jpg",
    "tel": "051-714-1508",
-   "free": null,
-   "fee": ""
+   "modified": "20261023172552",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3360113",
@@ -1612,8 +1700,9 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/26/4135926_image2_1.png",
    "tel": "02-546-7378",
-   "free": null,
-   "fee": ""
+   "modified": "20261026145330",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "588175",
@@ -1630,8 +1719,9 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/51/4130851_image2_1.jpg",
    "tel": "054-289-7852~6",
-   "free": null,
-   "fee": ""
+   "modified": "20261116141226",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "2854855",
@@ -1648,8 +1738,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/4135249_image2_1.jpg",
    "tel": "010-3489-3637",
-   "free": null,
-   "fee": ""
+   "modified": "20261109130039",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "1129018",
@@ -1666,8 +1757,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/00/4118300_image2_1.jpg",
    "tel": "070-4895-0879",
-   "free": null,
-   "fee": ""
+   "modified": "20261007093756",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4151221",
@@ -1684,8 +1776,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/75/4163075_image2_1.png",
    "tel": "033-250-2987",
-   "free": null,
-   "fee": ""
+   "modified": "20261117165442",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4151220",
@@ -1702,8 +1795,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/59/4155259_image2_1.jpg",
    "tel": "02-6405-3641",
-   "free": null,
-   "fee": ""
+   "modified": "20261112193037",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4101384",
@@ -1721,6 +1815,7 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/4103061_image2_1.jpg",
    "tel": "02-724-6319",
+   "modified": "20261116131542",
    "free": false,
    "fee": "성인 12,000원 · 어린이/청소년/경로/특별할인 9,000원 · 유아 무료※ 문화가 있는날 50% 할인"
   },
@@ -1739,8 +1834,9 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/08/4131308_image2_1.JPG",
    "tel": "061-450-5474",
-   "free": null,
-   "fee": ""
+   "modified": "20261127133443",
+   "free": true,
+   "fee": "무료(일부 프로그램 유료)"
   },
   {
    "id": "3470738",
@@ -1757,8 +1853,9 @@
    "code": "EV030300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/48/4136448_image2_1.png",
    "tel": "051-740-4116",
-   "free": null,
-   "fee": ""
+   "modified": "20261027092613",
+   "free": false,
+   "fee": "40,000원"
   },
   {
    "id": "2410727",
@@ -1775,8 +1872,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/27/4118327_image2_1.png",
    "tel": "070-8611-9803",
-   "free": null,
-   "fee": ""
+   "modified": "20261007095207",
+   "free": false,
+   "fee": "5,000원 (사전 예매 4,500원)"
   },
   {
    "id": "4163259",
@@ -1793,8 +1891,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/60/4163260_image2_1.jpg",
    "tel": "02-6429-3818",
-   "free": null,
-   "fee": ""
+   "modified": "20261117174724",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3315407",
@@ -1811,8 +1910,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/10/4151210_image2_1.jpg",
    "tel": "010-9265-3796",
-   "free": null,
-   "fee": ""
+   "modified": "20261112113745",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3368470",
@@ -1830,8 +1930,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/09/4106209_image2_1.jpg",
    "tel": "031-774-3312",
-   "free": null,
-   "fee": ""
+   "modified": "20260831163507",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3395188",
@@ -1848,8 +1949,9 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/39/3515039_image2_1.jpg",
    "tel": "063-653-1827",
-   "free": null,
-   "fee": ""
+   "modified": "20261123170634",
+   "free": true,
+   "fee": "입장료 무료 (일부 프로그램 유료)"
   },
   {
    "id": "4151224",
@@ -1866,8 +1968,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/25/4151225_image2_1.jpg",
    "tel": "063-232-9938",
-   "free": null,
-   "fee": ""
+   "modified": "20261111084803",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "2853386",
@@ -1884,8 +1987,9 @@
    "code": "EV020100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/82/4124982_image2_1.jpg",
    "tel": "033-641-1593",
-   "free": null,
-   "fee": ""
+   "modified": "20261015102758",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3396705",
@@ -1902,8 +2006,9 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/24/4144124_image2_1.jpg",
    "tel": "052-255-1946",
-   "free": null,
-   "fee": ""
+   "modified": "20261104092934",
+   "free": true,
+   "fee": "무료(일부 유료)"
   },
   {
    "id": "3437916",
@@ -1920,6 +2025,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/4130849_image2_1.png",
    "tel": "070-4680-1718",
+   "modified": "20261109104906",
    "free": null,
    "fee": "유료"
   },
@@ -1938,8 +2044,9 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
    "tel": "0507-1312-9577",
-   "free": null,
-   "fee": ""
+   "modified": "20261127135536",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3578130",
@@ -1956,6 +2063,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/40/4153340_image2_1.jpg",
    "tel": "052-271-8701",
+   "modified": "20261123095646",
    "free": true,
    "fee": "무료"
   },
@@ -1975,8 +2083,9 @@
    "code": "EV020800",
    "image": "https://tong.visitkorea.or.kr/cms/resource/10/4163310_image2_1.png",
    "tel": "051-790-9433",
-   "free": null,
-   "fee": ""
+   "modified": "20261117175904",
+   "free": false,
+   "fee": "100,000원(숙식포함)"
   },
   {
    "id": "2048902",
@@ -1993,6 +2102,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/41/4155841_image2_1.jpg",
    "tel": "051-749-4062",
+   "modified": "20261113092055",
    "free": true,
    "fee": "무료"
   },
@@ -2011,8 +2121,9 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/65/4163165_image2_1.jpg",
    "tel": "063-232-9938",
-   "free": null,
-   "fee": ""
+   "modified": "20261117172242",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4153641",
@@ -2029,6 +2140,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4153643_image2_1.jpg",
    "tel": "054-979-3211",
+   "modified": "20261116102303",
    "free": true,
    "fee": "무료(일부 체험 유료)"
   },
@@ -2048,6 +2160,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/83/4182583_image2_1.JPG",
    "tel": "051-600-4085",
+   "modified": "20261201142204",
    "free": true,
    "fee": "입장 무료"
   },
@@ -2066,6 +2179,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/24/4136124_image2_1.jpg",
    "tel": "010-2258-9475",
+   "modified": "20261201103033",
    "free": false,
    "fee": "온라인 예매 8,000원 · 현장 구매 10,000원※ 무료- 초등학생 이하"
   },
@@ -2084,6 +2198,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/18/4181818_image2_1.jpg",
    "tel": "042-611-6134",
+   "modified": "20261202142653",
    "free": true,
    "fee": "무료(일부 유료)"
   },
@@ -2102,6 +2217,7 @@
    "code": "EV020800",
    "image": "https://tong.visitkorea.or.kr/cms/resource/79/4180879_image2_1.jpg",
    "tel": "062-253-4045",
+   "modified": "20261130153744",
    "free": true,
    "fee": "무료"
   },
@@ -2120,6 +2236,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/70/4109170_image2_1.jpg",
    "tel": "02-332-3997",
+   "modified": "20260910173721",
    "free": null,
    "fee": ""
   },
@@ -2138,6 +2255,7 @@
    "code": "EV020600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/92/4144192_image2_1.jpg",
    "tel": "02-2138-0094",
+   "modified": "20261120131831",
    "free": true,
    "fee": "무료"
   },
@@ -2156,6 +2274,7 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/82/4164382_image2_1.JPG",
    "tel": "031-775-5205",
+   "modified": "20261119133434",
    "free": null,
    "fee": "유료"
   },
@@ -2174,6 +2293,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/64/4095564_image2_1.png",
    "tel": "070-4111-5620",
+   "modified": "20260811110501",
    "free": false,
    "fee": "풀코스 80,000원 · 10㎞ 60,000원"
   },
@@ -2192,6 +2312,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/40/4178040_image2_1.JPG",
    "tel": "1800-4746",
+   "modified": "20261126170204",
    "free": true,
    "fee": "무료"
   },
@@ -2210,6 +2331,7 @@
    "code": "EV030200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/18/4165118_image2_1.jpg",
    "tel": "02-336-1876",
+   "modified": "20261119112154",
    "free": true,
    "fee": "무료"
   },
@@ -2228,6 +2350,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/78/4153378_image2_1.png",
    "tel": "02-3788-8168",
+   "modified": "20261112161205",
    "free": true,
    "fee": "무료"
   },
@@ -2246,6 +2369,7 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
    "tel": "041-730-2982, 2952, 2928",
+   "modified": "20261127175527",
    "free": true,
    "fee": "무료 (일부 체험 프로그램 유료)"
   },
@@ -2264,6 +2388,7 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4181801_image2_1.jpg",
    "tel": "010-4679-3810",
+   "modified": "20261201091410",
    "free": true,
    "fee": "무료"
   },
@@ -2282,6 +2407,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image2_1.jpg",
    "tel": "02-2133-1936",
+   "modified": "20261202155541",
    "free": true,
    "fee": "무료"
   },
@@ -2300,6 +2426,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
    "tel": "02-3788-8168",
+   "modified": "20261112110014",
    "free": true,
    "fee": "무료"
   },
@@ -2318,6 +2445,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image2_1.jpg",
    "tel": "02-904-1159",
+   "modified": "20261112104650",
    "free": true,
    "fee": "무료"
   },
@@ -2336,6 +2464,7 @@
    "code": "EV020500",
    "image": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
    "tel": "02-6406-6009",
+   "modified": "20261201104908",
    "free": false,
    "fee": "전석 50,000원 · 예술인패스 본인 / 10인 이상 단체 30% 할인※ 청년문화패스 적용 가능"
   },
@@ -2354,6 +2483,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/37/4166437_image2_1.jpg",
    "tel": "051-780-4151",
+   "modified": "20261201163837",
    "free": true,
    "fee": "무료 (일부 체험 프로그램 유료)"
   },
@@ -2372,6 +2502,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
    "tel": "02-6010-9536",
+   "modified": "20261130145231",
    "free": false,
    "fee": "사전예매가 7,000원 · 현장구매가 10,000원"
   },
@@ -2390,6 +2521,7 @@
    "code": "EV020200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/4115261_image2_1.png",
    "tel": "1577-0369",
+   "modified": "20260928135832",
    "free": false,
    "fee": "전석 50,000원※ 자세한 이용요금 및 할인정보는 공식 홈페이지 참조"
   },
@@ -2408,6 +2540,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/91/4178091_image2_1.png",
    "tel": "063-853-6783",
+   "modified": "20261126172749",
    "free": true,
    "fee": "무료"
   },
@@ -2427,6 +2560,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg",
    "tel": "061-320-2247",
+   "modified": "20261116163511",
    "free": true,
    "fee": "무료"
   },
@@ -2446,6 +2580,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
    "tel": "033-808-8007033-808-8009",
+   "modified": "20261130174646",
    "free": true,
    "fee": "입장 무료 (상품 구매 비용 별도)"
   },
@@ -2464,6 +2599,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image2_1.jpg",
    "tel": "02-6010-9536",
+   "modified": "20261130151231",
    "free": false,
    "fee": "사전예매가 7,000원 · 현장구매가 10,000원"
   },
@@ -2482,6 +2618,7 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
    "tel": "02-120",
+   "modified": "20261202144339",
    "free": true,
    "fee": "무료(일부 프로그램 유료)"
   },
@@ -2500,6 +2637,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg",
    "tel": "02-559-3887",
+   "modified": "20261126132127",
    "free": true,
    "fee": "무료"
   },
@@ -2518,6 +2656,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/66/4113266_image2_1.jpg",
    "tel": "1644-7855",
+   "modified": "20260918163419",
    "free": true,
    "fee": "무료"
   },
@@ -2537,6 +2676,7 @@
    "code": "EV010500",
    "image": "https://tong.visitkorea.or.kr/cms/resource/66/4184066_image2_1.jpg",
    "tel": "041-930-0891",
+   "modified": "20261202162319",
    "free": true,
    "fee": "입장료 무료(일부 프로그램 유료)"
   },
@@ -2555,6 +2695,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/58/4173758_image2_1.JPG",
    "tel": "053-668-1504",
+   "modified": "20261126105335",
    "free": true,
    "fee": "무료"
   },
@@ -2573,6 +2714,7 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image2_1.jpg",
    "tel": "010-4825-0560",
+   "modified": "20261120161246",
    "free": true,
    "fee": "무료"
   },
@@ -2592,6 +2734,7 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/21/3580521_image2_1.jpg",
    "tel": "031-536-9917",
+   "modified": "20261126102844",
    "free": null,
    "fee": "유료"
   },
@@ -2610,6 +2753,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/59/4180859_image2_1.jpg",
    "tel": "052-980-2236",
+   "modified": "20261130153508",
    "free": true,
    "fee": "무료"
   },
@@ -2628,6 +2772,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
    "tel": "033-640-5130",
+   "modified": "20261125144646",
    "free": true,
    "fee": "무료"
   },
@@ -2646,6 +2791,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/63/4173763_image2_1.jpg",
    "tel": "031-770-1072",
+   "modified": "20261124174742",
    "free": true,
    "fee": "무료"
   },
@@ -2664,6 +2810,7 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
    "tel": "051-987-1924",
+   "modified": "20261202151829",
    "free": true,
    "fee": "무료"
   },
@@ -2682,6 +2829,7 @@
    "code": "EV030300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/4169049_image2_1.jpg",
    "tel": "042-580-1827",
+   "modified": "20261120174254",
    "free": false,
    "fee": "일반 30,000원 · 미성년자 20,000원 · 어린이 무료"
   },
@@ -2700,6 +2848,7 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image2_1.jpg",
    "tel": "033-336-4000",
+   "modified": "20261103102721",
    "free": null,
    "fee": "유료"
   },
@@ -2718,6 +2867,7 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image2_1.jpg",
    "tel": "1688-3005",
+   "modified": "20260618130324",
    "free": null,
    "fee": "유료 (자세한 사항은 홈페이지 참조.)"
   },
@@ -2737,6 +2887,7 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/18/4016918_image2_1.jpg",
    "tel": "033-455-7072",
+   "modified": "20261102151438",
    "free": false,
    "fee": "10,000원(철원사랑상품권 5,000원 환급)*물윗길트레킹 요금과 연계"
   },
@@ -2756,6 +2907,7 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image2_1.jpg",
    "tel": "041-840-8401",
+   "modified": "20261130141208",
    "free": true,
    "fee": "무료"
   },
@@ -2774,6 +2926,7 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/4184161_image2_1.jpg",
    "tel": "054-537-7529",
+   "modified": "20261202145954",
    "free": true,
    "fee": "무료"
   },
@@ -2792,6 +2945,7 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
    "tel": "043-745-8922",
+   "modified": "20261202172536",
    "free": true,
    "fee": "무료"
   },
@@ -2810,8 +2964,9 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/07/4105707_image2_1.jpg",
    "tel": "02-761-2586",
-   "free": null,
-   "fee": ""
+   "modified": "20260828172940",
+   "free": false,
+   "fee": "사전등록 무료 (~2027년 5월 11일(화)까지) · 현장구매 10,000원 ※ 무료 : 바이어(명함 지참) / 미취학 아동(증빙서류지참)"
   },
   {
    "id": "2614198",
@@ -2828,8 +2983,9 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/34/4147834_image2_1.jpg",
    "tel": "062-611-2242",
-   "free": null,
-   "fee": ""
+   "modified": "20261106170940",
+   "free": false,
+   "fee": "[현장등록] · 성인 10,000원 · 청소년 5,000원 · 어린이/경로(65세이상)/장애인/유공자 무료[단체참관]- 사무국 문의"
   }
  ]
 }

@@ -4,7 +4,6 @@ data/festivals.json 으로 저장한다.
 사용법
   TOUR_API_KEY=발급받은키 python scripts/fetch_festivals.py
   python scripts/fetch_festivals.py --from-file tests/sample_response.json   # 저장된 응답으로 테스트
-  python scripts/fetch_festivals.py --no-detail                              # 입장료 조회 생략
 
 표준 라이브러리만 쓴다 (GitHub Actions 에서 별도 설치 없이 실행).
 """
@@ -29,8 +28,6 @@ KST = timezone(timedelta(hours=9))
 
 LOOKBACK_DAYS = 120      # 이미 시작한(진행 중인) 축제도 잡기 위해 이만큼 이전부터 조회
 KEEP_PAST_DAYS = 31      # 끝난 지 이만큼 지난 축제는 버린다
-DETAIL_WINDOW_DAYS = 60  # 입장료 상세 조회는 앞으로 이 기간 안에 열리는 축제만
-MAX_DETAIL_CALLS = 200   # 하루 호출 한도를 넘지 않도록 상세 조회 횟수 제한
 PAGE_SIZE = 100
 MAX_PAGES = 30
 
@@ -182,12 +179,6 @@ def parse_fee(text: str) -> tuple[bool | None, str]:
     return None, t
 
 
-def fetch_fee(key: str, content_id: str) -> tuple[bool | None, str]:
-    data = call("detailIntro2", {"contentId": content_id, "contentTypeId": 15}, key)
-    items, _ = items_of(data)
-    return parse_fee(items[0].get("usetimefestival", "") if items else "")
-
-
 def normalize(raw: list[dict], today: date) -> list[dict]:
     keep_from = (today - timedelta(days=KEEP_PAST_DAYS)).isoformat()
     seen, out = set(), []
@@ -214,6 +205,7 @@ def normalize(raw: list[dict], today: date) -> list[dict]:
             "code": (it.get("lclsSystm3") or "").strip(),
             "image": (it.get("firstimage") or "").replace("http://", "https://"),
             "tel": (it.get("tel") or "").strip(),
+            "modified": (it.get("modifiedtime") or "").strip(),  # 관광공사가 내용을 고친 시각 — 바뀐 축제만 상세를 다시 받는 기준
             "free": None,
             "fee": "",
         })
@@ -229,44 +221,26 @@ def load_previous() -> dict[str, dict]:
         return {}
 
 
-def fill_fees(items: list[dict], key: str | None, today: date) -> None:
+def fill_fees(items: list[dict]) -> None:
+    """요금은 API 를 따로 부르지 않는다. build_pages.py 가 저장해 둔 상세 정보(data/details)나 어제 파일에서 가져온다."""
     prev = load_previous()
-    horizon = (today + timedelta(days=DETAIL_WINDOW_DAYS)).isoformat()
-    calls = 0
+    details = ROOT / "data" / "details"
     for f in items:
-        old = prev.get(f["id"])
-        if old and old.get("fee"):  # 어제 받아 둔 요금은 재사용 (호출 수 절약)
-            f["free"], f["fee"] = parse_fee(old["fee"])
-            continue
-        if not key or f["start"] > horizon or f["end"] < today.isoformat() or calls >= MAX_DETAIL_CALLS:
-            continue
-        try:
-            f["free"], f["fee"] = fetch_fee(key, f["id"])
-        except RuntimeError as e:
-            print(f"  요금 조회 실패 {f['name']}: {e}")
-        calls += 1
-    print(f"  요금 상세 조회 {calls}건")
-
-
-SITE = "https://gabolkka.com/"
-
-
-def write_sitemap(today: date) -> None:
-    """검색엔진에 알려 줄 페이지 목록. 매일 갱신 날짜(lastmod)를 바꿔 '내용이 바뀌었다'고 알린다."""
-    xml = "\n".join([
-        '<?xml version="1.0" encoding="UTF-8"?>',
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-        f"  <url><loc>{SITE}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>",
-        "</urlset>",
-        "",
-    ])
-    (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
+        path = details / f"{f['id']}.json"
+        text = ""
+        if path.exists():
+            try:
+                text = json.loads(path.read_text(encoding="utf-8")).get("intro", {}).get("usetimefestival", "")
+            except ValueError:
+                pass
+        if not text and prev.get(f["id"]):
+            text = prev[f["id"]].get("fee", "")
+        f["free"], f["fee"] = parse_fee(text)
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--from-file", help="API 대신 저장된 searchFestival2 응답(JSON)을 읽는다")
-    ap.add_argument("--no-detail", action="store_true", help="입장료 상세 조회를 건너뛴다")
     ap.add_argument("--today", help="기준일 YYYY-MM-DD (테스트용)")
     args = ap.parse_args()
 
@@ -286,8 +260,8 @@ def main() -> None:
         for f in items:  # 샘플 응답에 담아 둔 요금 문구를 그대로 쓴다
             src = next((r for r in raw if str(r.get("contentid")) == f["id"]), {})
             f["free"], f["fee"] = parse_fee(src.get("usetimefestival", ""))
-    elif not args.no_detail:
-        fill_fees(items, key, today)
+    else:
+        fill_fees(items)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     payload = {
@@ -298,8 +272,6 @@ def main() -> None:
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"저장 완료: {OUT.relative_to(ROOT)} ({len(items)}건)")
-    if not args.from_file:
-        write_sitemap(today)
 
 
 if __name__ == "__main__":

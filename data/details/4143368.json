@@ -1,0 +1,124 @@
+{
+ "modified": "20261202163509",
+ "fetchedAt": "2026-12-03T17:01:03",
+ "common": {
+  "contentid": "4143368",
+  "contenttypeid": "15",
+  "title": "부락페스타",
+  "createdtime": "20261103140742",
+  "modifiedtime": "20261202163509",
+  "tel": "051-714-1469",
+  "telname": "금정구, 부산대자율상권구역",
+  "homepage": "",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/43/4184243_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/43/4184243_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "26",
+  "lDongSignguCd": "410",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "부산광역시 금정구 장전로12번길 55 (장전동)",
+  "addr2": "부산대역 1번출구 앞 차없는거리 일원",
+  "zipcode": "46291",
+  "mapx": "129.0881148708",
+  "mapy": "35.2301056519",
+  "mlevel": "",
+  "overview": "부락페스타는 부산대학교 자율상권 구역 일원에서 개최되는 레트로 테마 축제이다. 1990년대부터 2000년대까지의 음악과 패션, 골목문화를 현대적으로 재해석한 행사로, 부산대학교 자율상권의 활성화와 지역 방문객 유입을 목적으로 한다. 축제는 2026년 11월 6일부터 11월 8일까지 3일간 진행되며, 부락 가요제와 댄스배틀, 특별공연, DJ부스 등 다양한 공연 프로그램을 운영한다. 또한 골목대장 선발대회와 놀이공방, 골목대장 패션스타 등 참여형 프로그램과 부락 문방구, 부락 야장, 지역 상권 연계 먹거리 부스를 마련하여 방문객에게 다양한 체험과 즐길 거리를 제공한다. 음악과 춤, 패션, 놀이, 먹거리를 통해 과거의 추억과 낭만을 공유하고, 지역 상권과 축제 방문객이 함께 어우러지는 문화 행사이다."
+ },
+ "intro": {
+  "contentid": "4143368",
+  "contenttypeid": "15",
+  "sponsor1": "금정구, 부산대자율상권구역",
+  "sponsor1tel": "051-714-1469",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20261108",
+  "playtime": "15:00 ~ 21:00 (금 17:00 ~ 21:00)",
+  "eventplace": "부산대역 1번출구 앞 차없는거리 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램 \n- 부락 가요제 \n- 부락 댄스배틀 \n- 부락 리와인드 특별공연 \n- 골목대장 선발대회 \n- 부락 야장  \n\n2. 부대프로그램 \n- 골목대장 놀이공방 \n- 골목대장 패션스타 \n- 지역 상권 연계 F&B 부스 \n- 그때 그 DJ부스  \n\n3. 소비자 참여 프로그램 \n- 부락 문방구 \n- 구매 영수증 이벤트 \n- 스티커 찾기 이벤트",
+  "eventstartdate": "20261106",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "4143368",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/69/4143369_image2_1.jpg",
+   "imgname": "2026 부락페스타 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/69/4143369_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4143369_1"
+  },
+  {
+   "contentid": "4143368",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/48/4184248_image2_1.jpg",
+   "imgname": "2026 부락페스타 (8).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/48/4184248_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184248_1"
+  },
+  {
+   "contentid": "4143368",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/46/4184246_image2_1.jpg",
+   "imgname": "2026 부락페스타 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/46/4184246_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184246_2"
+  },
+  {
+   "contentid": "4143368",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/45/4184245_image2_1.jpg",
+   "imgname": "2026 부락페스타 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/45/4184245_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184245_3"
+  },
+  {
+   "contentid": "4143368",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/47/4184247_image2_1.jpg",
+   "imgname": "2026 부락페스타 (7).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/47/4184247_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184247_4"
+  },
+  {
+   "contentid": "4143368",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/44/4184244_image2_1.jpg",
+   "imgname": "2026 부락페스타 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/44/4184244_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184244_5"
+  },
+  {
+   "contentid": "4143368",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/42/4184242_image2_1.jpg",
+   "imgname": "2026 부락페스타 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/42/4184242_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184242_6"
+  },
+  {
+   "contentid": "4143368",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/41/4184241_image2_1.jpg",
+   "imgname": "2026 부락페스타 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/41/4184241_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184241_7"
+  }
+ ]
+}

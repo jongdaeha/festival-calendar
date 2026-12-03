@@ -1,0 +1,92 @@
+{
+ "modified": "20260707134715",
+ "fetchedAt": "2026-12-03T17:00:50",
+ "common": {
+  "contentid": "4082595",
+  "contenttypeid": "15",
+  "title": "팔색찬란",
+  "createdtime": "20260707112915",
+  "modifiedtime": "20260707134715",
+  "tel": "02-723-0300",
+  "telname": "문화체육관광부",
+  "homepage": "공식 홈페이지 https://cwdsarangchae.kr",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/70/4082670_image2_1.png",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/70/4082670_image3_1.png",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "11",
+  "lDongSignguCd": "110",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV03",
+  "lclsSystm3": "EV030100",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "서울특별시 종로구 효자로13길 45 (효자동)",
+  "addr2": "",
+  "zipcode": "03042",
+  "mapx": "126.9730592833",
+  "mapy": "37.5825448754",
+  "mlevel": "",
+  "overview": "문화체육관광부는 이달부터 12월까지 청와대 사랑채 1층에서 특별전 '팔색찬란 : K로 가득한 지역'을 개최한다. 이번 전시는 '우리가 이야기하는 케이(K)의 뿌리는 무엇인가?'라는 질문에서 출발한다. 한국의 역사와 문화예술, 지역 고유의 문화자산이 K-콘텐츠로 이어지고 확장되는 과정을 지역 콘텐츠 전시와 미디어아트를 통해 입체적으로 선보인다. 특히 대한민국의 다양한 지역에 축적된 문화적 자산이 오늘날 K-컬처의 기반이 됐음을 조명하는 데 초점을 맞췄다."
+ },
+ "intro": {
+  "contentid": "4082595",
+  "contenttypeid": "15",
+  "sponsor1": "문화체육관광부",
+  "sponsor1tel": "02-723-0300",
+  "sponsor2": "지역문화진흥원",
+  "sponsor2tel": "",
+  "eventenddate": "20261231",
+  "playtime": "- 09:00~18:00※ 매주 화요일 휴관",
+  "eventplace": "청와대 사랑채 1층",
+  "eventhomepage": "",
+  "agelimit": "전 연령",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 주요 프로그램 : 상설전시 / 기획전시 / 공연\n\n1. 상설전시 2026.06.04.~2026.12.31\n2. 기획전시 2026.07.15.~2026.12.31.\n3. 공연 매주 수요일 12:10",
+  "eventstartdate": "20260604",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "4082595",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/68/4082668_image2_1.jpg",
+   "imgname": "2026 팔색찬란 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/68/4082668_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4082668_1"
+  },
+  {
+   "contentid": "4082595",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/69/4082669_image2_1.jpg",
+   "imgname": "2026 팔색찬란 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/69/4082669_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4082669_2"
+  },
+  {
+   "contentid": "4082595",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/67/4082667_image2_1.jpg",
+   "imgname": "2026 팔색찬란 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/67/4082667_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4082667_3"
+  },
+  {
+   "contentid": "4082595",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/66/4082666_image2_1.jpg",
+   "imgname": "2026 팔색찬란 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/66/4082666_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4082666_4"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "modified": "20261015140207",
+ "fetchedAt": "2026-12-03T17:00:55",
+ "common": {
+  "contentid": "2862358",
+  "contenttypeid": "15",
+  "title": "노원달빛산책",
+  "createdtime": "20220929191631",
+  "modifiedtime": "20261015140207",
+  "tel": "02-2289-346102-2116-7143",
+  "telname": "재단법인 노원문화재단",
+  "homepage": "홈페이지 이동\">https://moonlightwalk.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/35/3547735_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/35/3547735_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "11",
+  "lDongSignguCd": "350",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010600",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "서울특별시 노원구 동일로 1322-70 (상계동)",
+  "addr2": "당현천 일원",
+  "zipcode": "01757",
+  "mapx": "127.0656870873",
+  "mapy": "37.6494434001",
+  "mlevel": "6",
+  "overview": "친환경 생태하천인 당현천에 대중성과 예술성을 동시에 갖춘 등(燈)·빛 조각 작품을 전시하고 작품 제작 및 해설 등 구민이 직접 참여하는 콘텐츠를 기획·운영하는, 노원구만의 주제의식을 갖춘 야간 공공미술 축제이다. 2014년 ‘노원 등축제’로 시작한 이래 2019년까지 봄철에 개최하였던 이 축제는 2020년에 코로나19 팬데믹 속에서 ‘예술을 통한 치유’를 목표로 ‘노원달빛산책’이라는 새 이름과 함께 개최시기를 가을로 변경하여 현재에 이르고 있으며, 주된 콘텐츠인 예술 등(燈)·빛 조각 작품 전시 이외에도 작가와 지역 주민을 매칭하여 작품을 제작하고 전시하는 ‘주민참여 커뮤니티아트’, 주민이 도슨트가 되어 관람객을 대상으로 작품을 해설하는 ‘달빛해설사’, 그리고 지역 예술인이 참여하는 ‘주말 문화예술 공연’ 등이 있다."
+ },
+ "intro": {
+  "contentid": "2862358",
+  "contenttypeid": "15",
+  "sponsor1": "재단법인 노원문화재단",
+  "sponsor1tel": "02-2289-346102-2116-7143",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20261108",
+  "playtime": "17:30~22:00",
+  "eventplace": "당현천 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 예술 등(燈)·빛 조각 작품 전시\n2. 주말 문화예술 공연\n3. 주민참여 커뮤니티아트, 달빛해설사(구민도슨트)\n4. 개막·점등식",
+  "eventstartdate": "20261016",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2862358",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/30/3547730_image2_1.jpg",
+   "imgname": "2025 공공미술 빛조각축제  1",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/30/3547730_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3547730_1"
+  },
+  {
+   "contentid": "2862358",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/13/4126913_image2_1.jpg",
+   "imgname": "2026 노원달빛산책 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/13/4126913_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4126913_1"
+  },
+  {
+   "contentid": "2862358",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/31/3547731_image2_1.jpg",
+   "imgname": "2025 공공미술 빛조각축제  2",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/31/3547731_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3547731_2"
+  },
+  {
+   "contentid": "2862358",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/32/3547732_image2_1.jpg",
+   "imgname": "2025 공공미술 빛조각축제  3",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/32/3547732_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3547732_3"
+  },
+  {
+   "contentid": "2862358",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/33/3547733_image2_1.jpeg",
+   "imgname": "2025 공공미술 빛조각축제  4",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/33/3547733_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3547733_4"
+  },
+  {
+   "contentid": "2862358",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/34/3547734_image2_1.jpg",
+   "imgname": "2025 공공미술 빛조각축제  5",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/34/3547734_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3547734_5"
+  }
+ ]
+}

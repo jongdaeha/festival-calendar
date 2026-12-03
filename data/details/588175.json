@@ -1,0 +1,140 @@
+{
+ "modified": "20261116141226",
+ "fetchedAt": "2026-12-03T17:01:11",
+ "common": {
+  "contentid": "588175",
+  "contenttypeid": "15",
+  "title": "포항국제불빛축제",
+  "createdtime": "20080717222813",
+  "modifiedtime": "20261116141226",
+  "tel": "054-289-7852~6",
+  "telname": "포항시",
+  "homepage": "https://phcf.or.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/51/4130851_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/51/4130851_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "47",
+  "lDongSignguCd": "113",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010100",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경상북도 포항시 북구 해안로 48 (항구동)",
+  "addr2": "영일대해수욕장",
+  "zipcode": "37708",
+  "mapx": "129.3775942753",
+  "mapy": "36.0530051077",
+  "mlevel": "6",
+  "overview": "‘불과 빛의 도시’ 포항에서는 매년 대표적인 문화관광축제인 포항국제불빛축제가 열린다. 포항국제불빛축제는 세계적인 철강 도시 포항을 상징하는 산업의 ‘빛’과 뜨거운 용광로의 ‘불’을 테마로, 2004년 포항시민의 날을 기념해 개최한 불꽃쇼에서 시작됐다. 이후 국제규모의 축제로 성장하며 세계 각국의 유명 불꽃팀이 참여하는 국제불꽃쇼를 비롯해 다양한 볼거리를 선보이고 있다. 최근에는 단순한 불꽃 중심의 축제에서 벗어나 미디어파사드, 야간 퍼레이드 등 산업과 문화예술을 융합한 다채로운 콘텐츠를 확대하고 있다. 또한 포항의 해양 경관과 도시 공간을 활용해 시민과 관광객이 함께 즐기는 참여형 축제로 발전하며, 포항의 도시 브랜드와 야간관광 경쟁력을 높이는 대표적인 문화관광축제로 자리매김하고 있다."
+ },
+ "intro": {
+  "contentid": "588175",
+  "contenttypeid": "15",
+  "sponsor1": "포항시",
+  "sponsor1tel": "054-289-7852~6",
+  "sponsor2": "포항문화재단",
+  "sponsor2tel": "",
+  "eventenddate": "20261121",
+  "playtime": "18:00 ~ 22:00",
+  "eventplace": "영일대해수욕장",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램\n- 국제불꽃쇼(한국, 일본, 프랑스), 미디어파사드, 나이트카니발 (퍼레이드+나이트워크)\n2. 부대프로그램\n- 프린지&버스킹 공연, EDM 애프터파티, 불빛라디오, 시민합창제, 시민불꽃쇼, 불빛 카운트다운, 퐝스토랑, 농특산물 판매존",
+  "eventstartdate": "20261119",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "588175",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/52/4130852_image2_1.jpg",
+   "imgname": "2026 포항국제불빛축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/52/4130852_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4130852_1"
+  },
+  {
+   "contentid": "588175",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/72/4134672_image2_1.jpg",
+   "imgname": "2026 포항국제불빛축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/72/4134672_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4134672_1"
+  },
+  {
+   "contentid": "588175",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/53/4130853_image2_1.JPG",
+   "imgname": "2026 포항국제불빛축제 (4).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/53/4130853_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4130853_2"
+  },
+  {
+   "contentid": "588175",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/57/4130857_image2_1.jpg",
+   "imgname": "2026 포항국제불빛축제 (8).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/57/4130857_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4130857_3"
+  },
+  {
+   "contentid": "588175",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/85/3484785_image2_1.jpg",
+   "imgname": "2025 포항국제불빛축제 1",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/85/3484785_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3484785_4"
+  },
+  {
+   "contentid": "588175",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/54/4130854_image2_1.JPG",
+   "imgname": "2026 포항국제불빛축제 (5).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/54/4130854_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4130854_5"
+  },
+  {
+   "contentid": "588175",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/55/4130855_image2_1.jpg",
+   "imgname": "2026 포항국제불빛축제 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/55/4130855_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4130855_6"
+  },
+  {
+   "contentid": "588175",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/56/4130856_image2_1.jpg",
+   "imgname": "2026 포항국제불빛축제 (7).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/56/4130856_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4130856_7"
+  },
+  {
+   "contentid": "588175",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/50/4130850_image2_1.jpg",
+   "imgname": "2026 포항국제불빛축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/50/4130850_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4130850_8"
+  },
+  {
+   "contentid": "588175",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/58/4130858_image2_1.jpg",
+   "imgname": "2026 포항국제불빛축제 (9).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/58/4130858_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4130858_9"
+  }
+ ]
+}

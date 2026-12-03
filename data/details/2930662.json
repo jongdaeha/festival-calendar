@@ -1,0 +1,124 @@
+{
+ "modified": "20261201091410",
+ "fetchedAt": "2026-12-03T17:01:22",
+ "common": {
+  "contentid": "2930662",
+  "contenttypeid": "15",
+  "title": "부안 설(雪)숭어축제",
+  "createdtime": "20221206143436",
+  "modifiedtime": "20261201091410",
+  "tel": "010-4679-3810",
+  "telname": "부안군",
+  "homepage": "",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/01/4181801_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/01/4181801_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "52",
+  "lDongSignguCd": "800",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010600",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "전북특별자치도 부안군 부안읍 서외리",
+  "addr2": "55-3 부안상설시장 야외주차장",
+  "zipcode": "56310",
+  "mapx": "126.7312340000",
+  "mapy": "35.7272020000",
+  "mlevel": "6",
+  "overview": "부안설숭어축제는 전북특별자치도 부안군에서 매년 겨울철에 개최되는 지역 대표 수산물 축제이다. 겨울철 가장 맛이 좋은 설숭어를 주제로 지역 수산물의 우수성을 널리 알리고 어업인의 소득 증대와 지역경제 활성화를 도모하기 위해 마련되었다. 축제장에서는 설숭어를 활용한 다양한 먹거리 판매와 시식 행사가 운영되며, 지역 어촌의 특색과 문화를 경험할 수 있는 다채로운 체험 프로그램이 진행된다. 또한 가족 단위 관광객을 위한 AI·VR 체험, 2027년 신년 사주 및 타로 체험, 추억의 오락실 게임기 등 남녀노소 누구나 즐길 수 있는 프로그램을 마련하고 지역 예술단체가 참여하는 공연을 통해 풍성한 볼거리를 제공한다. 이를 통해 관광객 유치와 지역 주민 간 화합 및 교류를 도모하는 겨울철 대표 축제로 자리매김하고 있다."
+ },
+ "intro": {
+  "contentid": "2930662",
+  "contenttypeid": "15",
+  "sponsor1": "부안군",
+  "sponsor1tel": "010-4679-3810",
+  "sponsor2": "부안상설시장상인회",
+  "sponsor2tel": "",
+  "eventenddate": "20261212",
+  "playtime": "10:00~17:00",
+  "eventplace": "부안상설시장 야외주차장",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램\n- 숭어잡기,숭금벨,숭어 경매쇼\n2. 부대프로그램\n- 추억의 오락실,2027 사주 타로\n3. 소비자 참여 프로그램\n- 군고구마 굽기체험",
+  "eventstartdate": "20261211",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2930662",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/99/4181799_image2_1.jpg",
+   "imgname": "2026 부안 설(雪)숭어축제 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/99/4181799_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4181799_1"
+  },
+  {
+   "contentid": "2930662",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/02/4181802_image2_1.jpg",
+   "imgname": "2026 부안 설(雪)숭어축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/02/4181802_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4181802_1"
+  },
+  {
+   "contentid": "2930662",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/00/4181800_image2_1.jpg",
+   "imgname": "2026 부안 설(雪)숭어축제 (7).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/00/4181800_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4181800_2"
+  },
+  {
+   "contentid": "2930662",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/98/4181798_image2_1.jpg",
+   "imgname": "2026 부안 설(雪)숭어축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/98/4181798_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4181798_3"
+  },
+  {
+   "contentid": "2930662",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/97/4181797_image2_1.jpg",
+   "imgname": "2026 부안 설(雪)숭어축제 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/97/4181797_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4181797_4"
+  },
+  {
+   "contentid": "2930662",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/96/4181796_image2_1.jpg",
+   "imgname": "2026 부안 설(雪)숭어축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/96/4181796_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4181796_5"
+  },
+  {
+   "contentid": "2930662",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/95/4181795_image2_1.jpg",
+   "imgname": "2026 부안 설(雪)숭어축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/95/4181795_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4181795_6"
+  },
+  {
+   "contentid": "2930662",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/94/4181794_image2_1.jpg",
+   "imgname": "2026 부안 설(雪)숭어축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/94/4181794_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4181794_7"
+  }
+ ]
+}

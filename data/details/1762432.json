@@ -1,0 +1,100 @@
+{
+ "modified": "20261119133434",
+ "fetchedAt": "2026-12-03T17:01:21",
+ "common": {
+  "contentid": "1762432",
+  "contenttypeid": "15",
+  "title": "양평빙송어축제",
+  "createdtime": "20121205185629",
+  "modifiedtime": "20261119133434",
+  "tel": "031-775-5205",
+  "telname": "수미마을",
+  "homepage": "https://soomyland.com/main/main.php",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/82/4164382_image2_1.JPG",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/82/4164382_image3_1.JPG",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "41",
+  "lDongSignguCd": "830",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010600",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경기도 양평군 곱다니길 55-2",
+  "addr2": "봉상2리 일원",
+  "zipcode": "12529",
+  "mapx": "127.6573930025",
+  "mapy": "37.5144962722",
+  "mlevel": "6",
+  "overview": "양평 수미마을은 물맑은 양평에 위치한 농촌체험 휴양마을이다. 2013년에는 “대한민국 농촌마을대상” 대통령상을 수상하였으며 녹색농촌체험을 테마로 365일 농촌 체험이 열리고 있다. 체험은 마을의 농작물과 수려한 자연환경을 자원으로 신나는 프로그램이 계절에 따라 다양하게 준비되어 있다.  \n\n올해도 겨울을 맞아 빙어, 송어 체험을 중심으로 한 양평빙송어축제가 펼쳐진다. 축제 장에는 빙어 뜰채 잡기, 송어 맨손 잡기, 눈썰매 체험뿐 아니라, 빙어-송어 낚시터도 마련되어 있다. 손수 만드는 피자 체험, 찐빵 체험, 다육이 만들기 체험과 넓은 들판에서 즐기는 ATV도 즐거운 체험거리다.   \n\n안전한 시설, 가족이 행복한 체험을 준비하여 겨울을 신나게 즐길 관광객을 기다리고 있다."
+ },
+ "intro": {
+  "contentid": "1762432",
+  "contenttypeid": "15",
+  "sponsor1": "수미마을",
+  "sponsor1tel": "031-775-5205",
+  "sponsor2": "양평빙송어축제 추진위원회",
+  "sponsor2tel": "",
+  "eventenddate": "20270307",
+  "playtime": "10:00~17:00",
+  "eventplace": "봉상2리 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램 \n- 빙어 뜰채 체험 \n- 송어 맨손잡기 체험 \n- 빙송어 낚시 체험  \n\n2. 부대프로그램 \n- 피자만들기 \n- 찐빵만들기 \n- ATV \n- 다육이 만들기 \n- 과일청 만들기  \n\n3. 기타 내용 \n- 눈썰매장 \n- 플리마켓 \n- 겨울 먹거리  \n\n\n[이용요금] \n돔송어패키지- 가격: 할인가 19,000원, 정상가 30,000원 \n돔빙어패키지 - 가격: 할인가 10,000원, 정상가 19,000원 \n빙어낚시패키지(2시간) - 가격: 할인가 13,000원, 정상가 25,000원 \n송어낚시패키지 - 낚시 마리수: 5마리 이내(현장, 당일 상황에 따라 변경 가능)",
+  "eventstartdate": "20261205",
+  "usetimefestival": "유료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "1762432",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/33/3579233_image2_1.jpg",
+   "imgname": "2025 양평빙송어축제 1",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/33/3579233_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3579233_1"
+  },
+  {
+   "contentid": "1762432",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/83/4164383_image2_1.jpg",
+   "imgname": "2026 양평빙송어축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/83/4164383_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4164383_1"
+  },
+  {
+   "contentid": "1762432",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/35/3579235_image2_1.JPG",
+   "imgname": "2025 양평빙송어축제 3",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/35/3579235_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3579235_2"
+  },
+  {
+   "contentid": "1762432",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/84/4164384_image2_1.jpg",
+   "imgname": "2026 양평빙송어축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/84/4164384_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4164384_3"
+  },
+  {
+   "contentid": "1762432",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/81/4164381_image2_1.jpg",
+   "imgname": "2026 양평빙송어축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/81/4164381_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4164381_4"
+  }
+ ]
+}

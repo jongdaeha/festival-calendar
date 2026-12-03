@@ -1,0 +1,108 @@
+{
+ "modified": "20261111091250",
+ "fetchedAt": "2026-12-03T17:01:08",
+ "common": {
+  "contentid": "2613615",
+  "contenttypeid": "15",
+  "title": "영주 사과축제",
+  "createdtime": "20190730223122",
+  "modifiedtime": "20261111091250",
+  "tel": "054-630-8706",
+  "telname": "영주문화관광재단",
+  "homepage": "https://yctf.or.kr/aspf/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/85/4139585_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/85/4139585_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "11",
+  "lDongSignguCd": "140",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010300",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "서울 중구 태평로1가 1",
+  "addr2": "청계광장",
+  "zipcode": "100101",
+  "mapx": "126.9775921210",
+  "mapy": "37.5690746935",
+  "mlevel": "6",
+  "overview": "2026 영주사과축제는 영주의 맑은 자연 속에서 자란 최고 품질의 영주 사과를 오감으로 즐기는 가을 축제로, 올해 영주사과축제는 영주 사과의 맛과 매력을 산지와 도심에서 동시에 전한다. 10월 30일부터 11월 1일까지 부석면 미로공원 일원에서 열리며, 11월 13일부터 15일까지는 서울 청계광장에서도 행사가 펼쳐진다. 영주 사과는 일교차가 크고 풍부한 햇살을 받아 당도가 높고 식감이 아삭한 것이 특징이다. 축제 현장에서는 여러 체험프로그램, 다양한 품종 전시, 사과 판매 장터가 열린다. 다채로운 시식 행사, 문화 공연도 함께 준비된다. 방문객들은 유네스코 세계유산인 부석사와 함께 가을 풍경을 만끽할 수 있다. 산지 직송의 신선함과 신나는 공연 및 이벤트가 어우러져 남녀노소 모두에게 즐거운 추억을 선사하는 풍성한 결실의 장이다. 영주의 유수한 가을 풍경은 물론 서울 도심 한복판에서도 최고 품질의 영주 사과와 풍성한 즐길 거리를 오감으로 체험할 수 있는 절호의 기회이다."
+ },
+ "intro": {
+  "contentid": "2613615",
+  "contenttypeid": "15",
+  "sponsor1": "영주문화관광재단",
+  "sponsor1tel": "054-630-8706",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20261115",
+  "playtime": "10:00~19:00",
+  "eventplace": "서울시 청계광장",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 판매 및 시식행사 \n- 애플팜 마켓존: 영주사과 판매 및 시식  \n\n2. 영주 사과 홍보관 운영 \n- 애플하우스: 영주 사과 품종 전시, 전문 프로모터 운영  \n\n3. 체험프로그램 \n- 키캡 만들기, 사과풍선만들기, 한복체험, 인생네컷  \n\n4. 레크레이션 \n -데굴데굴 사과굴리기 게임",
+  "eventstartdate": "20261113",
+  "usetimefestival": "무료(일부 체험프로그램 유료)",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2613615",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/75/4139575_image2_1.jpg",
+   "imgname": "2026 영주 사과축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/75/4139575_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4139575_1"
+  },
+  {
+   "contentid": "2613615",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/79/4139579_image2_1.jpg",
+   "imgname": "2026 영주 사과축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/79/4139579_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4139579_1"
+  },
+  {
+   "contentid": "2613615",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/81/4139581_image2_1.jpg",
+   "imgname": "2026 영주 사과축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/81/4139581_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4139581_2"
+  },
+  {
+   "contentid": "2613615",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/73/4139573_image2_1.png",
+   "imgname": "2026 영주 사과축제 (6).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/73/4139573_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4139573_3"
+  },
+  {
+   "contentid": "2613615",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/72/4139572_image2_1.jpg",
+   "imgname": "2026 영주 사과축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/72/4139572_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4139572_4"
+  },
+  {
+   "contentid": "2613615",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/71/4139571_image2_1.jpg",
+   "imgname": "2026 영주 사과축제 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/71/4139571_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4139571_5"
+  }
+ ]
+}

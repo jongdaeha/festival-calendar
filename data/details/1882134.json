@@ -1,0 +1,92 @@
+{
+ "modified": "20261102151438",
+ "fetchedAt": "2026-12-03T17:01:31",
+ "common": {
+  "contentid": "1882134",
+  "contenttypeid": "15",
+  "title": "철원 한탄강 얼음트레킹 축제",
+  "createdtime": "20140106184952",
+  "modifiedtime": "20261102151438",
+  "tel": "033-455-7072",
+  "telname": "재단법인 철원문화재단",
+  "homepage": "https://gcwcf.or.kr/w1_c_6_1/5",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/18/4016918_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/18/4016918_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "51",
+  "lDongSignguCd": "780",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010100",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "강원특별자치도 철원군 동송읍 장흥리 725",
+  "addr2": "철원 한탄강 물윗길트레킹 코스 일원",
+  "zipcode": "24023",
+  "mapx": "127.2700362977",
+  "mapy": "38.2034447208",
+  "mlevel": "6",
+  "overview": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다*철원 한탄강 얼음트레킹 축제는 철원 한탄강의 수려한 설경을 배경으로 개최되는 철원군 대표 겨울축제로 '대한민국 축제콘텐츠 대상' 명예의 전당에 등록되어 있으며 26-27 문화관광부 선정 우수축제로 지정되어 있다. 철원 한탄강 물윗길트레킹 코스와 연계되는 축제로 한탄강의 설경은 물론 주행사장인 승일교 하단에서 축제기간 내내 각종 공연과 겨울관련 체험을 할 수 있고 '똥바람알통구보대회'등 이벤트가 진행된다."
+ },
+ "intro": {
+  "contentid": "1882134",
+  "contenttypeid": "15",
+  "sponsor1": "재단법인 철원문화재단",
+  "sponsor1tel": "033-455-7072",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20270214",
+  "playtime": "10:00 - 17:00",
+  "eventplace": "철원 한탄강 물윗길트레킹 코스 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램 : 한탄강 얼음트레킹 코스 운영, 승일교하단 주행사장 운영, 똥바람알통구보대회 등\n2. 부대프로그램 : 눈썰매장, 먹거리장터, 농특산물판매부스, 구움터운영, 메인무대 공연, 평일 노래자랑\n3. 소비자 참여 프로그램 : 똥바람알통구보대회",
+  "eventstartdate": "20270116",
+  "usetimefestival": "10,000원(철원사랑상품권 5,000원 환급)*물윗길트레킹 요금과 연계",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "1882134",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/15/4016915_image2_1.jpg",
+   "imgname": "2026 철원 한탄강 얼음트레킹 축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/15/4016915_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4016915_1"
+  },
+  {
+   "contentid": "1882134",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/19/4016919_image2_1.jpg",
+   "imgname": "2026 철원 한탄강 얼음트레킹 축제 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/19/4016919_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4016919_2"
+  },
+  {
+   "contentid": "1882134",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/16/4016916_image2_1.jpg",
+   "imgname": "2026 철원 한탄강 얼음트레킹 축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/16/4016916_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4016916_3"
+  },
+  {
+   "contentid": "1882134",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/20/4016920_image2_1.jpg",
+   "imgname": "2026 철원 한탄강 얼음트레킹 축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/20/4016920_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4016920_4"
+  }
+ ]
+}

@@ -261,7 +261,7 @@ function results(){
   box.hidden=false;
 }
 const feeHtml=f=>f.free===true?'<span class="free">무료</span>':f.fee?esc(f.fee):"요금 정보 없음";
-const detailUrl=f=>"https://search.naver.com/search.naver?query="+encodeURIComponent(f.name);
+const detailUrl=f=>`/festival/${encodeURIComponent(f.id)}/`; // 축제별 상세 페이지 (scripts/build_pages.py 가 매일 생성)
 
 function kpis(){
   const set=(id,n)=>$(id).firstChild.nodeValue=n;
@@ -301,7 +301,7 @@ function dayPanel(){
   $("dTitle").textContent=`${d.getUTCMonth()+1}월 ${d.getUTCDate()}일 (${DOW[d.getUTCDay()]}) · ${L.length}개`;
   $("dList").innerHTML=L.length?L.map(f=>{
     const tag=same(f.end,d)?"<span>· 마지막 날</span>":same(f.start,d)?"<span>· 첫날</span>":"";
-    return `<a class="it" href="${detailUrl(f)}" target="_blank" rel="noopener"><span class="s" style="background:${THEMES[f.theme][1]}"></span><span><b>${esc(f.name)}</b><span class="m"><span>${esc(f.place||f.region)}</span><span class="mono">${md(f.start)}–${md(f.end)}</span>${f.free===true?'<span class="free">무료</span>':""}${tag}</span></span></a>`}).join(""):`<div class="none">이 날은 조건에 맞는 축제가 없어요.<br>필터를 바꾸거나 다른 날을 눌러 보세요.</div>`;
+    return `<a class="it" href="${detailUrl(f)}"><span class="s" style="background:${THEMES[f.theme][1]}"></span><span><b>${esc(f.name)}</b><span class="m"><span>${esc(f.place||f.region)}</span><span class="mono">${md(f.start)}–${md(f.end)}</span>${f.free===true?'<span class="free">무료</span>':""}${tag}</span></span></a>`}).join(""):`<div class="none">이 날은 조건에 맞는 축제가 없어요.<br>필터를 바꾸거나 다른 날을 눌러 보세요.</div>`;
 }
 function cards(){
   const L=list().filter(f=>f.start<=SUN&&f.end>=SAT).sort((a,b)=>((b.free===true)-(a.free===true))||(a.end-b.end));
@@ -315,7 +315,7 @@ function cards(){
       <div class="body"><h3>${esc(f.name)}</h3><div class="m">${esc(f.place||f.region)}</div>
       <div class="m mono">${md(f.start)} – ${md(f.end)} · ${total}일간</div>
       <div class="prog" title="진행률"><i style="width:${Math.round(done/total*100)}%"></i></div>
-      <div class="foot"><span class="fee" title="${esc(f.fee)}">${feeHtml(f)}</span><a href="${detailUrl(f)}" target="_blank" rel="noopener">자세히 →</a></div></div></article>`}).join(""):`<div class="none box">이번 주말엔 조건에 맞는 축제가 없어요.</div>`;
+      <div class="foot"><span class="fee" title="${esc(f.fee)}">${feeHtml(f)}</span><a href="${detailUrl(f)}">자세히 →</a></div></div></article>`}).join(""):`<div class="none box">이번 주말엔 조건에 맞는 축제가 없어요.</div>`;
   $("more").hidden=L.length<=S.shown;
   $("more").textContent=`더 보기 (${L.length-S.shown}개 남음)`;
 }

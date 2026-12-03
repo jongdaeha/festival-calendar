@@ -1,0 +1,140 @@
+{
+ "modified": "20261113092055",
+ "fetchedAt": "2026-12-03T17:01:18",
+ "common": {
+  "contentid": "2048902",
+  "contenttypeid": "15",
+  "title": "해운대 빛축제",
+  "createdtime": "20151211222001",
+  "modifiedtime": "20261113092055",
+  "tel": "051-749-4062",
+  "telname": "해운대구",
+  "homepage": "https://www.haeundae.go.kr/tour/index.do?menuCd=DOM_000000309006000000",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/41/4155841_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/41/4155841_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "26",
+  "lDongSignguCd": "350",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "부산광역시 해운대구 중동 1411-14",
+  "addr2": "구남로, 해운대해수욕장 일원",
+  "zipcode": "48099",
+  "mapx": "129.1615365475",
+  "mapy": "35.1592056511",
+  "mlevel": "6",
+  "overview": "해운대구(구청장 김성수)는 11월 28일 점등식을 시작으로 내년 1월 10일까지 제13회 해운대빛축제를 연다. \n올해 축제의 주제는 ‘딥 다이브 해운대(Deep Dive Haeundae)’로 수면에서 심해로 깊이 들어갈수록 더 밝아지는 빛의 여정을 선보인다. \n해운대스퀘어(구남로)와 해수욕장 백사장까지 이어지는 공간에 바다, 항해, 심해를 테마로 한 다채로운 빛 조형물과 미디어아트를 설치해 방문객들에게 바닷속을 직접 탐험하는 듯한 몰입형 경험을 선사할 예정이다.  \n\n축제 기간 해운대스퀘어는 깊은 바다를 향해 떠나는 역동적인 항해의 공간으로 꾸며진다. \n크루즈의 출항을 알리는 ‘크루즈 게이트’와 30m 규모의 빛의 터널이 관람객을 맞이한다. 파도를 모티브로 한 포토존과 크루즈 선상파티를 연상시키는 빛 조형물이 이어지고, 대형 다이버 조형물에 설치된 LED패널에서는 바다 탐험 미디어아트가 상영돼 시선을 사로잡을 예정이다. \n해운대스퀘어를 밝히는 크리스마스 트리도 한층 특별하게 꾸민다. 최대 높이 6m를 비롯해 모두 11개로 풍성한 ‘크리스마스 트리 숲’을 조성해 동화 같은 겨울 풍경을 연출한다. 크리스마스에는 스노우 머신을 가동해 눈 내리는 화이트 크리스마스의 낭만을 더한다.  \n\n백사장으로 들어서면 본격적인 ‘심해 탐험’이 시작된다. \n백사장 중심에는 축제의 랜드마크인 길이 12m의 배 조형물이 서 있다. 그 주변으로 다양한 해양생물과 대형 고래, 잠수함 조형물, 바다거북 아치 등이 깊은 바닷속 풍경을 그려낸다. \n빛의 여정 끝자락에서는 영롱한 빛을 내뿜는 대형 진주 조개 조형물과 황금빛 보물상자를 마주하게 된다. 수면에서 시작된 탐험이 깊은 바다의 보석 숲으로 완성되며 감동을 선사한다.  \n\n올해 축제는 단순히 감상하는 데 그치지 않고 방문객이 함께 완성하는 체험형 콘텐츠를 대폭 강화한 것이 특징이다.  \n축제장 곳곳에는 관람객의 손길에 따라 색이 변하는 ‘인터랙티브 조명’을 설치해 누구나 직접 빛을 움직이고 변화시키는 즐거움을 느낄 수 있다. 해수욕장 끝자락 등대 조형물에는 새해 소망을 남길 수 있는 '위시 메시지존'과 2027년 새해를 기념하는 포토존이 운영된다. \n축제 기간 주말에는 야광 바다팔찌, 어항램프 무드등 만들기 등 다채로운 체험 프로그램이 열려 방문객들은 특별한 겨울 추억을 간직할 수 있다."
+ },
+ "intro": {
+  "contentid": "2048902",
+  "contenttypeid": "15",
+  "sponsor1": "해운대구",
+  "sponsor1tel": "051-749-4062",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20270110",
+  "playtime": "18:00~23:00",
+  "eventplace": "구남로, 해운대해수욕장 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 빛 조형물 전시 \n- 해운대스퀘어(구남로): 크루즈게이트, 터널게이트, 달포토존, 분수포토존, 크루즈 페스타, 대형 다이버 벌룬, 크리스마스트리 등 \n- 해운대해수욕장: 대형 배 조형물, 심해탐사기지(잠수함), 미지의 서식지(닻 조형물), 심해 라운지(대형 거북 조형물), 심해의 보물(보물상자, 대형 조개 조형물) 등  \n\n2. 체험프로그램 \n- 야광 바다팔찌 만들기, 보석십자수 무드등 만들기  \n\n3. 점등행사 \n- 불꽃쇼 및 공연",
+  "eventstartdate": "20261128",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2048902",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/26/4154426_image2_1.jpg",
+   "imgname": "2026 해운대빛축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/26/4154426_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4154426_1"
+  },
+  {
+   "contentid": "2048902",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/45/4155845_image2_1.jpg",
+   "imgname": "2026 해운대 빛축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/45/4155845_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4155845_1"
+  },
+  {
+   "contentid": "2048902",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/44/4155844_image2_1.jpg",
+   "imgname": "2026 해운대 빛축제 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/44/4155844_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4155844_2"
+  },
+  {
+   "contentid": "2048902",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/43/4155843_image2_1.jpg",
+   "imgname": "2026 해운대 빛축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/43/4155843_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4155843_3"
+  },
+  {
+   "contentid": "2048902",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/42/4155842_image2_1.jpg",
+   "imgname": "2026 해운대 빛축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/42/4155842_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4155842_4"
+  },
+  {
+   "contentid": "2048902",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/50/4155850_image2_1.jpg",
+   "imgname": "2026 해운대 빛축제 (10).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/50/4155850_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4155850_5"
+  },
+  {
+   "contentid": "2048902",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/48/4155848_image2_1.jpg",
+   "imgname": "2026 해운대 빛축제 (8).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/48/4155848_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4155848_6"
+  },
+  {
+   "contentid": "2048902",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/47/4155847_image2_1.jpg",
+   "imgname": "2026 해운대 빛축제 (7).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/47/4155847_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4155847_7"
+  },
+  {
+   "contentid": "2048902",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/49/4155849_image2_1.jpg",
+   "imgname": "2026 해운대 빛축제 (9).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/49/4155849_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4155849_8"
+  },
+  {
+   "contentid": "2048902",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/46/4155846_image2_1.jpg",
+   "imgname": "2026 해운대 빛축제 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/46/4155846_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4155846_9"
+  }
+ ]
+}

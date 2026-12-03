@@ -1,0 +1,100 @@
+{
+ "modified": "20261019175115",
+ "fetchedAt": "2026-12-03T17:00:56",
+ "common": {
+  "contentid": "638576",
+  "contenttypeid": "15",
+  "title": "대한민국 국향대전",
+  "createdtime": "20081016223037",
+  "modifiedtime": "20261019175115",
+  "tel": "061-320-2247",
+  "telname": "함평군",
+  "homepage": "https://www.hpftf.or.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/06/4114406_image2_1.JPG",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/06/4114406_image3_1.JPG",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "12",
+  "lDongSignguCd": "820",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010500",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "전남광주통합특별시 함평군 함평읍 곤재로 27",
+  "addr2": "",
+  "zipcode": "57143",
+  "mapx": "126.5199494216",
+  "mapy": "35.0561887483",
+  "mlevel": "6",
+  "overview": "2026 대한민국 국향대전은 함평의 가을을 대표하는 국화와 아름다운 자연환경을 배경으로 개최된다. 이번 축제는 ‘신화의 국화동산’을 주제로 대형 국화 기획작품과 다양한 국화 분재 작품을 선보이며, 형형색색의 국화가 어우러진 풍성한 가을 풍경을 선사한다. 특히 국화 전시와 함께 가을의 정취를 만끽할 수 있는 다채로운 문화·공연·체험 콘텐츠를 마련해 가족과 연인, 관광객이 함께 즐기고 머물 수 있는 특별한 시간을 제공한다. 아름다운 국화와 문화, 체험이 어우러지는 축제를 통해 함평의 가을을 널리 알리고, 국화의 아름다움과 함평만의 축제 매력을 전국에 선보일 예정이다."
+ },
+ "intro": {
+  "contentid": "638576",
+  "contenttypeid": "15",
+  "sponsor1": "함평군",
+  "sponsor1tel": "061-320-2247",
+  "sponsor2": "함평축제관광재단",
+  "sponsor2tel": "",
+  "eventenddate": "20261108",
+  "playtime": "09:00~18:00",
+  "eventplace": "함평 엑스포공원 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 공연\n- 국향 가을음악회, 브라스밴드 거리공연 행진, 제2회 끼스타를 찾아라\n2. 프로그램\n- 국화랜드 탈출체험, 국화 DAY in 함평, 국화 공주옷 입기,국화 공예품 만들기 프로그램  습지정거장 전기카트 체험 등\n3. 판매부스\n- 농특산품 판매장, 수공예품 판매장, 먹거리장터, 과일홍보관, 국화분재판매장, 황박이&뽐비 팝업스토어\n4. 기타\n- 유모차∙휠체어 대여소, 식물판매소\n\n[이용요금]\n1. 사전예매 : 9. 23.(수) ~ 10. 22.(목) \n- 개인 : 성인 6,300원, 청소년·군인 4,500원, 유치원·어린이·경로 2,700원 \n- 단체 : 성인 5,400원, 청소년·군인 3,600원, 유치원·어린이·경로 1,800원\n\n2. 현장예매 : 10. 23.(목) ~ 11. 8.(일) \n- 개인 : 성인 7,000원, 청소년·군인 5,000원, 유치원·어린이·경로 3,000원 \n- 단체 : 성인 6,000원, 청소년·군인 4,000원, 유치원·어린이·경로 2,000원\n\n3. 무료입장\n- 함평군민, 만 4세 미만 영유아, 장애인(장애 정도가 심한 장애인은 동반 보호자 1인 포함), 국가보훈대상자\n\n4. 기타\n- 단체 20명 이상, 경로 만 65세 이상, 자매결연 자치단체 주민 50% 할인, 문화누리카드 사용 가능",
+  "eventstartdate": "20261023",
+  "usetimefestival": "유료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "638576",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/07/4114407_image2_1.JPG",
+   "imgname": "2026 대한민국 국향대전 (2).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/07/4114407_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4114407_1"
+  },
+  {
+   "contentid": "638576",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/11/4114411_image2_1.jpg",
+   "imgname": "2026 대한민국 국향대전 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/11/4114411_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4114411_1"
+  },
+  {
+   "contentid": "638576",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/08/4114408_image2_1.JPG",
+   "imgname": "2026 대한민국 국향대전 (3).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/08/4114408_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4114408_2"
+  },
+  {
+   "contentid": "638576",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/09/4114409_image2_1.JPG",
+   "imgname": "2026 대한민국 국향대전 (4).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/09/4114409_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4114409_3"
+  },
+  {
+   "contentid": "638576",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/10/4114410_image2_1.JPG",
+   "imgname": "2026 대한민국 국향대전 (5).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/10/4114410_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4114410_4"
+  }
+ ]
+}

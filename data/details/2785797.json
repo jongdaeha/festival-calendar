@@ -1,0 +1,116 @@
+{
+ "modified": "20261112104650",
+ "fetchedAt": "2026-12-03T17:01:23",
+ "common": {
+  "contentid": "2785797",
+  "contenttypeid": "15",
+  "title": "청계천의 빛",
+  "createdtime": "20211204005916",
+  "modifiedtime": "20261112104650",
+  "tel": "02-904-1159",
+  "telname": "경향신문사",
+  "homepage": "http://www.seoulcl.kr/main/index.html",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "11",
+  "lDongSignguCd": "140",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "서울특별시 중구 태평로 1가 1",
+  "addr2": "청계천 청계광장 일대",
+  "zipcode": "100101",
+  "mapx": "126.9775992390",
+  "mapy": "37.5690771533",
+  "mlevel": "6",
+  "overview": "2015년 서울의 겨울밤을 처음 밝힌 '청계천의 빛'이 열두 번째 겨울을 맞아 12월 11일부터 31일까지 21일간 서울 청계광장에서 펼쳐진다. 올해는 '내일을 밝히는 꿈(Light Up Tomorrow)'을 주제로, 시민들의 꿈과 희망을 빛으로 이야기하는 스토리텔링형 축제로 새롭게 선보인다. 매년 많은 사랑을 받아온 이색 트리와 포토존, 꿈빛기차(꼬마기차) 탑승 체험에 더해, 올해는 발달장애 어린이 작가들이 그린 꿈 그림과 시민들이 보내온 꿈 메시지를 담은 영상을 대형 전광판으로 상영한다. 축제는 매일 오후 6시부터 10시까지 청계광장을 밝히며, 누구나 무료로 관람할 수 있다."
+ },
+ "intro": {
+  "contentid": "2785797",
+  "contenttypeid": "15",
+  "sponsor1": "경향신문사",
+  "sponsor1tel": "02-904-1159",
+  "sponsor2": "2026 청계천의 빛 조직위원회",
+  "sponsor2tel": "",
+  "eventenddate": "20261231",
+  "playtime": "18:00~22:00",
+  "eventplace": "서울특별시 중구 청계천 청계광장 일대",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 첫번째 빛  The First Glow : 점등식 26. 12. 12 \n- 꿈빛 광장 Dreamlight Square : 대형 트리 및 LED 조형물, 포토존 전시 \n- 꿈빛 기차 Dreamlight Train : 꼬마기차 탑승체험 프로그램 \n- 빛나는 나의 꿈 Shining Dreams : 시민들의 꿈과 소망이 담긴 메시지 상영 \n- 꿈을 그리는 캔버스 Dream Canvas : 발달장애 어린이 작가들의 '꿈' 과 '빛'을 주제로 한 미술작품 상영",
+  "eventstartdate": "20261211",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2785797",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/74/4152174_image2_1.jpg",
+   "imgname": "2026 청계천의 빛 (7).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/74/4152174_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4152174_1"
+  },
+  {
+   "contentid": "2785797",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/75/4152175_image2_1.png",
+   "imgname": "2026 청계천의 빛 포스터.png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/75/4152175_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4152175_1"
+  },
+  {
+   "contentid": "2785797",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/73/4152173_image2_1.jpg",
+   "imgname": "2026 청계천의 빛 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/73/4152173_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4152173_2"
+  },
+  {
+   "contentid": "2785797",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/71/4152171_image2_1.jpg",
+   "imgname": "2026 청계천의 빛 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/71/4152171_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4152171_3"
+  },
+  {
+   "contentid": "2785797",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/72/4152172_image2_1.jpg",
+   "imgname": "2026 청계천의 빛 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/72/4152172_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4152172_4"
+  },
+  {
+   "contentid": "2785797",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/69/4152169_image2_1.jpg",
+   "imgname": "2026 청계천의 빛 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/69/4152169_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4152169_5"
+  },
+  {
+   "contentid": "2785797",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/68/4152168_image2_1.jpg",
+   "imgname": "2026 청계천의 빛 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/68/4152168_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4152168_6"
+  }
+ ]
+}

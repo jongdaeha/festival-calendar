@@ -1,0 +1,140 @@
+{
+ "modified": "20261020180336",
+ "fetchedAt": "2026-12-03T17:00:59",
+ "common": {
+  "contentid": "2789700",
+  "contenttypeid": "15",
+  "title": "운정호수공원 불꽃축제",
+  "createdtime": "20211209003842",
+  "modifiedtime": "20261020180336",
+  "tel": "031-950-8433",
+  "telname": "파주시",
+  "homepage": "https://www.pajucf.or.kr/business/02_3_view.php?no=182&page=1",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/81/3566581_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/81/3566581_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "41",
+  "lDongSignguCd": "480",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경기도 파주시 소리천로 67 (와동동)",
+  "addr2": "운정호수공원 일대",
+  "zipcode": "10896",
+  "mapx": "126.7632829018",
+  "mapy": "37.7187295030",
+  "mlevel": "6",
+  "overview": "운정호수공원 불꽃축제는 2017년 주민들의 손으로 시작된 축제로, 코로나19 팬데믹 기간을 제외하고 매년 가을 파주의 밤을 밝혀온 지역 대표 축제이다. 2026년 제8회를 맞이한 올해 축제의 주제는 ‘다시, 빛’이며, 10월 31일 운정호수공원 일대에서 개최된다. 축제 당일 오후 2시부터 오후 6시 30분까지 거리예술 공연과 체험부스가 운영되며, 오후 7시 30분에는 점등식과 불꽃쇼가 진행된다. 불꽃쇼와 함께 소리천을 중심으로 특별한 불새 연출을 선보일 예정이다. 또한 축제 당일부터 12월 31일까지 불빛정원을 운영하여 가을부터 연말까지 빛을 활용한 경관을 선보인다. 운정호수공원 불꽃축제는 파주시가 주최하고 파주문화재단이 주관하는 행사이다."
+ },
+ "intro": {
+  "contentid": "2789700",
+  "contenttypeid": "15",
+  "sponsor1": "파주시",
+  "sponsor1tel": "031-950-8433",
+  "sponsor2": "파주문화재단",
+  "sponsor2tel": "",
+  "eventenddate": "20261231",
+  "playtime": "14:00~22:00",
+  "eventplace": "운정호수공원 일대",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 개막식 및 점등 세레모니: 18:50~19:30\n2. 불꽃쇼: 19:30~19:50\n3. 거리예술 공연: 14:00~18:30\n4. 체험부스 운영: 14:00~17:50\n5. 불빛정원 운영기간:  2026. 10. 31.(토) ~ 12. 31.(목) 매일 가로등 점등",
+  "eventstartdate": "20261031",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2789700",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/79/3566579_image2_1.jpg",
+   "imgname": "2025 운정호수공원 불꽃축제 2",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/79/3566579_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3566579_1"
+  },
+  {
+   "contentid": "2789700",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/38/4131538_image2_1.jpg",
+   "imgname": "2026 운정호수공원 불꽃축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/38/4131538_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4131538_1"
+  },
+  {
+   "contentid": "2789700",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/82/3566582_image2_1.jpg",
+   "imgname": "2025 운정호수공원 불꽃축제 3",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/82/3566582_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3566582_2"
+  },
+  {
+   "contentid": "2789700",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/75/3566575_image2_1.jpg",
+   "imgname": "2025 운정호수공원 불꽃축제 4",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/75/3566575_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3566575_3"
+  },
+  {
+   "contentid": "2789700",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/76/3566576_image2_1.jpg",
+   "imgname": "2025 운정호수공원 불꽃축제 5",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/76/3566576_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3566576_4"
+  },
+  {
+   "contentid": "2789700",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/77/3566577_image2_1.jpg",
+   "imgname": "2025 운정호수공원 불꽃축제 6",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/77/3566577_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3566577_5"
+  },
+  {
+   "contentid": "2789700",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/83/3566583_image2_1.jpg",
+   "imgname": "2025 운정호수공원 불꽃축제 7",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/83/3566583_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3566583_6"
+  },
+  {
+   "contentid": "2789700",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/84/3566584_image2_1.jpg",
+   "imgname": "2025 운정호수공원 불꽃축제 8",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/84/3566584_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3566584_7"
+  },
+  {
+   "contentid": "2789700",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/74/3566574_image2_1.jpg",
+   "imgname": "2025 운정호수공원 불꽃축제 9",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/74/3566574_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3566574_8"
+  },
+  {
+   "contentid": "2789700",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/78/3566578_image2_1.jpg",
+   "imgname": "2025 운정호수공원 불꽃축제 10",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/78/3566578_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3566578_9"
+  }
+ ]
+}

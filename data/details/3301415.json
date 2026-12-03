@@ -1,0 +1,100 @@
+{
+ "modified": "20261127133443",
+ "fetchedAt": "2026-12-03T17:01:13",
+ "common": {
+  "contentid": "3301415",
+  "contenttypeid": "15",
+  "title": "무안 YD 페스티벌",
+  "createdtime": "20240514142003",
+  "modifiedtime": "20261127133443",
+  "tel": "061-450-5474",
+  "telname": "무안군",
+  "homepage": "https://tour.muan.go.kr/tour/festival/yd_festival/introduce",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/08/4131308_image2_1.JPG",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/08/4131308_image3_1.JPG",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "12",
+  "lDongSignguCd": "810",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010600",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "전남광주통합특별시 무안군 삼향읍 대죽서로16번길 16",
+  "addr2": "남악중앙공원",
+  "zipcode": "58567",
+  "mapx": "126.4628109019",
+  "mapy": "34.8111428583",
+  "mlevel": "6",
+  "overview": "무안YD페스티벌은 청년들의 문화 참여와 소통을 위해 무안군에서 개최하는 청년문화 축제이다. 2026년 제6회 무안YD페스티벌은 11월 20일부터 22일까지 3일간 무안군 삼향읍 남악중앙공원에서 개최되며, 올해 주제는 ‘PLAY YD’이다. 청년들이 다양한 문화 콘텐츠를 직접 즐기고 참여할 수 있도록 공연, 체험, 참여형 프로그램 등으로 구성하며, 청년들의 꿈과 끼를 펼칠 수 있는 기회와 청년 간 교류·소통의 장을 제공한다. 지역 청년을 비롯해 군민과 관광객이 함께 참여할 수 있는 프로그램을 운영하고, 청년문화에 대한 관심과 참여 기회를 확대하는 행사이다. 또한 청년도시 무안의 청년문화와 지역의 다양한 매력을 알리고, 청년들이 함께 어울리며 문화를 즐길 수 있는 공간을 마련하기 위해 추진하는 축제이다."
+ },
+ "intro": {
+  "contentid": "3301415",
+  "contenttypeid": "15",
+  "sponsor1": "무안군",
+  "sponsor1tel": "061-450-5474",
+  "sponsor2": "무안군 축제추진위원회",
+  "sponsor2tel": "",
+  "eventenddate": "20261122",
+  "playtime": "09:00~22:00",
+  "eventplace": "남악중앙공원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램\n- 개막퍼레이드, 축하콘서트, 길거리 농구대회 등\n2. 부대프로그램\n- 국화 전시, 농수특산물 판매, 청년 참여 프로그램 등\n3. 소비자 참여 프로그램\n- 드론조종, 뷰티, AI게임 등 체험 프로그램\n4. 기타 내용\n- 거리퍼레이드, 버스킹 등 공연 행사 및 각종 홍보",
+  "eventstartdate": "20261120",
+  "usetimefestival": "무료(일부 프로그램 유료)",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3301415",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/05/4131305_image2_1.png",
+   "imgname": "2026 무안 YD 페스티벌 포스터.png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/05/4131305_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4131305_1"
+  },
+  {
+   "contentid": "3301415",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/06/4131306_image2_1.JPG",
+   "imgname": "2026 무안 YD 페스티벌 (1).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/06/4131306_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4131306_1"
+  },
+  {
+   "contentid": "3301415",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/07/4131307_image2_1.JPG",
+   "imgname": "2026 무안 YD 페스티벌 (2).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/07/4131307_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4131307_2"
+  },
+  {
+   "contentid": "3301415",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/03/4131303_image2_1.JPG",
+   "imgname": "2026 무안 YD 페스티벌 (4).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/03/4131303_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4131303_3"
+  },
+  {
+   "contentid": "3301415",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/04/4131304_image2_1.jpg",
+   "imgname": "2026 무안 YD 페스티벌 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/04/4131304_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4131304_4"
+  }
+ ]
+}

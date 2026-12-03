@@ -1,0 +1,92 @@
+{
+ "modified": "20261124174742",
+ "fetchedAt": "2026-12-03T17:01:29",
+ "common": {
+  "contentid": "3049823",
+  "contenttypeid": "15",
+  "title": "제4회 겨울엔 양평",
+  "createdtime": "20231127173236",
+  "modifiedtime": "20261124174742",
+  "tel": "031-770-1072",
+  "telname": "양평군(관광과)",
+  "homepage": "https://겨울엔양평.kr",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/63/4173763_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/63/4173763_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "41",
+  "lDongSignguCd": "830",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV03",
+  "lclsSystm3": "EV030400",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경기도 양평군 양평읍 양평시장길 11-1",
+  "addr2": "",
+  "zipcode": "12556",
+  "mapx": "127.4920824556",
+  "mapy": "37.4898308439",
+  "mlevel": "6",
+  "overview": "겨울엔 양평은 겨울철 관광 비수기 지역관광 활성화와 양평군 관광자원 홍보를 위해 추진하는 겨울철 관광행사이다. 2026년 12월 1일부터 2027년 1월 31일까지 양평군 관내 64개소의 관광지 및 업체가 참여하는 스탬프투어를 운영하며, 주요 테마는 양평 겨울 간식여행, 전국 겨울 간식여행, 세계 겨울 간식여행, 양평 겨울 간식운동회, 겨울힐링 간식스테이, 겨울 별&빛 야행 등 6개 분야이다. 참여자는 각 테마별 지정 장소를 방문하여 스탬프를 인증하고, 인증 개소 수에 따라 리워드를 받을 수 있다. 2개 이상은 양춘이 키링, 4개 이상은 양춘이 머플러, 6개 이상은 양춘이 망토 담요가 지급된다. 또한 참여 후기 인증 이벤트와 야행 인증 이벤트를 같은 기간 운영하여 관광객의 자발적인 참여와 지역 관광지 방문을 유도하는 프로그램이다. 아울러 2026년 12월 31일 목요일 11시부터 18시 40분까지 양강섬 출렁다리 일원에서 겨울철 야간관광 활성화와 신규 관광자원 홍보를 위한 불빛愛 행사를 개최한다. 주요 프로그램은 축하공연, 출렁다리 점등식, 불꽃쇼이며, 부대 프로그램으로 겨울간식 페이스 아트, 구운간식 체험, 영수증 구매인증 이벤트, 겨울간식 사생대회, 무대 현장 이벤트 등을 운영한다. 겨울철 대표 먹거리인 간식을 주제로 체험·참여형 프로그램과 야간 경관 콘텐츠를 결합하여 양평군의 겨울 관광 매력을 알리고 지역 상권 및 관광 활성화를 도모하는 행사이다."
+ },
+ "intro": {
+  "contentid": "3049823",
+  "contenttypeid": "15",
+  "sponsor1": "양평군(관광과)",
+  "sponsor1tel": "031-770-1072",
+  "sponsor2": "양평군(관광과)",
+  "sponsor2tel": "",
+  "eventenddate": "20261231",
+  "playtime": "11:00~18:40",
+  "eventplace": "양평 물맑은시장 / 양강섬 출렁다리",
+  "eventhomepage": "",
+  "agelimit": "전 연령",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "[불빛愛]\n- 기간 : 2026. 12. 31.(목) / 11:00~18:40\n- 장소 : 양강섬 출렁다리 일원\n- 주요 프로그램 : 공연 프로그램(축하공연) / 출렁다리 점등식 / 불꽃쇼\n- 부대 행사 및 프로그램 : 겨울간식 페이트 아트 / 구운간식 체험 / 영수증 구매인증 이벤트 / 겨울간식 사생대회 / 무대 현장 이벤트 등\n\n[스탬프 투어]\n- 기간 : 2026. 12. 01.~2027. 01. 31.\n- 장소 : 관내 64개소 업체 및 관광지 등\n- 주요 프로그램 : 스탬프투어 참여 및 인증(운영테마 : 양평겨울 간식여행·전국겨울 간식여행·세계겨울 간식여행·양평겨울 간식운동회·겨울힐링 간식스테이·겨울 별&빛 야행)\n- 부대 행사 및 프로그램 : 인증 개소에 따른 리워드 지급 / 참여 후기 인증 이벤트(26. 12. 1.~27. 1. 31.) / 야행 인증 이벤트(26. 12. 1.~27. 1. 31.)",
+  "eventstartdate": "20261231",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3049823",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/67/4173767_image2_1.jpg",
+   "imgname": "2026 제4회 겨울엔 양평 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/67/4173767_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4173767_1"
+  },
+  {
+   "contentid": "3049823",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/66/4173766_image2_1.jpg",
+   "imgname": "2026 제4회 겨울엔 양평 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/66/4173766_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4173766_2"
+  },
+  {
+   "contentid": "3049823",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/65/4173765_image2_1.jpg",
+   "imgname": "2026 제4회 겨울엔 양평 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/65/4173765_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4173765_3"
+  },
+  {
+   "contentid": "3049823",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/64/4173764_image2_1.jpg",
+   "imgname": "2026 제4회 겨울엔 양평 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/64/4173764_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4173764_4"
+  }
+ ]
+}

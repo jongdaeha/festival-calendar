@@ -1,0 +1,92 @@
+{
+ "modified": "20261105101546",
+ "fetchedAt": "2026-12-03T17:01:05",
+ "common": {
+  "contentid": "3401306",
+  "contenttypeid": "15",
+  "title": "김포 해병대 문화축제 in 대명항",
+  "createdtime": "20241030130247",
+  "modifiedtime": "20261105101546",
+  "tel": "031-980-5110",
+  "telname": "김포시",
+  "homepage": "https://www.gimpo.go.kr/u/53850",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/71/4131171_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/71/4131171_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "41",
+  "lDongSignguCd": "570",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경기도 김포시 대곶면 대명항1로 110-36",
+  "addr2": "김포함상공원 및 대명항 일원",
+  "zipcode": "10041",
+  "mapx": "126.5394517250",
+  "mapy": "37.6400140918",
+  "mlevel": "6",
+  "overview": "김포 해병대 문화축제 in 대명항은 해병대 제2사단 주둔지라는 지역적 특성을 살려 해병대의 강인한 정신과 전통을 기리는 축제이다. 해병대 장비 전시와 군악대·의장대 공연을 비롯해 강철근육 선발대회, 군번줄·팔각모 만들기 등 다양한 프로그램이 펼쳐지며, 시민들이 해병대 문화를 직접 보고 느끼며 소통할 수 있는 자리가 마련된다. 또한 수산물직판장 옥상 광장에서는 제철 수산물과 로컬푸드, 셀프 바비큐 등 김포의 먹거리를 즐길 수 있는 '선셋야장'이 함께 운영된다. 해 질 무렵 대명항의 노을을 배경으로 야시장 분위기의 먹거리장터와 버스킹이 이어진다. 낮에는 해병대 문화를, 밤에는 노을과 먹거리를 즐기는 두 가지 테마의 축제를 한 공간에서 모두 만날 수 있는 특별한 시간이다."
+ },
+ "intro": {
+  "contentid": "3401306",
+  "contenttypeid": "15",
+  "sponsor1": "김포시",
+  "sponsor1tel": "031-980-5110",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20261107",
+  "playtime": "11:00~19:00",
+  "eventplace": "김포함상공원 및 대명항 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 주요 프로그램\n- 해병대 장비 전시 및 체험, 군악대·의장대 공연, 선셋야장(대명항 직판장 옥상) 등\n2. 부대 행사 및 프로그램\n- 군복체험, 군번줄 만들기, 팔각모 만들기, 레이저 사격 체험 등",
+  "eventstartdate": "20261107",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3401306",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/73/4131173_image2_1.JPG",
+   "imgname": "2026 김포 해병대 문화축제 (4).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/73/4131173_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4131173_1"
+  },
+  {
+   "contentid": "3401306",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/74/4131174_image2_1.jpg",
+   "imgname": "2026 김포 해병대 문화축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/74/4131174_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4131174_1"
+  },
+  {
+   "contentid": "3401306",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/72/4131172_image2_1.JPG",
+   "imgname": "2026 김포 해병대 문화축제 (3).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/72/4131172_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4131172_2"
+  },
+  {
+   "contentid": "3401306",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/70/4131170_image2_1.jpg",
+   "imgname": "2026 김포 해병대 문화축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/70/4131170_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4131170_3"
+  }
+ ]
+}

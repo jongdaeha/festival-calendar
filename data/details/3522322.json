@@ -1,0 +1,124 @@
+{
+ "modified": "20261201103033",
+ "fetchedAt": "2026-12-03T17:01:19",
+ "common": {
+  "contentid": "3522322",
+  "contenttypeid": "15",
+  "title": "오슬로우 빈티지 크리스마스 마켓",
+  "createdtime": "20250818155440",
+  "modifiedtime": "20261201103033",
+  "tel": "010-2258-9475",
+  "telname": "한국빈티지문화협회",
+  "homepage": "공식 홈페이지 https://ohslowmarket.com/\n공식 인스타그램 https://www.instagram.com/ohslowmarket",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/24/4136124_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/24/4136124_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "28",
+  "lDongSignguCd": "125",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV03",
+  "lclsSystm3": "EV030400",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "인천광역시 제물포구 월미로 33 (북성동1가)",
+  "addr2": "",
+  "zipcode": "22306",
+  "mapx": "126.6144291728",
+  "mapy": "37.4765685240",
+  "mlevel": "6",
+  "overview": "빈티지의 낭만과 크리스마스의 설렘이 만나는 특별한 겨울! 올겨울, 인천 상상플랫폼에서 초대형 실내 크리스마스 마켓이 펼쳐진다. 전국에서 모인 개성 넘치는 빈티지·패션·앤틱·라이프스타일 브랜드부터 크리스마스 감성 가득한 공간 연출과 대형 포토존, 재즈·샹송·시티팝·어쿠스틱·DJ 등 다채로운 라이브 공연까지 빈티지 쇼핑의 즐거움과 크리스마스의 낭만을 한자리에서 만날 수 있는 특별한 연말 축제이다."
+ },
+ "intro": {
+  "contentid": "3522322",
+  "contenttypeid": "15",
+  "sponsor1": "한국빈티지문화협회",
+  "sponsor1tel": "010-2258-9475",
+  "sponsor2": "글로리(마켓키지)",
+  "sponsor2tel": "",
+  "eventenddate": "20261220",
+  "playtime": "11:00~19:00",
+  "eventplace": "인천 상상플랫폼 1관·2관·라운지",
+  "eventhomepage": "",
+  "agelimit": "전 연령",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 기간 : 2026. 12. 4.(금) ~ 12. 20.(일), 매주 금·토·일 (총 9일)\n- 시간 : 11:00~19:00\n- 장소 : 인천 상상플랫폼 1관·2관·라운지\n- 주요 프로그램 : 빈티지 의류, 패션 잡화, 소품 및 공예품 전시·판매\n- 부대 행사 및 프로그램 : 공연 프로그램 (재즈·어쿠스틱·시티팝·프렌치 샹송·라틴 음악·DJ 공연) / 크리스마스 포토존 운영 / F&B 판매 / 크리스마스 오너먼트 만들기 체험 등",
+  "eventstartdate": "20261204",
+  "usetimefestival": "- 온라인 예매 8,000원- 현장 구매 10,000원※ 무료- 초등학생 이하",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3522322",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/31/4136131_image2_1.png",
+   "imgname": "2026 오슬로우 빈티지 크리스마스 마켓 (7).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/31/4136131_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4136131_1"
+  },
+  {
+   "contentid": "3522322",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/32/4136132_image2_1.png",
+   "imgname": "2026 오슬로우 빈티지 크리스마스 마켓 (8).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/32/4136132_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4136132_2"
+  },
+  {
+   "contentid": "3522322",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/30/4136130_image2_1.png",
+   "imgname": "2026 오슬로우 빈티지 크리스마스 마켓 (6).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/30/4136130_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4136130_3"
+  },
+  {
+   "contentid": "3522322",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/29/4136129_image2_1.png",
+   "imgname": "2026 오슬로우 빈티지 크리스마스 마켓 (5).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/29/4136129_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4136129_4"
+  },
+  {
+   "contentid": "3522322",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/27/4136127_image2_1.png",
+   "imgname": "2026 오슬로우 빈티지 크리스마스 마켓 (3).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/27/4136127_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4136127_5"
+  },
+  {
+   "contentid": "3522322",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/28/4136128_image2_1.png",
+   "imgname": "2026 오슬로우 빈티지 크리스마스 마켓 (4).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/28/4136128_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4136128_6"
+  },
+  {
+   "contentid": "3522322",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/25/4136125_image2_1.png",
+   "imgname": "2026 오슬로우 빈티지 크리스마스 마켓 (1).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/25/4136125_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4136125_7"
+  },
+  {
+   "contentid": "3522322",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/26/4136126_image2_1.png",
+   "imgname": "2026 오슬로우 빈티지 크리스마스 마켓 (2).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/26/4136126_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4136126_8"
+  }
+ ]
+}

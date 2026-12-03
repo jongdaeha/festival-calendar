@@ -1,0 +1,100 @@
+{
+ "modified": "20261117173306",
+ "fetchedAt": "2026-12-03T17:00:47",
+ "common": {
+  "contentid": "3488421",
+  "contenttypeid": "15",
+  "title": "2026 국립극장 쏙쏙들이페스티벌",
+  "createdtime": "20250425142342",
+  "modifiedtime": "20261117173306",
+  "tel": "031-870-9110",
+  "telname": "국립극장 무대예술지원센터",
+  "homepage": "공식 홈페이지 https://www.ntok.go.kr/sasc",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "41",
+  "lDongSignguCd": "480",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV02",
+  "lclsSystm3": "EV020900",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경기도 파주시 탄현면 헤이리로 16",
+  "addr2": "",
+  "zipcode": "10859",
+  "mapx": "126.6946859929",
+  "mapy": "37.7832839326",
+  "mlevel": "6",
+  "overview": "2026 국립극장 쏙쏙들이 페스티벌은 국립극장 무대예술지원센터에서 진행하는 축제 프로그램이다. 본 행사는 시민들이 일상 속에서 공연예술을 쉽게 접할 수 있도록 기획된 행사이다. 해당 페스티벌은 매월 둘째 주와 넷째 주 토요일마다 정기적으로 운영되며 본 축제에서 선보이는 다양한 공연예술 프로그램의 관람료는 전액 무료이다. 이는 지역 시민들의 문화 향유 기회를 확대하기 위한 목적으로 운영된다. 페스티벌의 공연이 개최되는 장소는 국립극장 무대예술지원센터 1층에 위치한 체험극장 \"쏙\"이다. 축제 공연의 입장권은 공연 당일 오후 12시부터 현장 안내 데스크에서 선착순으로 배부된다. 해당 입장권은 객석의 좌석수에 따라 조기 마감 될 수 있다. 본 축제는 남녀노소 누구나 익숙하고 편안하게 감상하며 모든 세대가 함께 호흡하고 즐길 수 있는 역동적인 무대들로 구성된다. 축제 참여 아티스트들은 대중적인 장르를 기반으로 자신들만의 독창적인 스타일을 선보인다."
+ },
+ "intro": {
+  "contentid": "3488421",
+  "contenttypeid": "15",
+  "sponsor1": "국립극장 무대예술지원센터",
+  "sponsor1tel": "031-870-9110",
+  "sponsor2": "국립극장 무대예술지원센터",
+  "sponsor2tel": "",
+  "eventenddate": "20261226",
+  "playtime": "14:00~15:00",
+  "eventplace": "국립극장 무대예술지원센터",
+  "eventhomepage": "",
+  "agelimit": "전 연령",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 기간 : 2026년 11월 28일 / 14:00\n- 공연명 : 〈라틴 키친 루나의 애프터눈 티〉 (LaKiLu's Afternoon Tea)\n-  출연 : 라틴 키친 루나\n-  장르 : 라틴 음악",
+  "eventstartdate": "20260314",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3488421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/48/4068448_image2_1.jpg",
+   "imgname": "2026 쏙쏙들이 페스티벌 (7).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/48/4068448_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4068448_1"
+  },
+  {
+   "contentid": "3488421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/50/4068450_image2_1.jpg",
+   "imgname": "2026 쏙쏙들이 페스티벌 (9).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/50/4068450_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4068450_2"
+  },
+  {
+   "contentid": "3488421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/49/4068449_image2_1.jpg",
+   "imgname": "2026 쏙쏙들이 페스티벌 (8).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/49/4068449_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4068449_3"
+  },
+  {
+   "contentid": "3488421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/52/4068452_image2_1.jpg",
+   "imgname": "2026 쏙쏙들이 페스티벌 (11).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/52/4068452_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4068452_4"
+  },
+  {
+   "contentid": "3488421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/51/4068451_image2_1.jpg",
+   "imgname": "2026 쏙쏙들이 페스티벌 (10).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/51/4068451_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4068451_5"
+  }
+ ]
+}

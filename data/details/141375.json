@@ -1,0 +1,100 @@
+{
+ "modified": "20261130153508",
+ "fetchedAt": "2026-12-03T17:01:28",
+ "common": {
+  "contentid": "141375",
+  "contenttypeid": "15",
+  "title": "간절곶 해맞이",
+  "createdtime": "20061219090000",
+  "modifiedtime": "20261130153508",
+  "tel": "052-980-2236",
+  "telname": "(재)울주문화재단, 울산문화방송",
+  "homepage": "www.ucf.or.kr",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/59/4180859_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/59/4180859_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "31",
+  "lDongSignguCd": "710",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "울산광역시 울주군 서생면 대송리",
+  "addr2": "간절곶",
+  "zipcode": "45015",
+  "mapx": "129.3618900000",
+  "mapy": "35.3591320000",
+  "mlevel": "6",
+  "overview": "한반도에서 새해 첫 해를 가장 빠르게 맞이하는 일출 명소, 울산 울주군 간절곶에서 열리는 해맞이 행사이다. 간절곶은 한반도에서 해가 일찍 떠오르는 대표적인 해맞이 명소로, 탁 트인 동해 바다와 아름다운 해안 풍경이 어우러진 관광명소이다. 거대한 소망우체통과 간절곶 등대, 이국적인 풍차 등 다양한 볼거리가 있어 사계절 내내 관광객들의 발길이 이어지는 곳이다. 2027년 새해 첫날, 간절곶에서는 희망찬 새해의 시작을 알리는 다채로운 해맞이 프로그램과 함께 밤하늘을 화려하게 수놓는 대규모 드론쇼 등 특별한 볼거리가 펼쳐질 예정이다. 동해 수평선 너머로 떠오르는 붉은 태양을 바라보며 새해 소망을 기원하고, 가족과 연인, 소중한 사람들과 함께 새해의 희망과 설렘을 나누는 특별한 시간이다. 새로운 시작과 희망을 만나는 곳, 대한민국 대표 해맞이 명소 간절곶에서 맞이하는 2027년 새해의 첫 순간이다."
+ },
+ "intro": {
+  "contentid": "141375",
+  "contenttypeid": "15",
+  "sponsor1": "(재)울주문화재단, 울산문화방송",
+  "sponsor1tel": "052-980-2236",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20270101",
+  "playtime": "18:00~08:00",
+  "eventplace": "간절곶",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램\n- 간절곶, 한반도의 첫아침을 열다(드론쇼, 불꽃쇼)\n- 해맞이 퍼포먼스\n- 송년콘서트\n\n2. 부대프로그램\n- 새해 떡국 나눔, 체험부스, 울주홍보관 등\n\n3. 편의프로그램\n- 방한텐트 운영",
+  "eventstartdate": "20261231",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "141375",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/61/4180861_image2_1.jpg",
+   "imgname": "2027 간절곶 해맞이 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/61/4180861_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4180861_1"
+  },
+  {
+   "contentid": "141375",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/64/4180864_image2_1.jpeg",
+   "imgname": "2027 간절곶 해맞이 포스터.jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/64/4180864_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4180864_1"
+  },
+  {
+   "contentid": "141375",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/60/4180860_image2_1.png",
+   "imgname": "2027 간절곶 해맞이 (2).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/60/4180860_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4180860_2"
+  },
+  {
+   "contentid": "141375",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/62/4180862_image2_1.png",
+   "imgname": "2027 간절곶 해맞이 (4).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/62/4180862_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4180862_3"
+  },
+  {
+   "contentid": "141375",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/63/4180863_image2_1.png",
+   "imgname": "2027 간절곶 해맞이 (5).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/63/4180863_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4180863_4"
+  }
+ ]
+}

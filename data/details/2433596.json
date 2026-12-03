@@ -1,0 +1,100 @@
+{
+ "modified": "20260630184428",
+ "fetchedAt": "2026-12-03T17:00:45",
+ "common": {
+  "contentid": "2433596",
+  "contenttypeid": "15",
+  "title": "왕가의 산책",
+  "createdtime": "20161008010819",
+  "modifiedtime": "20260630184428",
+  "tel": "032-743-0468",
+  "telname": "국가유산청",
+  "homepage": "https://www.kh.or.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/76/4029576_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/76/4029576_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "28",
+  "lDongSignguCd": "155",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV03",
+  "lclsSystm3": "EV030400",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "인천광역시 영종구 공항로 272 (운서동)",
+  "addr2": "(세종로)",
+  "zipcode": "22382",
+  "mapx": "126.427699293474",
+  "mapy": "37.458350712273",
+  "mlevel": "6",
+  "overview": "인천국제공항에서 출국 전 만날 수 있는 전통문화행사인 왕가의 산책은 조선시대 궁중생활을 재현하는 행사이다. 제1여객터미널에서는 왕과 왕비가 궁궐을 산책하는 모습이 재현된다. 제2여객터미널에서는 조선 후기 무과 전시장에 거둥 왕과 무관의 행렬이 재현된다. 행사 종료 후 궁중 복식 및 의장물을 착용한 출연자들과 함께 기념사진을 찍을 수 있어 색다른 경험을 할 수 있다. \n조선시대의 생활을 눈앞에서 직접 관람할 수 있어 특별한 재미를 선사하며 공항에서 진행되는 행사로 공항 방문객들에게 볼거리를 제공한다. 가족들과 함께 관람하기에도 좋은 행사이다."
+ },
+ "intro": {
+  "contentid": "2433596",
+  "contenttypeid": "15",
+  "sponsor1": "국가유산청",
+  "sponsor1tel": "032-743-0468",
+  "sponsor2": "국가유산진흥원",
+  "sponsor2tel": "032-743-0468",
+  "eventenddate": "20261231",
+  "playtime": "- 제1여객터미널 11:00~11:30 / 14:00~14:30- 제2여객터미널 일요일~화요일 11:00~11:30 / 14:00~14:30- 제2여객터미널 수요일~목요일 13:00~13:30 / 14:00~14:30",
+  "eventplace": "인천국제공항",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 기간 : 2026/1/5~2026/12/31\n- 장소 : 인천국제공항 제1여객터미널 출국장 면세구역\n- 주요 프로그램 : 왕과 왕비가 궁궐을 산책하는 모습 재현\n(11:00 16번게이트 → 한국전통문화센터 동관 / 14:00 14번 게이트 → 한국전통문화센터 서관)\n\n- 기간 : 2026/1/5~2026/12/31\n- 장소 : 인천국제공항 제2여객터미널 출국장 면세구역 한국 전통문화센터 동관 일대\n- 주요 프로그램 : 조선시대 후기 무과 전시장에 거둥한 무관의 행렬 재현",
+  "eventstartdate": "20260105",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2433596",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/75/4029575_image2_1.jpg",
+   "imgname": "인천_왕가의산책2026 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/75/4029575_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4029575_1"
+  },
+  {
+   "contentid": "2433596",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/74/4029574_image2_1.jpg",
+   "imgname": "인천_왕가의산책2026 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/74/4029574_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4029574_2"
+  },
+  {
+   "contentid": "2433596",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/54/4025154_image2_1.jpg",
+   "imgname": "인천_왕가의산책 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/54/4025154_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4025154_3"
+  },
+  {
+   "contentid": "2433596",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/73/4029573_image2_1.jpg",
+   "imgname": "인천_왕가의산책2026 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/73/4029573_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4029573_4"
+  },
+  {
+   "contentid": "2433596",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/72/4029572_image2_1.jpg",
+   "imgname": "인천_왕가의산책2026 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/72/4029572_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4029572_5"
+  }
+ ]
+}

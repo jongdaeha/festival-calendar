@@ -1,0 +1,124 @@
+{
+ "modified": "20261026164150",
+ "fetchedAt": "2026-12-03T17:00:58",
+ "common": {
+  "contentid": "4134331",
+  "contenttypeid": "15",
+  "title": "코리아 그랜드 페스티벌",
+  "createdtime": "20261023130655",
+  "modifiedtime": "20261026164150",
+  "tel": "02-6678-9000",
+  "telname": "국무조정실, 재정경제부, 과학기술정보통신부, 행정안전부, 문화체육관광부, 농림축산식품부, 산업통상부, 해양수산부, 중소벤처기업부, 관세청",
+  "homepage": "https://xn--2i0bs4klockyciufozlkwe0my1nh7ub.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/52/4134352_image2_1.jpeg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/52/4134352_image3_1.jpeg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "47",
+  "lDongSignguCd": "170",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010600",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경상북도 안동시 경동로 684 (운흥동)",
+  "addr2": "개막행사 : 중앙선 1942 안동역 뒷편 , 행사지역 : 전국 온오프라인 유통플랫폼(지역상권, 골목시장 포함)",
+  "zipcode": "36706",
+  "mapx": "128.7329339526",
+  "mapy": "36.5627063939",
+  "mlevel": "",
+  "overview": "코리아 그랜드 페스티벌은 코리아 세일 페스타(산업부), 숙박세일 페스타(문체부), 동행축제(중기부), 농축산물 할인행사(농식품부), 수산물 할인행사(해수부), 우체국 쇼핑 프로모션(과기부), 코리아 듀티 프리 페스타(관세청) 등 각 부처에 산재된 할인행사, 상품권‧쿠폰 등 소비촉진 정책을 통합한 최초 국가단위 소비축제이다. \n정부부처, 지자체, 유통업계, 전통시장, 중소기업‧소상공인 등이 함께 참여해 전국 곳곳에서 다양한 할인과 소비혜택, 여행과 문화 콘텐츠를 선보인다. \n쇼핑과 먹거리부터 전통시장, 지역관광과 여행까지 다채로운 즐길 거리를 한자리에서 만나볼 수 있으며, 지역 곳곳의 특색있는 콘텐츠를 경험하며 특별한 여행을 즐길 수 있다."
+ },
+ "intro": {
+  "contentid": "4134331",
+  "contenttypeid": "15",
+  "sponsor1": "국무조정실, 재정경제부, 과학기술정보통신부, 행정안전부, 문화체육관광부, 농림축산식품부, 산업통상부, 해양수산부, 중소벤처기업부, 관세청",
+  "sponsor1tel": "02-6678-9000",
+  "sponsor2": "한국중소벤처기업유통원",
+  "sponsor2tel": "",
+  "eventenddate": "20261115",
+  "playtime": "11:00~19:30",
+  "eventplace": "개막행사 : 중앙선 1942 안동역 뒷편 , 행사지역 : 전국 온오프라인 유통플랫폼(지역상권, 골목시장 포함)",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인 프로그램\n- 소상공인 제품 특별판매전, 동행제품 전시관, 정책홍보관 등 운영\n\n2. 부대 프로그램\n- 라이브커머스, 소비자 이벤트, 소비자 체험존 등 운영\n\n3. 개막식 상생콘서트\n- (일정·장소) 10.31(토) 17:40~19:30, 중앙선 1942 안동역 뒷편 야외특설무대\n- (방식) 인터파크 티켓구매 인증 시 콘서트 입장권 및 안동사랑상품권 2만원권 현장 배포\n\n4. 개막행사 운영시간\n- 10월 31일(토), 11:00 ~ 19:30 *개막식 17:00",
+  "eventstartdate": "20261029",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "4134331",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/53/4134353_image2_1.jpg",
+   "imgname": "2026 코리아 그랜드 페스티벌 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/53/4134353_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4134353_1"
+  },
+  {
+   "contentid": "4134331",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/66/4134366_image2_1.jpeg",
+   "imgname": "2026 코리아 그랜드 페스티벌 (7).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/66/4134366_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4134366_1"
+  },
+  {
+   "contentid": "4134331",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/65/4134365_image2_1.jpeg",
+   "imgname": "2026 코리아 그랜드 페스티벌 (6).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/65/4134365_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4134365_2"
+  },
+  {
+   "contentid": "4134331",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/64/4134364_image2_1.jpeg",
+   "imgname": "2026 코리아 그랜드 페스티벌 (5).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/64/4134364_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4134364_3"
+  },
+  {
+   "contentid": "4134331",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/63/4134363_image2_1.jpeg",
+   "imgname": "2026 코리아 그랜드 페스티벌 (4).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/63/4134363_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4134363_4"
+  },
+  {
+   "contentid": "4134331",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/55/4134355_image2_1.jpeg",
+   "imgname": "2026 코리아 그랜드 페스티벌 (2).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/55/4134355_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4134355_5"
+  },
+  {
+   "contentid": "4134331",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/56/4134356_image2_1.jpeg",
+   "imgname": "2026 코리아 그랜드 페스티벌 (3).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/56/4134356_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4134356_6"
+  },
+  {
+   "contentid": "4134331",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/54/4134354_image2_1.jpeg",
+   "imgname": "2026 코리아 그랜드 페스티벌 (1).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/54/4134354_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4134354_7"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "modified": "20261130141208",
+ "fetchedAt": "2026-12-03T17:01:31",
+ "common": {
+  "contentid": "2531702",
+  "contenttypeid": "15",
+  "title": "겨울공주 군밤축제",
+  "createdtime": "20180117233143",
+  "modifiedtime": "20261130141208",
+  "tel": "041-840-8401",
+  "telname": "공주시",
+  "homepage": "https://www.gongjugunbam.com/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "44",
+  "lDongSignguCd": "150",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010300",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "충청남도 공주시 금벽로 368 (신관동)",
+  "addr2": "공주금강신관공원 및 미르섬",
+  "zipcode": "32573",
+  "mapx": "127.1275388557",
+  "mapy": "36.4702455198",
+  "mlevel": "6",
+  "overview": "공주시의 대표 특산품인 공주알밤을 활용한 중부권 대표 겨울축제 ‘겨울공주 군밤축제’가 ‘불타는 밤, 달콤한 공주’를 주제로 2027년 1월 20일(수)부터 24일(일)까지 5일간 금강신관공원 및 미르섬에서 개최된다. 대표 프로그램으로는 지름 2m의 대형 화로에서 알밤뜰망을 이용해 품질 좋은 공주알밤을 직접 구워 먹는 ‘대형화로체험’, 공주에서 생산된 지역 농·축산물을 그릴에 구워 맛볼 수 있는 ‘공주 군밤 그릴존’, 눈썰매와 회전썰매 등 다양한 눈놀이를 즐길 수 있는 ‘겨울공주 눈꽃왕국’ 등 다채로운 볼거리와 즐길 거리가 마련되어 있다."
+ },
+ "intro": {
+  "contentid": "2531702",
+  "contenttypeid": "15",
+  "sponsor1": "공주시",
+  "sponsor1tel": "041-840-8401",
+  "sponsor2": "겨울공주군밤축제조직위원회",
+  "sponsor2tel": "",
+  "eventenddate": "20270124",
+  "playtime": "11:00~20:00",
+  "eventplace": "공주금강신관공원 및 미르섬",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 체험 프로그램 \n- 대형화로체험, 공주군밤 그릴존, 겨울공주눈꽃왕국, 알밤과 놀아밤 !, 추억의 오락실 등 \n2. 이벤트 프로그램\n- 군밤장수를 찾아라 !, 불타는 군밤타임, 인생세컷 ? 군밤세컷 !\n3. 공연 프로그램\n- 주무대 공연, 지역예술인 공연\n4. 판매 및 홍보 프로그램\n- 공주 알밤·가공식품·한우, 먹거리 장터, 푸드트럭, 농·특산품, 공주시굿즈홍보관",
+  "eventstartdate": "20270120",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2531702",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/75/4180575_image2_1.jpg",
+   "imgname": "2027 겨울공주 군밤축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/75/4180575_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4180575_1"
+  },
+  {
+   "contentid": "2531702",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/78/4180578_image2_1.jpg",
+   "imgname": "2027 겨울공주 군밤축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/78/4180578_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4180578_1"
+  },
+  {
+   "contentid": "2531702",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/79/4180579_image2_1.jpg",
+   "imgname": "2027 겨울공주 군밤축제 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/79/4180579_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4180579_2"
+  },
+  {
+   "contentid": "2531702",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/80/4180580_image2_1.jpg",
+   "imgname": "2027 겨울공주 군밤축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/80/4180580_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4180580_3"
+  },
+  {
+   "contentid": "2531702",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/76/4180576_image2_1.jpg",
+   "imgname": "2027 겨울공주 군밤축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/76/4180576_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4180576_4"
+  }
+ ]
+}

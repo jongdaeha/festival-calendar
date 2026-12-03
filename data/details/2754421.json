@@ -1,0 +1,132 @@
+{
+ "modified": "20261106113942",
+ "fetchedAt": "2026-12-03T17:01:01",
+ "common": {
+  "contentid": "2754421",
+  "contenttypeid": "15",
+  "title": "괴산김장축제",
+  "createdtime": "20211007024922",
+  "modifiedtime": "20261106113942",
+  "tel": "043-830-3463",
+  "telname": "괴산군",
+  "homepage": "https://gimjang.kr",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/64/4127264_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/64/4127264_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "43",
+  "lDongSignguCd": "760",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010300",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "충청북도 괴산군 괴산읍 임꺽정로 92",
+  "addr2": "괴산유기농엑스포광장 일원",
+  "zipcode": "28026",
+  "mapx": "127.7865237323",
+  "mapy": "36.8145153033",
+  "mlevel": "6",
+  "overview": "2026 괴산김장축제는 2026년 11월 5일부터 8일까지 나흘간 충청북도 괴산군 유기농엑스포광장과 괴산종합운동장 일원에서 개최되는 김장문화 축제이다. 괴산에서 재배한 배추와 청결고추 등 지역 농산물을 김장 재료로 활용하여 참가자가 직접 김치를 담그는 행사이다. 대표 프로그램은 유기농엑스포광장에서 참가자가 사전예약한 절임배추와 속재료로 김치를 버무려 가져가는 ‘원-스톱 김장담그기’와 괴산종합운동장 내 개별 부스에 차량을 주차하고 김장을 담근 뒤 완성한 김치를 실어가는 ‘드라이브스루 김장’이다. 어린이와 청소년이 직접 김장을 체험하는 ‘어린이·청소년 김장체험’, 김장 명인이 참여하는 ‘명인의 김장간’, 여러 나라의 김치를 맛보는 ‘세계의 김치맛 시식회’도 마련되는 축제이다. 이 밖에도 K레드푸드스트릿, 구워먹기존, 대한민국김장경연대회 등이 주요 행사로 구성되며, 축제장 행사와 별도로 11월 한 달간 괴산 지역 마을에서 김장을 직접 담그는 ‘마을김장체험’도 진행되는 축제이다."
+ },
+ "intro": {
+  "contentid": "2754421",
+  "contenttypeid": "15",
+  "sponsor1": "괴산군",
+  "sponsor1tel": "043-830-3463",
+  "sponsor2": "괴산군축제위원회",
+  "sponsor2tel": "",
+  "eventenddate": "20261108",
+  "playtime": "10:00~20:00",
+  "eventplace": "괴산유기농엑스포광장 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 원-스톱 김장담그기\n- 드라이브스루 김장담그기\n- 어린이/청소년 김장체험\n- 명인의 김장간\n- 세계의 김치 맛 시식회\n- 마을김장체험",
+  "eventstartdate": "20261105",
+  "usetimefestival": "무료 (일부 체험비 부분유료 5,000원)",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2754421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/71/4127271_image2_1.jpg",
+   "imgname": "2026 괴산김장축제 (9).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/71/4127271_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127271_1"
+  },
+  {
+   "contentid": "2754421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/72/4127272_image2_1.jpg",
+   "imgname": "2026 괴산김장축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/72/4127272_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127272_1"
+  },
+  {
+   "contentid": "2754421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/70/4127270_image2_1.jpg",
+   "imgname": "2026 괴산김장축제 (8).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/70/4127270_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127270_2"
+  },
+  {
+   "contentid": "2754421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/69/4127269_image2_1.jpg",
+   "imgname": "2026 괴산김장축제 (7).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/69/4127269_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127269_3"
+  },
+  {
+   "contentid": "2754421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/68/4127268_image2_1.jpg",
+   "imgname": "2026 괴산김장축제 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/68/4127268_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127268_4"
+  },
+  {
+   "contentid": "2754421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/65/4127265_image2_1.jpg",
+   "imgname": "2026 괴산김장축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/65/4127265_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127265_5"
+  },
+  {
+   "contentid": "2754421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/63/4127263_image2_1.jpg",
+   "imgname": "2026 괴산김장축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/63/4127263_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127263_6"
+  },
+  {
+   "contentid": "2754421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/62/4127262_image2_1.jpg",
+   "imgname": "2026 괴산김장축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/62/4127262_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127262_7"
+  },
+  {
+   "contentid": "2754421",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/61/4127261_image2_1.jpg",
+   "imgname": "2026 괴산김장축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/61/4127261_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127261_8"
+  }
+ ]
+}

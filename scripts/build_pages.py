@@ -7,14 +7,18 @@ data/festivals.json 의 목록 + TourAPI 상세(detailCommon2, detailIntro2, det
   TOUR_API_KEY=키 python scripts/build_pages.py --only 507599   # 한 축제만 (예시)
   TOUR_API_KEY=키 python scripts/build_pages.py                 # 전체
 
-상세 응답은 data/details/<id>.json 에 저장해 두고 재사용한다 (하루 호출 한도 절약).
+상세 응답은 data/details/<id>.json 에 저장해 두고, 관광공사 목록의 수정 시각(modifiedtime)이
+바뀐 축제나 새 축제만 상세 API 를 다시 부른다. 평소에는 하루 호출이 몇 번 안 된다.
+축제 목록에서 빠진(끝난 지 오래된) 축제의 페이지는 지운다. sitemap.xml 도 여기서 만든다.
 """
 from __future__ import annotations
 
 import argparse
 import html
 import json
+import os
 import re
+import shutil
 import sys
 from datetime import date, datetime
 from pathlib import Path
@@ -26,7 +30,7 @@ ROOT = api.ROOT
 SITE = "https://gabolkka.com"
 DETAIL_DIR = ROOT / "data" / "details"
 OUT_DIR = ROOT / "festival"
-DETAIL_MAX_AGE_DAYS = 7  # 상세 정보는 일주일에 한 번만 다시 받는다
+MAX_FETCH_PER_RUN = 200  # 한 번 실행에 상세를 새로 받는 축제 수 상한 (축제당 호출 3번)
 
 THEME = {  # index.html 의 THEMES 와 같은 이름·색
     "xmas": ("크리스마스·마켓", "#e2556a", "#8c1d2f"), "light": ("빛·불꽃", "#f2b01c", "#b45309"),
@@ -48,23 +52,34 @@ def kdate(iso: str) -> str:
     return f"{d.year}.{d.month}.{d.day}({DOW[d.weekday()]})"
 
 
-def load_detail(fid: str, key: str | None) -> dict:
-    DETAIL_DIR.mkdir(parents=True, exist_ok=True)
-    path = DETAIL_DIR / f"{fid}.json"
-    if path.exists():
-        cached = json.loads(path.read_text(encoding="utf-8"))
-        age = (datetime.now() - datetime.fromisoformat(cached["fetchedAt"])).days
-        if age < DETAIL_MAX_AGE_DAYS or not key:
+class Fetcher:
+    """바뀐 축제만 상세를 받는다. 한도 초과 등으로 실패하면 그날은 더 부르지 않고 저장본으로 만든다."""
+
+    def __init__(self, key: str | None):
+        self.key, self.fetched, self.reused, self.stopped = key, 0, 0, False
+
+    def get(self, f: dict) -> dict:
+        DETAIL_DIR.mkdir(parents=True, exist_ok=True)
+        path = DETAIL_DIR / f"{f['id']}.json"
+        cached = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+        if cached and cached.get("modified") == f.get("modified") and f.get("modified"):
+            self.reused += 1
             return cached
-    if not key:
-        return {"common": {}, "intro": {}, "images": []}
-    common, _ = api.items_of(api.call("detailCommon2", {"contentId": fid}, key))
-    intro, _ = api.items_of(api.call("detailIntro2", {"contentId": fid, "contentTypeId": 15}, key))
-    imgs, _ = api.items_of(api.call("detailImage2", {"contentId": fid, "imageYN": "Y"}, key))
-    detail = {"fetchedAt": datetime.now().isoformat(timespec="seconds"),
-              "common": common[0] if common else {}, "intro": intro[0] if intro else {}, "images": imgs}
-    path.write_text(json.dumps(detail, ensure_ascii=False, indent=1), encoding="utf-8")
-    return detail
+        if not self.key or self.stopped or self.fetched >= MAX_FETCH_PER_RUN:
+            return cached or {"common": {}, "intro": {}, "images": []}
+        try:
+            common, _ = api.items_of(api.call("detailCommon2", {"contentId": f["id"]}, self.key))
+            intro, _ = api.items_of(api.call("detailIntro2", {"contentId": f["id"], "contentTypeId": 15}, self.key))
+            imgs, _ = api.items_of(api.call("detailImage2", {"contentId": f["id"], "imageYN": "Y"}, self.key))
+        except RuntimeError as err:
+            print(f"  상세 조회 중단 ({f['name']}): {err}")
+            self.stopped = True
+            return cached or {"common": {}, "intro": {}, "images": []}
+        detail = {"modified": f.get("modified", ""), "fetchedAt": datetime.now().isoformat(timespec="seconds"),
+                  "common": common[0] if common else {}, "intro": intro[0] if intro else {}, "images": imgs}
+        path.write_text(json.dumps(detail, ensure_ascii=False, indent=1), encoding="utf-8")
+        self.fetched += 1
+        return detail
 
 
 def clean(text: str) -> str:
@@ -302,24 +317,53 @@ footer{{padding-block:40px;color:var(--muted);font-size:12px}}
 """
 
 
+def lastmod(f: dict, fallback: str) -> str:
+    m = f.get("modified", "")
+    return f"{m[:4]}-{m[4:6]}-{m[6:8]}" if re.fullmatch(r"\d{8,14}", m) else fallback
+
+
+def write_sitemap(items: list[dict], today: str) -> None:
+    urls = [f"  <url><loc>{SITE}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq></url>"]
+    urls += [f"  <url><loc>{SITE}/festival/{f['id']}/</loc><lastmod>{lastmod(f, today)}</lastmod></url>" for f in items]
+    xml = "\n".join(['<?xml version="1.0" encoding="UTF-8"?>',
+                     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', *urls, "</urlset>", ""])
+    (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="이 contentid 하나만 만든다")
     args = ap.parse_args()
-    data = json.loads((ROOT / "data" / "festivals.json").read_text(encoding="utf-8"))
+    data_path = ROOT / "data" / "festivals.json"
+    data = json.loads(data_path.read_text(encoding="utf-8"))
     items = data["items"]
-    today = date.today().isoformat()
-    key = api.service_key() if __import__("os").environ.get("TOUR_API_KEY") else None
+    today = datetime.now(api.KST).date().isoformat()
+    key = api.service_key() if os.environ.get("TOUR_API_KEY") else None
     targets = [f for f in items if not args.only or f["id"] == args.only]
     if not targets:
         sys.exit(f"{args.only} 축제를 찾지 못했어요.")
+
+    fetcher = Fetcher(key)
     for f in targets:
-        d = load_detail(f["id"], key)
+        d = fetcher.get(f)
+        fee_text = d.get("intro", {}).get("usetimefestival", "")
+        if fee_text:  # 상세에서 받은 요금으로 목록도 채운다 (요금 전용 호출 없음)
+            f["free"], f["fee"] = api.parse_fee(fee_text)
         out = OUT_DIR / f["id"] / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(render(f, d, items, today), encoding="utf-8")
-        print(f"  {out.relative_to(ROOT)}  {f['name']}")
-    print(f"페이지 {len(targets)}개 생성")
+
+    if not args.only:
+        keep = {f["id"] for f in items}
+        removed = 0
+        for page_dir in OUT_DIR.iterdir() if OUT_DIR.exists() else []:
+            if page_dir.is_dir() and page_dir.name not in keep:
+                shutil.rmtree(page_dir)
+                removed += 1
+        write_sitemap(items, today)
+        print(f"  목록에서 빠진 축제 페이지 {removed}개 삭제, sitemap.xml 갱신")
+    data_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"페이지 {len(targets)}개 생성 · 상세 새로 받음 {fetcher.fetched}건(API {fetcher.fetched * 3}회) · 저장본 재사용 {fetcher.reused}건")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,92 @@
+{
+ "modified": "20261102163944",
+ "fetchedAt": "2026-12-03T17:01:04",
+ "common": {
+  "contentid": "2997830",
+  "contenttypeid": "15",
+  "title": "제주 반려동물 문화산업 한마당",
+  "createdtime": "20230816142344",
+  "modifiedtime": "20261102163944",
+  "tel": "064-711-1002",
+  "telname": "제주특별자치도",
+  "homepage": "https://sumbifairs.wixsite.com/jejupetfair",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/13/4132213_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/13/4132213_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "50",
+  "lDongSignguCd": "110",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010600",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "제주특별자치도 제주시 서광로2길 24 (오라일동)",
+  "addr2": "한라체육관 일원",
+  "zipcode": "63189",
+  "mapx": "126.5187972389",
+  "mapy": "33.4950628705",
+  "mlevel": "6",
+  "overview": "2026 제주 반려동물 문화산업 한마당에서는 기존에 진행하던 제주 반려동물 문화축제와 제주펫페어가 동시에 개최된다. ''2026 제주 반려동물 문화축제''는 올바른 반려동물 문화 정착으로 사람과 동물이 행복한 제주를 위한 축제이다. 펫티켓 교육, 성숙한 반려동물 문화 홍보 캠페인부터 각종 반려동물 관련 체험 프로그램까지 반려인과 일반인을 포함한 모든 사람이 함께 즐길 수 있는 다양한 프로그램이 진행될 예정이며 ''2026 제주펫페어'' 는 약 70여 개의 반려동물 산업 관련 업체가 참여하여 펫푸드, 펫용품, 펫서비스 등 다양한 전시 품목을 선보일 예정이며, 다양한 이벤트가 진행 될 예정이다."
+ },
+ "intro": {
+  "contentid": "2997830",
+  "contenttypeid": "15",
+  "sponsor1": "제주특별자치도",
+  "sponsor1tel": "064-711-1002",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20261108",
+  "playtime": "10:00~18:00",
+  "eventplace": "한라체육관 일원",
+  "eventhomepage": "",
+  "agelimit": "전 연령",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 10월 6일 윤영민 교수 강연\n- 10월 7일 윤홍준 수의사 강연\n- 10월 8일 강형욱 훈련사 강연\n- 반려동물과 함께 멍때리기 대회\n- 유기견과 함께하는 나눔행사\n- 미로 대탈출\n- 어질리티\n- 인생네컷\n- 셀프미용 배우기\n- 캐리커처\n- 제주대학교 아로타 체험 프로그램 \n- 컬러워크 \n- 제주펫페어",
+  "eventstartdate": "20261106",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2997830",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/12/4132212_image2_1.jpg",
+   "imgname": "2026 제주 반려동물 문화산업 한마당 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/12/4132212_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4132212_1"
+  },
+  {
+   "contentid": "2997830",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/14/4132214_image2_1.png",
+   "imgname": "2026 제주 반려동물 문화산업 한마당 (2).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/14/4132214_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4132214_1"
+  },
+  {
+   "contentid": "2997830",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/15/4132215_image2_1.png",
+   "imgname": "2026 제주 반려동물 문화산업 한마당 (3).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/15/4132215_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4132215_2"
+  },
+  {
+   "contentid": "2997830",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/16/4132216_image2_1.png",
+   "imgname": "2026 제주 반려동물 문화산업 한마당 (4).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/16/4132216_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4132216_3"
+  }
+ ]
+}

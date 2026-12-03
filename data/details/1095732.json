@@ -1,0 +1,108 @@
+{
+ "modified": "20261112110014",
+ "fetchedAt": "2026-12-03T17:01:23",
+ "common": {
+  "contentid": "1095732",
+  "contenttypeid": "15",
+  "title": "서울빛초롱축제",
+  "createdtime": "20100917185413",
+  "modifiedtime": "20261112110014",
+  "tel": "02-3788-8168",
+  "telname": "서울관광재단",
+  "homepage": "http://stolantern.com",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "11",
+  "lDongSignguCd": "140",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "서울특별시 중구 태평로1가",
+  "addr2": "1 청계천(청계광장 ~ 삼일교)",
+  "zipcode": "04520",
+  "mapx": "126.9776330000",
+  "mapy": "37.5692040000",
+  "mlevel": "6",
+  "overview": "서울빛초롱축제는 2009년부터 시작하여 18회차를 맞이하며, 최근 3년 평균 방문객 수가 340만명에 달하는 서울 대표 야간 빛 축제이다. 특히 2026 서울빛초롱축제는 “서울의 낭만: 빛의 교향곡”을 주제로 청계천 일대(청계광장~삼일교)에서 펼쳐진다.  \n\n전시 구역은 ▲1구역 ‘한양서곡’ ▲2구역 ‘아날로그 랩소디’ ▲3구역 ‘네온 소나타’ ▲4구역 ‘빛의 환상곡’으로 나뉘어 구역마다 차별화된 연출을 선보인다. 한지 등(燈)과 미디어아트 등 다채로운 빛 조형물 전시를 비롯해 체험 및 이벤트 프로그램까지 화려한 볼거리를 제공한다.  \n\n본 행사는 2026년 12월 11일(금)부터 2027년 1월 31일(일)까지 진행되며, 관람 시간은 매일 18시부터 23시까지이다."
+ },
+ "intro": {
+  "contentid": "1095732",
+  "contenttypeid": "15",
+  "sponsor1": "서울관광재단",
+  "sponsor1tel": "02-3788-8168",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20270131",
+  "playtime": "18:00~23:00",
+  "eventplace": "청계천(청계광장 ~ 삼일교)",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "전통한지 등(燈), 미디어아트 중심의 빛 조형물 전시, 체험 프로그램 운영",
+  "eventstartdate": "20261211",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "1095732",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/39/4147239_image2_1.jpg",
+   "imgname": "2026 서울빛초롱축제 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/39/4147239_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4147239_1"
+  },
+  {
+   "contentid": "1095732",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/82/4154282_image2_1.jpg",
+   "imgname": "2026 서울빛초롱축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/82/4154282_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4154282_1"
+  },
+  {
+   "contentid": "1095732",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/36/4147236_image2_1.jpg",
+   "imgname": "2026 서울빛초롱축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/36/4147236_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4147236_2"
+  },
+  {
+   "contentid": "1095732",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/34/4147234_image2_1.jpg",
+   "imgname": "2026 서울빛초롱축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/34/4147234_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4147234_3"
+  },
+  {
+   "contentid": "1095732",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/33/4147233_image2_1.jpg",
+   "imgname": "2026 서울빛초롱축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/33/4147233_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4147233_4"
+  },
+  {
+   "contentid": "1095732",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/32/4147232_image2_1.jpg",
+   "imgname": "2026 서울빛초롱축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/32/4147232_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4147232_5"
+  }
+ ]
+}

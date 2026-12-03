@@ -1,0 +1,132 @@
+{
+ "modified": "20261022153219",
+ "fetchedAt": "2026-12-03T17:00:58",
+ "common": {
+  "contentid": "3012116",
+  "contenttypeid": "15",
+  "title": "부여국화축제",
+  "createdtime": "20230918174557",
+  "modifiedtime": "20261022153219",
+  "tel": "041-830-2591",
+  "telname": "부여군",
+  "homepage": "https://www.buyeo.go.kr/html/bcfestival/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/69/4124969_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/69/4124969_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "44",
+  "lDongSignguCd": "760",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010500",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "충청남도 부여군 부여읍 동남리",
+  "addr2": "117 부여 궁남지 일원",
+  "zipcode": "33149",
+  "mapx": "126.9122930000",
+  "mapy": "36.2697860000",
+  "mlevel": "6",
+  "overview": "제23회 부여국화축제가 2026년 10월 30일에서 11월 8일까지 10일간 부여의 대표 명소인 궁남지 일원에서 화려하게 펼쳐진다. “국화, 가을의 조각들을 맞추다”를 주제로 꾸며져, 국화의 아름다움과 백제의 역사·문화가 어우러지는 특별한 시간을 선사한다. 축제장은 역사의 조각, 풍경의 조각, 인연의 조각, 향기의 조각, 치유의 조각 등 5개의 테마공간으로 나누어져 있어, 다양한 국화 기획 작품들과 금동대향로, 사비문 등 오직 부여에서만 볼 수 있는 국화 조형물들이 다수 전시되어 있다. 이외에도 각종 홍보·판촉, 푸드트럭, 국화 관련 체험 등이 자리 잡고 있어 다채로운 즐길거리와 볼거리가 마련되어 있다."
+ },
+ "intro": {
+  "contentid": "3012116",
+  "contenttypeid": "15",
+  "sponsor1": "부여군",
+  "sponsor1tel": "041-830-2591",
+  "sponsor2": "부여군농업기술센터, 부여군국화연구회",
+  "sponsor2tel": "",
+  "eventenddate": "20261108",
+  "playtime": "09:00~21:00",
+  "eventplace": "부여 궁남지 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램 : 부여국화축제 국화 작품 전시\n2. 부대프로그램 : 개막행사\n3. 소비자 참여 프로그램 : 국화 다도 및 체험부스운영, 지역 특산물 판매, 소규모 버스킹 등",
+  "eventstartdate": "20261030",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3012116",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/66/4124966_image2_1.jpg",
+   "imgname": "2026 부여국화축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/66/4124966_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4124966_1"
+  },
+  {
+   "contentid": "3012116",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/68/4124968_image2_1.jpg",
+   "imgname": "2026 부여국화축제 (8).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/68/4124968_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4124968_1"
+  },
+  {
+   "contentid": "3012116",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/78/4124978_image2_1.jpg",
+   "imgname": "2026 부여국화축제 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/78/4124978_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4124978_2"
+  },
+  {
+   "contentid": "3012116",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/77/4124977_image2_1.jpg",
+   "imgname": "2026 부여국화축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/77/4124977_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4124977_3"
+  },
+  {
+   "contentid": "3012116",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/74/4124974_image2_1.jpg",
+   "imgname": "2026 부여국화축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/74/4124974_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4124974_4"
+  },
+  {
+   "contentid": "3012116",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/75/4124975_image2_1.jpg",
+   "imgname": "2026 부여국화축제 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/75/4124975_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4124975_5"
+  },
+  {
+   "contentid": "3012116",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/73/4124973_image2_1.jpg",
+   "imgname": "2026 부여국화축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/73/4124973_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4124973_6"
+  },
+  {
+   "contentid": "3012116",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/67/4124967_image2_1.jpg",
+   "imgname": "2026 부여국화축제 (7).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/67/4124967_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4124967_7"
+  },
+  {
+   "contentid": "3012116",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/70/4124970_image2_1.jpg",
+   "imgname": "2026 부여국화축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/70/4124970_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4124970_8"
+  }
+ ]
+}

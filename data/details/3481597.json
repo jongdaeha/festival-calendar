@@ -1,0 +1,108 @@
+{
+ "modified": "20260427103638",
+ "fetchedAt": "2026-12-03T17:00:43",
+ "common": {
+  "contentid": "3481597",
+  "contenttypeid": "15",
+  "title": "페인터즈",
+  "createdtime": "20250310161205",
+  "modifiedtime": "20260427103638",
+  "tel": "02-766-7848",
+  "telname": "㈜펜타토닉",
+  "homepage": "공식 홈페이지 https://www.thepainters.co.kr/\n공식 인스타그램 https://www.instagram.com/painters_official/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/01/4060301_image2_1.png",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/01/4060301_image3_1.png",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "11",
+  "lDongSignguCd": "140",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV02",
+  "lclsSystm3": "EV020900",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "서울특별시 중구 정동길 3 (정동)",
+  "addr2": "경향신문사 1층",
+  "zipcode": "04518",
+  "mapx": "126.969976113229",
+  "mapy": "37.5681732680976",
+  "mlevel": "6",
+  "overview": "페인터즈는 관객과 소통하는 주요 매개가 춤과 연기, 미술이라는 점에서 독창성을 가지고 있다. 여기에 새로운 영상 기법인 프로젝션 맵핑까지 더해져 관객에게 다채로운 시각 경험을 선사한다. 무대에서 선보이는 주요 장면으로는 빛으로 조각하는 라이트 카빙, 4개의 화판에 담아내는 액션페인팅, 반전의 묘미가 돋보이는 더스트 드로잉, 놀라운 속도로 그려나가는 스피드 드로잉,물 위에 그려지는 마블링, 빛으로 담아내는 야광드로잉 등이 있다."
+ },
+ "intro": {
+  "contentid": "3481597",
+  "contenttypeid": "15",
+  "sponsor1": "㈜펜타토닉",
+  "sponsor1tel": "02-766-7848",
+  "sponsor2": "㈜펜타토닉",
+  "sponsor2tel": "",
+  "eventenddate": "20261231",
+  "playtime": "14:00 / 17:00 / 20:00※ 공연 스케줄은 기획사 사정에 의해 변경 가능성 있음",
+  "eventplace": "페인터즈 광화문 전용관",
+  "eventhomepage": "",
+  "agelimit": "전 연령",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 주요 프로그램 : 라이브 드로잉 / K-POP 퍼포먼스 / 미디어 아트 융합 작품 공연 등",
+  "eventstartdate": "20221101",
+  "usetimefestival": "- VIP석 70,000원- R석 60,000원- S석 50,000원",
+  "discountinfofestival": "※ 자세한 할인 정보는 홈페이지에서 확인 가능",
+  "spendtimefestival": "75분",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3481597",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/07/4060307_image2_1.jpg",
+   "imgname": "2026 페인터즈 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/07/4060307_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4060307_1"
+  },
+  {
+   "contentid": "3481597",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/06/4060306_image2_1.jpg",
+   "imgname": "2026 페인터즈 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/06/4060306_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4060306_2"
+  },
+  {
+   "contentid": "3481597",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/05/4060305_image2_1.jpg",
+   "imgname": "2026 페인터즈 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/05/4060305_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4060305_3"
+  },
+  {
+   "contentid": "3481597",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/04/4060304_image2_1.jpg",
+   "imgname": "2026 페인터즈 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/04/4060304_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4060304_4"
+  },
+  {
+   "contentid": "3481597",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/03/4060303_image2_1.jpg",
+   "imgname": "2026 페인터즈 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/03/4060303_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4060303_5"
+  },
+  {
+   "contentid": "3481597",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/02/4060302_image2_1.jpg",
+   "imgname": "2026 페인터즈 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/02/4060302_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4060302_6"
+  }
+ ]
+}

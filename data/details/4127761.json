@@ -1,0 +1,108 @@
+{
+ "modified": "20261016103429",
+ "fetchedAt": "2026-12-03T17:01:06",
+ "common": {
+  "contentid": "4127761",
+  "contenttypeid": "15",
+  "title": "마산야외도서관 [오롯이 마도로]",
+  "createdtime": "20261016103049",
+  "modifiedtime": "20261016103429",
+  "tel": "055-240-4522",
+  "telname": "경상남도교육청 마산도서관",
+  "homepage": "https://www.instagram.com/masan_lib/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/68/4127768_image2_1.png",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/68/4127768_image3_1.png",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "48",
+  "lDongSignguCd": "125",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV03",
+  "lclsSystm3": "EV030400",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경상남도 창원시 마산합포구 용마산길 12 (산호동)",
+  "addr2": "",
+  "zipcode": "51334",
+  "mapx": "128.5847706154",
+  "mapy": "35.2132569563",
+  "mlevel": "",
+  "overview": "‘오롯이, 마도로’는 경상남도교육청 마산도서관이 11월 7일부터 8일까지 운영하는 특별한 야외도서관 행사이다. 도서관 앞 주차장을 푸른 잔디와 파라솔이 어우러진 독서 공간으로 꾸며 누구나 자유롭게 책을 읽고 쉴 수 있도록 마련한 행사이다. 현장에서는 다양한 도서를 자유롭게 열람하고 무료 커피와 함께 여유로운 독서를 즐길 수 있으며, 다채로운 체험 프로그램에도 참여할 수 있다. 특히 8일에는 118명이 참여하는 대규모 집단 독서토론 ‘원데이 리딩클럽’이 열린다. 전문 강사가 각 팀에 배치되어 가족, 친구, 이웃과 함께 책을 읽고 서로의 생각을 나누는 특별한 프로그램이다. 독서와 휴식, 소통을 한자리에서 경험할 수 있는 도심 속 야외 독서 축제이다."
+ },
+ "intro": {
+  "contentid": "4127761",
+  "contenttypeid": "15",
+  "sponsor1": "경상남도교육청 마산도서관",
+  "sponsor1tel": "055-240-4522",
+  "sponsor2": "경상남도교육청 마산도서관",
+  "sponsor2tel": "",
+  "eventenddate": "20261108",
+  "playtime": "10:00~17:00",
+  "eventplace": "마산도서관 앞 야외주차장",
+  "eventhomepage": "",
+  "agelimit": "전 연령",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 주요 프로그램 : 야외 독서공간 운영 / 커피트럭 운영 / 그림책 입체 낭독극 / 야외 가족 영화 상영\n- 부대 행사 및 프로그램 : 북큐레이션 2종 / 박경리 탄생 100주년 특별전시 / 북버스 운영 / 30분 독서 챌린지'오롯이 책멍' / 보드게임·퍼즐 대여 '느긋이 한판' / 텍스트 쇼핑 '작은책 공방' / 향낭주머니 만들기 '오늘의 향기' / 어린이 책갈피·미니북 만들기 '작은책 놀이터' / 2027년 달력 문장 필사·꾸미기 '사각사각' / 포토존 인증 이벤트 '살며시 찰칵' / 독서 소감 작성 이벤트 '또렷이 한줄'",
+  "eventstartdate": "20261107",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "4127761",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/67/4127767_image2_1.jpg",
+   "imgname": "2026 마산야외도서관 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/67/4127767_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127767_1"
+  },
+  {
+   "contentid": "4127761",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/66/4127766_image2_1.jpg",
+   "imgname": "2026 마산야외도서관 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/66/4127766_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127766_2"
+  },
+  {
+   "contentid": "4127761",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/64/4127764_image2_1.jpg",
+   "imgname": "2026 마산야외도서관 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/64/4127764_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127764_3"
+  },
+  {
+   "contentid": "4127761",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/63/4127763_image2_1.jpg",
+   "imgname": "2026 마산야외도서관 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/63/4127763_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127763_4"
+  },
+  {
+   "contentid": "4127761",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/65/4127765_image2_1.jpg",
+   "imgname": "2026 마산야외도서관 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/65/4127765_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127765_5"
+  },
+  {
+   "contentid": "4127761",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/62/4127762_image2_1.jpg",
+   "imgname": "2026 마산야외도서관 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/62/4127762_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4127762_6"
+  }
+ ]
+}

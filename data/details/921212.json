@@ -1,0 +1,108 @@
+{
+ "modified": "20261111084803",
+ "fetchedAt": "2026-12-03T17:01:00",
+ "common": {
+  "contentid": "921212",
+  "contenttypeid": "15",
+  "title": "청송사과축제",
+  "createdtime": "20100113192625",
+  "modifiedtime": "20261111084803",
+  "tel": "054-873-3686",
+  "telname": "청송군",
+  "homepage": "https://csapplefestival.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/01/4117301_image2_1.JPG",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/01/4117301_image3_1.JPG",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "47",
+  "lDongSignguCd": "750",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010100",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경북 청송군 청송읍 월막리 484-1",
+  "addr2": "",
+  "zipcode": "763802",
+  "mapx": "129.0521130873",
+  "mapy": "36.4340985891",
+  "mlevel": "6",
+  "overview": "청송사과축제는 대한민국 대표 사과 주산지인 청송에서 청송사과를 주제로 개최되는 지역 대표 축제이다. 청송사과의 우수성을 널리 알리고 지역 농특산물과 관광자원을 함께 소개하기 위해 매년 개최되고 있으며, 축제 기간에는 청송사과를 활용한 다양한 체험·전시·판매 프로그램과 공연이 펼쳐진다. 축제장 곳곳에서는 청송사과를 직접 보고 맛볼 수 있는 농특산물 판매장을 비롯해 사과를 소재로 한 참여형 프로그램과 이벤트를 즐길 수 있으며, 지역 주민과 관광객이 함께 참여하는 공연과 문화행사도 만나볼 수 있다. 특히 ‘꿀잼-사과난타’, ‘도전-사과선별로또’ , '황금사과를 찾아라' 등 청송사과를 활용한 특색 있는 프로그램을 남녀노소 모두 직접 체험할 수 있는 축제이다."
+ },
+ "intro": {
+  "contentid": "921212",
+  "contenttypeid": "15",
+  "sponsor1": "청송군",
+  "sponsor1tel": "054-873-3686",
+  "sponsor2": "청송군축제추진위원회",
+  "sponsor2tel": "",
+  "eventenddate": "20261108",
+  "playtime": "09:00~20:00",
+  "eventplace": "청송군 청송읍 용전천 현비암 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 공연행사\n- 청송사과 퍼레이드, 축하공연, 재능기부 공연 등\n2. 경연행사\n- 청송사과 꽃줄엮기 전국대회, 사과왕선발대회 등\n3. 체험행사\n- 꿀잼-사과난타, 황금사과를 찾아라, 도전-사과선별로또 등\n4. 전시판매\n- 청송사과 홍보관, 청송사과요리 저시, 청송관광 사진전, 사과 및 농특산물 판매, 깜짝사과경매 등\n5. 부대행사\n- 청송문화제, 세계유교문화축전, 불꽃놀이 등",
+  "eventstartdate": "20261104",
+  "usetimefestival": "무료(일부 체험 프로그램 유료)",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "921212",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/00/4117300_image2_1.JPG",
+   "imgname": "2026 청송사과축제 (3).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/00/4117300_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4117300_1"
+  },
+  {
+   "contentid": "921212",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/04/4117304_image2_1.jpeg",
+   "imgname": "2026 청송사과축제 포스터.jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/04/4117304_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4117304_1"
+  },
+  {
+   "contentid": "921212",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/99/4117299_image2_1.JPG",
+   "imgname": "2026 청송사과축제 (2).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/99/4117299_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4117299_2"
+  },
+  {
+   "contentid": "921212",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/02/4117302_image2_1.JPG",
+   "imgname": "2026 청송사과축제 (5).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/02/4117302_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4117302_3"
+  },
+  {
+   "contentid": "921212",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/98/4117298_image2_1.JPG",
+   "imgname": "2026 청송사과축제 (1).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/98/4117298_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4117298_4"
+  },
+  {
+   "contentid": "921212",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/03/4117303_image2_1.JPG",
+   "imgname": "2026 청송사과축제 (6).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/03/4117303_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4117303_5"
+  }
+ ]
+}

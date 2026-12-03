@@ -1,0 +1,100 @@
+{
+ "modified": "20261202144339",
+ "fetchedAt": "2026-12-03T17:01:26",
+ "common": {
+  "contentid": "2828431",
+  "contenttypeid": "15",
+  "title": "한강페스티벌",
+  "createdtime": "20220720173208",
+  "modifiedtime": "20261202144339",
+  "tel": "02-120",
+  "telname": "서울특별시 미래한강본부",
+  "homepage": "https://www.seoul.go.kr/festa/hangang/y2026",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "11",
+  "lDongSignguCd": "560",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010600",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "서울시 영등포구 여의도동 8",
+  "addr2": "여의도한강공원",
+  "zipcode": "07337",
+  "mapx": "126.9335954317",
+  "mapy": "37.5263474738",
+  "mlevel": "6",
+  "overview": "한 해의 끝자락, 겨울 한강에는 지친 마음에는 포근한 위로를, 새로운 시작을 기다리는 마음에는 따뜻한 격려를 전하는 올해의 마지막 축제가 기다린다. 희망과 행복이 덩굴처럼 뻗어 나가는 당초문, 진흙 속에서도 아름답게 피어나는 연꽃의 연화문, 네 잎을 활짝 피운 주화문이 드리운 이색 강변 쉼터에서 숨을 고르면, 다음 계절로 내디딜 용기가 피어난다. 내일을 그리는 커다란 도화지가 된 한강의 겨울 하늘에 새해의 바람을 가득 담은 연을 더 멀리, 더 높이 띄워 보낼 수 있다. 연말연시의 복작거림 속에서 고요한 하루를 보내고 싶다면, 시간이 조금 더 천천히 흐르는 강물 위에서 요트와 크루즈 체험이 준비되어 있다. 반짝이는 서울의 불빛을 가만히 바라보면, 아쉬운 만큼 올해가 더욱 아름답게 기억된다. 아이처럼 신나게 웃고 싶은 날엔 눈썰매를 타고, 크리스마스 마켓에서 달콤한 설렘을 주고받으며 가족, 친구와 함께 동화 속 한 장면 같은 얼음왕국에서 사진을 남기고, 다채로운 크리스마스 미션과 체험을 헤쳐나가다 보면 어느새 올해의 마지막 페이지에 도착한다. 올겨울, 마음속 힘들었던 일은 모두 강물에 띄워보내고 즐겁고 행복한 추억만 담아갈 수 있다."
+ },
+ "intro": {
+  "contentid": "2828431",
+  "contenttypeid": "15",
+  "sponsor1": "서울특별시 미래한강본부",
+  "sponsor1tel": "02-120",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20261227",
+  "playtime": "프로그램별로 다름",
+  "eventplace": "여의도한강공원 이벤트광장 등",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 도전 프로그램\n- 새해 소원을 담은 연을 하늘 높이 날려보는 '한강바람축제'\n- 아이처럼 신나게 웃으며 달리는 '한강공원 눈썰매장'\n2. 문화 프로그램\n- 희망과 위로를 전하는 우리의 이색 강변 쉼터 '봄ON한강'\n- 크리스마스의 따뜻한 감성이 어우러진 특별한 겨울 마켓 '로맨틱 한강 크리스마스 마켓'\n- 다채로운 크리스마스 체험으로 가득한 '한강플플 크리스마스 캔디케인'\n3. 휴식 프로그램\n- 서울함공원 겨울 특별전시 '얼음왕국으로의 초대'\n- 연말연시의 설렘을 담은 요트와 크루즈 체험",
+  "eventstartdate": "20261219",
+  "usetimefestival": "무료(일부 프로그램 유료)",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2828431",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/95/4183995_image2_1.jpg",
+   "imgname": "2026 한강페스티벌(겨울) 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/95/4183995_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4183995_1"
+  },
+  {
+   "contentid": "2828431",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/97/4183997_image2_1.jpg",
+   "imgname": "2026 한강페스티벌(겨울) (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/97/4183997_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4183997_1"
+  },
+  {
+   "contentid": "2828431",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/30/4184130_image2_1.jpg",
+   "imgname": "2026 한강페스티벌(겨울) (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/30/4184130_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184130_2"
+  },
+  {
+   "contentid": "2828431",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/98/4183998_image2_1.jpg",
+   "imgname": "2026 한강페스티벌(겨울) (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/98/4183998_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4183998_3"
+  },
+  {
+   "contentid": "2828431",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/94/4183994_image2_1.png",
+   "imgname": "2026 한강페스티벌(겨울) (4).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/94/4183994_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4183994_4"
+  }
+ ]
+}

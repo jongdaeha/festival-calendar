@@ -1,0 +1,132 @@
+{
+ "modified": "20261117175904",
+ "fetchedAt": "2026-12-03T17:01:17",
+ "common": {
+  "contentid": "4111479",
+  "contenttypeid": "15",
+  "title": "제3회 추도 섬 영화제",
+  "createdtime": "20260916143228",
+  "modifiedtime": "20261117175904",
+  "tel": "051-790-9433",
+  "telname": "경상남도, 통영시",
+  "homepage": "http://chudofilm.com/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/10/4163310_image2_1.png",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/10/4163310_image3_1.png",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "48",
+  "lDongSignguCd": "220",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV02",
+  "lclsSystm3": "EV020800",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경상남도 통영시 산양읍",
+  "addr2": "",
+  "zipcode": "53091",
+  "mapx": "128.2954572699",
+  "mapy": "34.7561870967",
+  "mlevel": "",
+  "overview": "제3회 추도 섬 영화제는 통영의 아름다운 섬 추도에서 펼쳐지는 주민 참여형 섬 영화제이다. 본 영화제는 섬마을 주민들과 예술가가 함께 만들어가며, 파도 소리와 밤하늘 별빛 아래에서 영화를 즐기는 특별한 경험을 제공한다. 감독들이 추도에 직접 머물며 제작한 레지던시 영화부터 '그리움'과 '자연'을 테마로 한 장·단편 영화를 밤바다 야외극장과 실내에서 상영하는 영화제이다. 영화 관람 외에도 주민과 함께 걸으며 섬 이야기를 듣는 '이바구 트레킹', '제철 수산물 밥상 선셋 다이닝', 영화인과 관객이 소통하는 '관객과의 대화(GV)' 등 다채로운 프로그램이 펼쳐진다. 섬 고유의 풍경과 정서를 영화제라는 매개체를 통해 재발견하고, 주민과 관객, 영화인이 자유롭게 어우러지는 따뜻하고 열린 영화제이다."
+ },
+ "intro": {
+  "contentid": "4111479",
+  "contenttypeid": "15",
+  "sponsor1": "경상남도, 통영시",
+  "sponsor1tel": "051-790-9433",
+  "sponsor2": "추도협동조합, 한국섬진흥원, ㈜이앤에이",
+  "sponsor2tel": "",
+  "eventenddate": "20261129",
+  "playtime": "- 10/23 12:00~23:00- 10/24 9:00~24:00- 10/25 10:00~15:00",
+  "eventplace": "추도 미조야외극장 및 공유센터 일원",
+  "eventhomepage": "",
+  "agelimit": "전 연령",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 장소 : 추도 일원 (대항, 미조 상영장, 대형 특산물 판매장)\n- 주요 프로그램 : 개막식/개막 공연/개막작 상영(추도 레지던시 단편작, GV)/ 심야 장편영화 상영\n- 부대 행사 및 프로그램 : 추도 입도\n\n- 장소 : 추도 일원 (대항, 미조 상영장, 대형 특산물 판매장)\n- 주요 프로그램 : 낮 특별 상영/ 초청작 장편 영화 상영(GV)/ 심야 장편 영화 상영\n- 부대 행사 및 프로램 : 이바구 트레킹/ 추도 선셋 요가/ 체험 프로그램/ 추도 시 낭송회 및 선셋 다이닝/ 추도 주민 풍물공연 등\n\n- 장소 : 추도 공유센터 및 선착장 일원\n- 주요 프로그램 : 추도 레지던시 장편 영화 상영\n- 부대 행사 및 프로그램 : 추도 출도",
+  "eventstartdate": "20261127",
+  "usetimefestival": "100,000원(숙식포함)",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "4111479",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/89/4111489_image2_1.png",
+   "imgname": "2026 제3회 추도 섬 영화제 (1).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/89/4111489_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4111489_1"
+  },
+  {
+   "contentid": "4111479",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/90/4111490_image2_1.png",
+   "imgname": "2026 제3회 추도 섬 영화제 (2).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/90/4111490_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4111490_2"
+  },
+  {
+   "contentid": "4111479",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/91/4111491_image2_1.png",
+   "imgname": "2026 제3회 추도 섬 영화제 (3).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/91/4111491_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4111491_3"
+  },
+  {
+   "contentid": "4111479",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/92/4111492_image2_1.png",
+   "imgname": "2026 제3회 추도 섬 영화제 (4).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/92/4111492_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4111492_4"
+  },
+  {
+   "contentid": "4111479",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/93/4111493_image2_1.png",
+   "imgname": "2026 제3회 추도 섬 영화제 (5).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/93/4111493_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4111493_5"
+  },
+  {
+   "contentid": "4111479",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/94/4111494_image2_1.png",
+   "imgname": "2026 제3회 추도 섬 영화제 (6).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/94/4111494_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4111494_6"
+  },
+  {
+   "contentid": "4111479",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/95/4111495_image2_1.png",
+   "imgname": "2026 제3회 추도 섬 영화제 (7).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/95/4111495_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4111495_7"
+  },
+  {
+   "contentid": "4111479",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/96/4111496_image2_1.png",
+   "imgname": "2026 제3회 추도 섬 영화제 (8).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/96/4111496_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4111496_8"
+  },
+  {
+   "contentid": "4111479",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/97/4111497_image2_1.png",
+   "imgname": "2026 제3회 추도 섬 영화제 (9).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/97/4111497_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4111497_9"
+  }
+ ]
+}
