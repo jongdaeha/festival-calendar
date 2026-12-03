@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-03T17:01+09:00",
+ "updatedAt": "2026-12-04T06:48+09:00",
  "source": "tourapi",
- "count": 156,
+ "count": 161,
  "items": [
   {
    "id": "3481597",
@@ -1184,9 +1184,9 @@
     "food"
    ],
    "code": "EV010100",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/59/4124759_image2_1.jpg",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/69/4184969_image2_1.jpg",
    "tel": "054-480-2651~3",
-   "modified": "20261127102927",
+   "modified": "20261203161908",
    "free": true,
    "fee": "무료"
   },
@@ -2126,6 +2126,25 @@
    "fee": "무료"
   },
   {
+   "id": "4185155",
+   "name": "2026 강릉 로컬 푸드 팝업스토어",
+   "start": "2026-12-01",
+   "end": "2026-12-27",
+   "region": "강원",
+   "long": false,
+   "place": "강원특별자치도 강릉시 성남동 109-1",
+   "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV030400",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/56/4185156_image2_1.jpg",
+   "tel": "033-655-3230",
+   "modified": "20261203182013",
+   "free": true,
+   "fee": "무료"
+  },
+  {
    "id": "4153641",
    "name": "2026 럭키칠곡 크리스마스 마켓",
    "start": "2026-12-01",
@@ -2143,6 +2162,25 @@
    "modified": "20261116102303",
    "free": true,
    "fee": "무료(일부 체험 유료)"
+  },
+  {
+   "id": "3439947",
+   "name": "강남아이즈 미디어 윈터페스타",
+   "start": "2026-12-03",
+   "end": "2026-12-27",
+   "region": "서울",
+   "long": false,
+   "place": "서울특별시 강남구 테헤란로 지하538 (삼성동)",
+   "theme": "winter",
+   "tags": [
+    "winter"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
+   "tel": "02-552-1281",
+   "modified": "20261203104155",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "3576410",
@@ -2239,6 +2277,25 @@
    "modified": "20260910173721",
    "free": null,
    "fee": ""
+  },
+  {
+   "id": "4185167",
+   "name": "2026 경기도교육청미래과학교육원 해피온데이",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "region": "경기",
+   "long": false,
+   "place": "경기도 수원시 장안구 수일로 135 (송죽동)",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image2_1.jpg",
+   "tel": "032-561-7243",
+   "modified": "20261203183159",
+   "free": true,
+   "fee": "무료"
   },
   {
    "id": "4144190",
@@ -2623,6 +2680,25 @@
    "fee": "무료(일부 프로그램 유료)"
   },
   {
+   "id": "4185183",
+   "name": "2026 소공인 페스타",
+   "start": "2026-12-22",
+   "end": "2026-12-23",
+   "region": "서울",
+   "long": false,
+   "place": "서울특별시 강남구 남부순환로 3104 (대치동)",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image2_1.jpg",
+   "tel": "02-2231-3694",
+   "modified": "20261203184636",
+   "free": true,
+   "fee": "무료"
+  },
+  {
    "id": "2802077",
    "name": "2026 과학영재교육 페스티벌",
    "start": "2026-12-23",
@@ -2758,6 +2834,25 @@
    "fee": "무료"
   },
   {
+   "id": "140682",
+   "name": "서천 마량진항 해넘이 해돋이 행사",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "region": "충남",
+   "long": false,
+   "place": "충청남도 서천군 서면 서인로 58",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/87/4184787_image2_1.jpg",
+   "tel": "041-952-9123",
+   "modified": "20261203140322",
+   "free": true,
+   "fee": "무료"
+  },
+  {
    "id": "674023",
    "name": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
    "start": "2026-12-31",
@@ -2772,7 +2867,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
    "tel": "033-640-5130",
-   "modified": "20261125144646",
+   "modified": "20261203110331",
    "free": true,
    "fee": "무료"
   },

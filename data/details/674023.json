@@ -1,12 +1,12 @@
 {
- "modified": "20261125144646",
- "fetchedAt": "2026-12-03T17:01:29",
+ "modified": "20261203110331",
+ "fetchedAt": "2026-12-03T21:48:28",
  "common": {
   "contentid": "674023",
   "contenttypeid": "15",
   "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
   "createdtime": "20081231001553",
-  "modifiedtime": "20261125144646",
+  "modifiedtime": "20261203110331",
   "tel": "033-640-5130",
   "telname": "강릉시",
   "homepage": "",
@@ -63,6 +63,14 @@
    "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/79/4175079_image2_1.jpg",
    "cpyrhtDivCd": "Type3",
    "serialnum": "4175079_1"
+  },
+  {
+   "contentid": "674023",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/76/4184576_image2_1.jpg",
+   "imgname": "2027 정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/76/4184576_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184576_1"
   },
   {
    "contentid": "674023",

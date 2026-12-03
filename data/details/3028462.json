@@ -1,17 +1,17 @@
 {
- "modified": "20261127102927",
- "fetchedAt": "2026-12-03T17:01:03",
+ "modified": "20261203161908",
+ "fetchedAt": "2026-12-03T21:48:18",
  "common": {
   "contentid": "3028462",
   "contenttypeid": "15",
   "title": "구미라면축제",
   "createdtime": "20231031111608",
-  "modifiedtime": "20261127102927",
+  "modifiedtime": "20261203161908",
   "tel": "054-480-2651~3",
   "telname": "구미시",
   "homepage": "https://www.gumiramyun.com/",
-  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/59/4124759_image2_1.jpg",
-  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/59/4124759_image3_1.jpg",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/69/4184969_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/69/4184969_image3_1.jpg",
   "cpyrhtDivCd": "Type3",
   "areacode": "",
   "sigungucode": "",
@@ -66,11 +66,51 @@
   },
   {
    "contentid": "3028462",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/57/4124757_image2_1.jpg",
-   "imgname": "2026 구미라면 축제 (3).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/57/4124757_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/68/4184968_image2_1.jpg",
+   "imgname": "2026 구미라면축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/68/4184968_image2_1.jpg",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4124757_1"
+   "serialnum": "4184968_1"
+  },
+  {
+   "contentid": "3028462",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/70/4184970_image2_1.jpg",
+   "imgname": "2026 구미라면축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/70/4184970_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184970_2"
+  },
+  {
+   "contentid": "3028462",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/72/4184972_image2_1.jpg",
+   "imgname": "2026 구미라면축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/72/4184972_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184972_3"
+  },
+  {
+   "contentid": "3028462",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/71/4184971_image2_1.jpg",
+   "imgname": "2026 구미라면축제 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/71/4184971_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184971_4"
+  },
+  {
+   "contentid": "3028462",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/74/4184974_image2_1.jpg",
+   "imgname": "2026 구미라면축제 (7).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/74/4184974_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184974_5"
+  },
+  {
+   "contentid": "3028462",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/73/4184973_image2_1.jpg",
+   "imgname": "2026 구미라면축제 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/73/4184973_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4184973_6"
   },
   {
    "contentid": "3028462",
@@ -78,63 +118,23 @@
    "imgname": "2026 구미라면 축제 (1).jpg",
    "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/60/4124760_image2_1.jpg",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4124760_2"
+   "serialnum": "4124760_7"
   },
   {
    "contentid": "3028462",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/56/4124756_image2_1.jpg",
-   "imgname": "2026 구미라면 축제 (2).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/56/4124756_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/59/4124759_image2_1.jpg",
+   "imgname": "2026 구미라면 축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/59/4124759_image2_1.jpg",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4124756_3"
+   "serialnum": "4124759_8"
   },
   {
    "contentid": "3028462",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/58/4124758_image2_1.jpg",
-   "imgname": "2026 구미라면 축제 (4).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/58/4124758_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/57/4124757_image2_1.jpg",
+   "imgname": "2026 구미라면 축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/57/4124757_image2_1.jpg",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4124758_4"
-  },
-  {
-   "contentid": "3028462",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/41/3497641_image2_1.jpg",
-   "imgname": "2025 구미라면 축제 1",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/41/3497641_image2_1.jpg",
-   "cpyrhtDivCd": "Type3",
-   "serialnum": "3497641_5"
-  },
-  {
-   "contentid": "3028462",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/40/3497640_image2_1.jpg",
-   "imgname": "2025 구미라면 축제 메인사진",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/40/3497640_image2_1.jpg",
-   "cpyrhtDivCd": "Type3",
-   "serialnum": "3497640_6"
-  },
-  {
-   "contentid": "3028462",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/42/3497642_image2_1.jpg",
-   "imgname": "2025 구미라면 축제 2",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/42/3497642_image2_1.jpg",
-   "cpyrhtDivCd": "Type3",
-   "serialnum": "3497642_7"
-  },
-  {
-   "contentid": "3028462",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/43/3497643_image2_1.JPG",
-   "imgname": "2025 구미라면 축제 3",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/43/3497643_image2_1.JPG",
-   "cpyrhtDivCd": "Type3",
-   "serialnum": "3497643_8"
-  },
-  {
-   "contentid": "3028462",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/39/3497639_image2_1.jpg",
-   "imgname": "2025 구미라면 축제 5",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/39/3497639_image2_1.jpg",
-   "cpyrhtDivCd": "Type3",
-   "serialnum": "3497639_9"
+   "serialnum": "4124757_9"
   }
  ]
 }
