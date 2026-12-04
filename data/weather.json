@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-04T17:23+09:00",
+ "updatedAt": "2026-12-04T17:27+09:00",
  "shortBase": "2026-12-04 0200",
- "midBase": "202612040600",
+ "midBase": "202612031800",
  "days": {
   "2026-12-05": {
    "서울": {
@@ -280,23 +280,13 @@
    }
   }
  },
- "errors": [
-  "중기 서울: API 오류 03 NO_DATA",
-  "중기 인천: API 오류 03 NO_DATA",
-  "중기 경기: API 오류 03 NO_DATA",
-  "중기 강원: API 오류 03 NO_DATA",
-  "중기 대전: API 오류 03 NO_DATA",
-  "중기 세종: API 오류 03 NO_DATA",
-  "중기 충남: API 오류 03 NO_DATA",
-  "중기 충북: API 오류 03 NO_DATA",
-  "중기 광주: API 오류 03 NO_DATA",
-  "중기 전남: API 오류 03 NO_DATA",
-  "중기 전북: API 오류 03 NO_DATA",
-  "중기 대구: API 오류 03 NO_DATA",
-  "중기 경북: API 오류 03 NO_DATA",
-  "중기 부산: API 오류 03 NO_DATA",
-  "중기 울산: API 오류 03 NO_DATA",
-  "중기 경남: API 오류 03 NO_DATA",
-  "중기 제주: API 오류 03 NO_DATA"
+ "errors": [],
+ "midProbe": [
+  "getMidLandFcst 202612040600: API 오류 03 NO_DATA",
+  "getMidTa 202612040600: API 오류 03 NO_DATA",
+  "getMidFcst 202612040600: API 오류 03 NO_DATA",
+  "getMidLandFcst 202612031800: 1건",
+  "getMidTa 202612031800: 1건",
+  "getMidFcst 202612031800: 1건"
  ]
 }
