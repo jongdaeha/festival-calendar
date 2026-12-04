@@ -179,6 +179,15 @@ def parse_fee(text: str) -> tuple[bool | None, str]:
     return None, t
 
 
+def coords(lat, lng) -> dict:
+    """관광공사 좌표(mapy=위도, mapx=경도)를 숫자로. 없거나 0이면 빈 dict."""
+    try:
+        lat, lng = round(float(lat), 5), round(float(lng), 5)
+    except (TypeError, ValueError):
+        return {}
+    return {"lat": lat, "lng": lng} if 33 <= lat <= 39 and 124 <= lng <= 132 else {}
+
+
 def normalize(raw: list[dict], today: date) -> list[dict]:
     keep_from = (today - timedelta(days=KEEP_PAST_DAYS)).isoformat()
     seen, out = set(), []
@@ -208,6 +217,7 @@ def normalize(raw: list[dict], today: date) -> list[dict]:
             "modified": (it.get("modifiedtime") or "").strip(),  # 관광공사가 내용을 고친 시각 — 바뀐 축제만 상세를 다시 받는 기준
             "free": None,
             "fee": "",
+            **coords(it.get("mapy"), it.get("mapx")),  # '내 주변 축제' 거리 계산용
         })
     out.sort(key=lambda f: (f["start"], f["name"]))
     return out
@@ -222,17 +232,22 @@ def load_previous() -> dict[str, dict]:
 
 
 def fill_fees(items: list[dict]) -> None:
-    """요금은 API 를 따로 부르지 않는다. build_pages.py 가 저장해 둔 상세 정보(data/details)나 어제 파일에서 가져온다."""
+    """요금(과 빠진 좌표)은 API 를 따로 부르지 않는다. build_pages.py 가 저장해 둔 상세 정보(data/details)나 어제 파일에서 가져온다."""
     prev = load_previous()
     details = ROOT / "data" / "details"
     for f in items:
         path = details / f"{f['id']}.json"
-        text = ""
+        text, detail = "", {}
         if path.exists():
             try:
-                text = json.loads(path.read_text(encoding="utf-8")).get("intro", {}).get("usetimefestival", "")
+                detail = json.loads(path.read_text(encoding="utf-8"))
+                text = detail.get("intro", {}).get("usetimefestival", "")
             except ValueError:
                 pass
+        if "lat" not in f:  # 목록에 좌표가 없으면 상세 정보나 어제 파일에서
+            common = detail.get("common", {})
+            old = prev.get(f["id"], {})
+            f.update(coords(common.get("mapy"), common.get("mapx")) or coords(old.get("lat"), old.get("lng")))
         if not text and prev.get(f["id"]):
             text = prev[f["id"]].get("fee", "")
         f["free"], f["fee"] = parse_fee(text)
