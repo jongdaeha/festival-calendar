@@ -168,11 +168,14 @@ def main() -> None:
         except (RuntimeError, KeyError, ValueError) as err:
             errors.append(f"단기 {region}: {err}")
         need = [d for d in days if d.isoformat() not in got]
-        if need:
+        # 중기예보는 주말이 가까우면 안 쓰이지만, 지역 번호가 맞는지 매번 확인해 오류를 남긴다
+        if REGIONS:
             try:
                 if land_id not in land_cache:
                     land_cache[land_id] = (get(MID_LAND, {"regId": land_id, "tmFc": tmfc}, key) or [{}])[0]
                 ta = (get(MID_TA, {"regId": ta_id, "tmFc": tmfc}, key) or [{}])[0]
+                if not land_cache[land_id].get("regId") or not ta.get("regId"):
+                    errors.append(f"중기 {region}: 빈 응답 (구역 {land_id} / 지점 {ta_id})")
                 for d in need:
                     if (w := mid_day(land_cache[land_id], ta, (d - mbase[0]).days)):
                         got[d.isoformat()] = w
