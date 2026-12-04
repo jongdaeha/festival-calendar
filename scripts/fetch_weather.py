@@ -189,6 +189,8 @@ def main() -> None:
         try:
             if land_id not in land_cache:
                 land_cache[land_id] = (get(MID_LAND, {"regId": land_id, "tmFc": tmfc}, key) or [{}])[0]
+                if len(land_cache) == 1:  # 응답에 며칠 뒤까지 들어 있는지 기록 (예: wf4Am…wf10)
+                    probe.append("육상 항목: " + " ".join(k for k in land_cache[land_id] if k.startswith("wf")))
             ta = (get(MID_TA, {"regId": ta_id, "tmFc": tmfc}, key) or [{}])[0]
             if not land_cache[land_id].get("regId") or not ta.get("regId"):
                 errors.append(f"중기 {region}: 빈 응답 (구역 {land_id} / 지점 {ta_id})")
