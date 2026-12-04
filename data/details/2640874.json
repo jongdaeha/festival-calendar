@@ -1,0 +1,92 @@
+{
+ "modified": "20261204141042",
+ "fetchedAt": "2026-12-04T20:47:41",
+ "common": {
+  "contentid": "2640874",
+  "contenttypeid": "15",
+  "title": "서울라이트 DDP 겨울",
+  "createdtime": "20191218000644",
+  "modifiedtime": "20261204141042",
+  "tel": "02-2153-0000",
+  "telname": "서울특별시",
+  "homepage": "https://ddp.or.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image2_1.png",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image3_1.png",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "11",
+  "lDongSignguCd": "140",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010600",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "서울특별시 중구 을지로 281 (을지로7가)",
+  "addr2": "동대문디자인플라자",
+  "zipcode": "04566",
+  "mapx": "127.0108903555",
+  "mapy": "37.5680445877",
+  "mlevel": "6",
+  "overview": "올 겨울, 222m의 DDP 외벽을 감싼 거대한 리본이 풀리며 흔한 연말의 풍경을 넘어선 새로운 빛이 쏟아진다. 대한민국을 대표하는 ‘K-아이콘’들이 가장 낯설고 압도적인 빛으로 다시 태어나는 순간, 지금 서울을 움직이는 다섯 가지 빛이 거대한 캔버스 위에서 만나 서울의 겨울 밤을 찬란하게 물들인다. 서울의 마스코트 ‘해치&소울프렌즈’와 대표 캐릭터 ‘카카오프렌즈’가 함께 만든 유쾌한 미디어 파사드에, 감각적인 국내 아티스트 모스그래픽, 오요우, 성립의 독창적인 작품이 더해져 DDP 222m 외벽을 다섯 가지 빛깔로 채운다. 더불어 크리스마스 분위기로 가득 꾸며진 DDP 곳곳에서 잊지 못할 겨울의 추억을 만들 수 있으며, 한 해의 마지막 밤에는 열기를 더하는 아티스트 공연과 밤하늘을 수놓는 화려한 불꽃쇼가 어우러지는 카운트다운을 통해 가장 특별한 새해를 맞이할 수 있다."
+ },
+ "intro": {
+  "contentid": "2640874",
+  "contenttypeid": "15",
+  "sponsor1": "서울특별시",
+  "sponsor1tel": "02-2153-0000",
+  "sponsor2": "서울디자인재단",
+  "sponsor2tel": "",
+  "eventenddate": "20261231",
+  "playtime": "18:00~22:00",
+  "eventplace": "동대문디자인플라자",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 미디어파사드\n- Open the Box | 모스그래픽\n- FRIENDS UNIVERSE: Finding Stars | 카카오프렌즈\n- 빛나는 모든 계절 | 오요우\n- Between the Lines | 성립\n- Seoulful Winter | 해치&소울프렌즈\n\n2. DDP 카운트다운\n- 미디어파사드 / 카운트다운ㆍ불꽃쇼\n- 라이브 공연 | 장기하, 힙노시스테라피",
+  "eventstartdate": "20261217",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2640874",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/17/4185717_image2_1.png",
+   "imgname": "2026 서울라이트 DDP 겨울 (2).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/17/4185717_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4185717_1"
+  },
+  {
+   "contentid": "2640874",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/20/4185720_image2_1.png",
+   "imgname": "2026 서울라이트 DDP 겨울 포스터.png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/20/4185720_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4185720_1"
+  },
+  {
+   "contentid": "2640874",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/18/4185718_image2_1.jpg",
+   "imgname": "2026 서울라이트 DDP 겨울 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/18/4185718_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4185718_2"
+  },
+  {
+   "contentid": "2640874",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/19/4185719_image2_1.jpg",
+   "imgname": "2026 서울라이트 DDP 겨울 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/19/4185719_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4185719_3"
+  }
+ ]
+}

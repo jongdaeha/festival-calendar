@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3434800@gabolkka.com
+DTSTAMP:20261204T105459
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270211
+SUMMARY:온천천 빛축제
+LOCATION:부산광역시 동래구 온천천로 151 (명륜동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3434800/
+URL:https://gabolkka.com/festival/3434800/
+END:VEVENT
+END:VCALENDAR

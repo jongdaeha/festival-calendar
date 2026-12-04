@@ -507,6 +507,28 @@
 "lat": 37.56341,
 "lng": 126.98289
 },
+"2640874": {
+"id": "2640874",
+"name": "서울라이트 DDP 겨울",
+"start": "2026-12-17",
+"end": "2026-12-31",
+"region": "서울",
+"long": false,
+"place": "서울특별시 중구 을지로 281 (을지로7가)",
+"theme": "light",
+"tags": [
+"light",
+"winter"
+],
+"code": "EV010600",
+"image": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image2_1.png",
+"tel": "02-2153-0000",
+"modified": "20261204141042",
+"free": true,
+"fee": "무료",
+"lat": 37.56804,
+"lng": 127.01089
+},
 "2641128": {
 "id": "2641128",
 "name": "수성빛예술제",
@@ -691,7 +713,7 @@
 "code": "EV030400",
 "image": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg",
 "tel": "02-559-3887",
-"modified": "20261126132127",
+"modified": "20261204113757",
 "free": true,
 "fee": "무료",
 "lat": 37.50072,
@@ -1670,6 +1692,27 @@
 "lat": 35.05619,
 "lng": 126.51995
 },
+"3434800": {
+"id": "3434800",
+"name": "온천천 빛축제",
+"start": "2026-12-18",
+"end": "2027-02-10",
+"region": "부산",
+"long": false,
+"place": "부산광역시 동래구 온천천로 151 (명륜동)",
+"theme": "light",
+"tags": [
+"light"
+],
+"code": "EV010200",
+"image": "https://tong.visitkorea.or.kr/cms/resource/92/4185492_image2_1.jpg",
+"tel": "051-550-6642",
+"modified": "20261204105459",
+"free": true,
+"fee": "무료",
+"lat": 35.20594,
+"lng": 129.07902
+},
 "3437916": {
 "id": "3437916",
 "name": "크리스마스 빌리지 부산 2026",
@@ -1706,7 +1749,7 @@
 "code": "EV010200",
 "image": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
 "tel": "02-552-1281",
-"modified": "20261203104155",
+"modified": "20261204141628",
 "free": true,
 "fee": "무료",
 "lat": 37.50886,
@@ -1830,9 +1873,9 @@
 "perform"
 ],
 "code": "EV020900",
-"image": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image2_1.jpg",
+"image": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
 "tel": "031-870-9110",
-"modified": "20261117173306",
+"modified": "20261204100838",
 "free": true,
 "fee": "무료",
 "lat": 37.78328,
@@ -3239,7 +3282,7 @@
 "end": "2027-01-31",
 "region": "강원",
 "long": false,
-"place": "강원특별자치도 화천군 화천읍 산천어길 137",
+"place": "강원특별자치도 화천군 화천읍 산천어길 79",
 "theme": "winter",
 "tags": [
 "winter"
@@ -3247,11 +3290,11 @@
 "code": "EV010100",
 "image": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image2_1.jpg",
 "tel": "1688-3005",
-"modified": "20260618130324",
+"modified": "20261204112534",
 "free": null,
-"fee": "유료 (자세한 사항은 홈페이지 참조.)",
-"lat": 38.11262,
-"lng": 127.70988
+"fee": "유료 (자세한 사항은 홈페이지 참조)",
+"lat": 38.10873,
+"lng": 127.71159
 },
 "588175": {
 "id": "588175",
@@ -3352,7 +3395,7 @@
 "code": "EV010300",
 "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
 "tel": "043-745-8922",
-"modified": "20261202172536",
+"modified": "20261204093809",
 "free": true,
 "fee": "무료",
 "lat": 36.17379,

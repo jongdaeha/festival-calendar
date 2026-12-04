@@ -1,0 +1,116 @@
+{
+ "modified": "20261204105459",
+ "fetchedAt": "2026-12-04T20:47:43",
+ "common": {
+  "contentid": "3434800",
+  "contenttypeid": "15",
+  "title": "온천천 빛축제",
+  "createdtime": "20241203175228",
+  "modifiedtime": "20261204105459",
+  "tel": "051-550-6642",
+  "telname": "동래구",
+  "homepage": "www.dongnae.go.kr",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/92/4185492_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/92/4185492_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "26",
+  "lDongSignguCd": "260",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "부산광역시 동래구 온천천로 151 (명륜동)",
+  "addr2": "온천천(동래역 하부~수안초등학교 앞)",
+  "zipcode": "47736",
+  "mapx": "129.0790169004",
+  "mapy": "35.2059399036",
+  "mlevel": "6",
+  "overview": "제4회 온천천 빛 축제는 부산광역시 동래구가 주최·주관하는 겨울 야외 빛 축제이다. 2026년 12월 18일부터 2027년 2월 10일까지 도시철도 동래역 4번 출구 하부에서 수안초등학교 앞까지 이어지는 약 1.1km의 온천천 산책로에서 열리는 행사이다. 올해 주제는 ‘바다를 꿈꾸는 온천천’이다. 축제장은 바다를 주제로 한 여섯 구역으로 이어지며, 파도와 고래, 문어, 해파리 등 바다를 소재로 한 빛 조형물과 경관조명을 전시한다. 동래역 하부에서는 해파리 조형물과 물결 조명을 볼 수 있으며, 수안초등학교 앞 큰나무쉼터 일원에는 별주부전 이야기를 소재로 한 빛 연출을 마련한다. 빛 조형물은 축제 기간 매일 오후 5시부터 오후 11시까지 점등하며 관람은 무료이다. 개막일에는 점등식과 축하공연을 진행하며, 12월 31일까지 인공눈 체험, 버스킹 공연, 자가발전 자전거 체험과 푸드트럭존을 운영한다."
+ },
+ "intro": {
+  "contentid": "3434800",
+  "contenttypeid": "15",
+  "sponsor1": "동래구",
+  "sponsor1tel": "051-550-6642",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20270210",
+  "playtime": "17:00~23:00",
+  "eventplace": "온천천(동래역 하부~수안초등학교 앞)",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램\n- 빛 조형물 전시 : 고래·문어·해파리 등 빛 조형물 및 별주부전 테마 조명\n2. 부대프로그램\n- 점등식 및 문화공연 : 점등식, 버스킹 \n3. 관람객 참여 프로그램\n- 눈꽃광장 인공눈 체험, 자가발전 자전거 조명 밝히기\n4. 먹거리 \n- 푸드트럭 7대",
+  "eventstartdate": "20261218",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3434800",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/90/4185490_image2_1.jpg",
+   "imgname": "2026 온천천 빛축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/90/4185490_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4185490_1"
+  },
+  {
+   "contentid": "3434800",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/95/4185495_image2_1.png",
+   "imgname": "2026 온천천 빛축제 포스터.png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/95/4185495_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4185495_1"
+  },
+  {
+   "contentid": "3434800",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/93/4185493_image2_1.jpg",
+   "imgname": "2026 온천천 빛축제 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/93/4185493_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4185493_2"
+  },
+  {
+   "contentid": "3434800",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/94/4185494_image2_1.png",
+   "imgname": "2026 온천천 빛축제 (5).png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/94/4185494_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4185494_3"
+  },
+  {
+   "contentid": "3434800",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/91/4185491_image2_1.jpg",
+   "imgname": "2026 온천천 빛축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/91/4185491_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4185491_4"
+  },
+  {
+   "contentid": "3434800",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/72/3574272_image2_1.jpg",
+   "imgname": "2025 온천천 빛 축제 1",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/72/3574272_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3574272_5"
+  },
+  {
+   "contentid": "3434800",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/74/3574274_image2_1.jpg",
+   "imgname": "2025 온천천 빛 축제 3",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/74/3574274_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3574274_6"
+  }
+ ]
+}
