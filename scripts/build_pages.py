@@ -373,8 +373,7 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
     maps = ""
     if lat and lng:
         q = e(name)
-        maps = (f'<div class="maps"><a class="btn" href="https://map.naver.com/p/search/{q}" target="_blank" rel="noopener">네이버 지도</a>'
-                f'<a class="btn" href="https://map.kakao.com/link/map/{q},{e(lat)},{e(lng)}" target="_blank" rel="noopener">카카오맵</a>'
+        maps = (f'<div class="maps"><a class="btn" href="https://map.kakao.com/link/map/{q},{e(lat)},{e(lng)}" target="_blank" rel="noopener">카카오맵</a>'
                 f'<a class="btn" href="https://map.kakao.com/link/to/{q},{e(lat)},{e(lng)}" target="_blank" rel="noopener">길찾기</a></div>')
 
     prog_html = ""
