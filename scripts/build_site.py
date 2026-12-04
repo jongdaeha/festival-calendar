@@ -17,6 +17,7 @@ from __future__ import annotations
 import calendar
 import html
 import json
+import os
 import re
 import shutil
 from collections import Counter
@@ -58,6 +59,7 @@ h1{font-family:var(--f-display);font-weight:400;font-size:clamp(26px,5vw,36px);l
 .lead{color:var(--muted);margin:10px 0 0;max-width:70ch}
 h2{font-size:20px;margin:36px 0 12px} h3{font-size:16px;margin:24px 0 8px}
 .prose p,.prose li{max-width:70ch} .prose p{margin:0 0 14px}
+.prose li.sub{list-style:circle;margin-left:22px;font-size:14px}
 .prose blockquote{margin:0 0 14px;padding:4px 14px;border-left:3px solid var(--lantern);color:var(--muted)}
 .prose figure{margin:18px 0} .prose figure img{border-radius:12px;display:block} .prose figcaption{font-size:12px;color:var(--muted);margin-top:6px}
 .box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
@@ -86,6 +88,7 @@ h2{font-size:20px;margin:36px 0 12px} h3{font-size:16px;margin:24px 0 8px}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
 .sitefoot{margin-top:56px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .sitefoot nav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .sitefoot nav a{text-decoration:none} .sitefoot nav a:hover{text-decoration:underline}
+.tablewrap{overflow-x:auto;margin:0 0 18px;-webkit-overflow-scrolling:touch} .tablewrap table{margin:0;min-width:520px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 14px} th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top} th{background:var(--surface-2)}
 """
 
@@ -172,20 +175,39 @@ def inline(text: str) -> str:
 
 
 def markdown(md: str, fest_by_id: dict[str, dict]) -> str:
-    out, para, lst = [], [], None  # lst: ("ul"|"ol", [items])
+    out, para, lst, table = [], [], None, []  # lst: ("ul"|"ol", [items]), table: 표 줄들
+
+    def cells(row: str) -> list[str]:
+        return [c.strip() for c in row.strip().strip("|").split("|")]
 
     def flush() -> None:
-        nonlocal para, lst
+        nonlocal para, lst, table
         if para:
             out.append(f"<p>{inline(' '.join(para))}</p>")
             para = []
         if lst:
-            out.append(f"<{lst[0]}>" + "".join(f"<li>{inline(x)}</li>" for x in lst[1]) + f"</{lst[0]}>")
+            out.append(f"<{lst[0]}>" + "".join(
+                f'<li class="sub">{inline(x[2:])}</li>' if x.startswith("\t\t") else f"<li>{inline(x)}</li>" for x in lst[1])
+                + f"</{lst[0]}>")
             lst = None
+        if table:  # | 머리 | … |  /  |---|---|  /  | 값 | … |
+            rows = [r for r in table if not re.fullmatch(r"\|?[\s:|-]+\|?", r)]
+            head, body = rows[0], rows[1:]
+            out.append('<div class="tablewrap"><table><thead><tr>' + "".join(f"<th>{inline(c)}</th>" for c in cells(head))
+                       + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in cells(r)) + "</tr>" for r in body)
+                       + "</tbody></table></div>")
+            table = []
 
     for raw in md.splitlines():
         line = raw.rstrip()
         s = line.strip()
+        if s.startswith("|"):
+            if not table:
+                flush()
+            table.append(s)
+            continue
+        if table:
+            flush()
         if not s:
             flush()
             continue
@@ -211,7 +233,8 @@ def markdown(md: str, fest_by_id: dict[str, dict]) -> str:
             if not lst or lst[0] != kind:
                 flush()
                 lst = (kind, [])
-            lst[1].append(m.group(2))
+            indented = len(line) - len(line.lstrip()) >= 2  # 들여쓴 줄은 하위 항목
+            lst[1].append(("\t\t" if indented else "") + m.group(2))
         else:
             if lst:
                 flush()
@@ -457,7 +480,7 @@ def load_posts() -> list[dict]:
         if p.name.startswith("_"):
             continue
         meta, body = front_matter(p.read_text(encoding="utf-8"))
-        if meta.get("draft", "").lower() in ("true", "yes", "1"):
+        if meta.get("draft", "").lower() in ("true", "yes", "1") and not os.environ.get("PREVIEW_DRAFTS"):
             continue
         if not re.fullmatch(r"[a-z0-9-]+", p.stem):
             print(f"  블로그 글 파일 이름은 영문 소문자·숫자·- 만 써 주세요: {p.name} (건너뜀)")
