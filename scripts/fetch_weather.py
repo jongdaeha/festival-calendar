@@ -156,9 +156,26 @@ def main() -> None:
     # 중기: 06시·18시 발표
     mbase = (today, "1800") if hm >= "1810" else (today, "0600") if hm >= "0610" else (today - timedelta(days=1), "1800")
     tmfc = mbase[0].strftime("%Y%m%d") + mbase[1]
+    errors: list[str] = []
+    # 중기예보 발표시각 확인: 최근 발표부터 거슬러 올라가며 자료가 있는 tmFc 를 쓴다 (결과는 파일에 남김)
+    probe: list[str] = []
+    cands = [tmfc]
+    for _ in range(3):
+        cands.append((datetime.strptime(cands[-1], "%Y%m%d%H%M") - timedelta(hours=12)).strftime("%Y%m%d%H%M"))
+    for c in cands:
+        for url, rid in ((MID_LAND, "11B00000"), (MID_TA, "11B10101"), (MID_LAND.replace("getMidLandFcst", "getMidFcst"), "108")):
+            params = {"regId": rid, "tmFc": c} if "getMidFcst" not in url else {"stnId": rid, "tmFc": c}
+            try:
+                n = len(get(url, params, key))
+                probe.append(f"{url.rsplit('/', 1)[1]} {c}: {n}건")
+            except RuntimeError as err:
+                probe.append(f"{url.rsplit('/', 1)[1]} {c}: {err}")
+        if probe[-3].endswith("건") and probe[-2].endswith("건"):
+            tmfc = c
+            break
+    mdate = datetime.strptime(tmfc[:8], "%Y%m%d").date()
 
     result: dict[str, dict[str, dict]] = {d.isoformat(): {} for d in days}
-    errors: list[str] = []
     land_cache: dict[str, dict] = {}
     for region, (lat, lng, land_id, ta_id) in REGIONS.items():
         got: dict[str, dict] = {}
@@ -176,7 +193,7 @@ def main() -> None:
             if not land_cache[land_id].get("regId") or not ta.get("regId"):
                 errors.append(f"중기 {region}: 빈 응답 (구역 {land_id} / 지점 {ta_id})")
             for d in need:
-                if (w := mid_day(land_cache[land_id], ta, (d - mbase[0]).days)):
+                if (w := mid_day(land_cache[land_id], ta, (d - mdate).days)):
                     got[d.isoformat()] = w
         except (RuntimeError, KeyError, ValueError) as err:
             errors.append(f"중기 {region}: {err}")
@@ -188,12 +205,12 @@ def main() -> None:
     if not filled and OUT.exists():
         print(f"날씨: 받은 예보가 없어 기존 파일 유지. 오류 {errors[:3]}")
         old = json.loads(OUT.read_text(encoding="utf-8"))
-        old["errors"] = errors[:20]
+        old["errors"], old["midProbe"] = errors[:20], probe
         OUT.write_text(json.dumps(old, ensure_ascii=False, indent=1), encoding="utf-8")
         return
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"updatedAt": now.isoformat(timespec="minutes"), "shortBase": f"{sbase[0]} {sbase[1]}",
-                               "midBase": tmfc, "days": result, "errors": errors[:20]}, ensure_ascii=False, indent=1), encoding="utf-8")
+                               "midBase": tmfc, "days": result, "errors": errors[:20], "midProbe": probe}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"날씨: {len(days)}일 × 지역 {filled}건 저장, 오류 {len(errors)}건")
 
 
