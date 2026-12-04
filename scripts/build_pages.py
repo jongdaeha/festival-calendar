@@ -422,6 +422,8 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
 
     hero_bg = f"url('{e(cover)}'), linear-gradient(135deg,{g1},{g2})" if cover else f"linear-gradient(135deg,{g1},{g2})"
     og_img = f"{SITE}{og}" if og else cover
+    kogl = "1" if c.get("cpyrhtDivCd") == "Type1" else "3"
+    hero_credit = f'<span class="credit">사진: 한국관광공사 (공공누리 제{kogl}유형)</span>' if cover else ""
     og_meta = ""
     if og_img:
         og_meta = (f'<meta property="og:image" content="{e(og_img)}">'
@@ -464,6 +466,8 @@ a{{color:inherit}} img{{max-width:100%}}
 .logo{{font-family:var(--f-display);font-size:20px;text-decoration:none}} .logo b{{color:var(--lantern);font-weight:400}}
 .top .sp{{flex:1}} .top a.back{{font-size:13px;opacity:.85;text-decoration:none}}
 .hero{{height:clamp(220px,42vw,380px);background:{hero_bg};background-size:cover;background-position:center;position:relative}}
+.hero .credit{{position:absolute;top:10px;right:max(12px,env(safe-area-inset-right,0px));z-index:1;font-size:11px;line-height:1.4;color:#fff;
+  background:rgba(0,0,0,.45);border-radius:6px;padding:2px 8px}}
 .hero::after{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.55))}}
 .head{{margin-top:-64px;position:relative;z-index:1;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px}}
 .crumbs{{font-size:12px;color:var(--muted);margin:0 0 6px}} .crumbs a{{text-decoration:none}}
@@ -513,7 +517,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="/">가볼<b>까</b></a><span class="sp"></span><a class="back" href="/">← 축제 캘린더</a></div></header>
-<div class="hero" role="img" aria-label="{e(name)} 대표 사진"></div>
+<div class="hero" role="img" aria-label="{e(name)} 대표 사진">{hero_credit}</div>
 <main class="wrap">
   <div class="head">
     <p class="crumbs"><a href="/">가볼까</a> › {hub_link(region_path, f"{f['region']} 축제")} › {hub_link(f"/theme/{f['theme']}/", th_name)}</p>
