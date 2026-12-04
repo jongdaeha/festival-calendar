@@ -63,7 +63,6 @@ SHARE_CSS = r"""
 SHARE_JS = r"""<script>
 (function(){
   var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
-\| 가볼까$/,'');
   function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
   function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
     try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
