@@ -34,6 +34,32 @@ DETAIL_DIR = ROOT / "data" / "details"
 # 내년 같은 축제를 찾는 검색으로 들어온 사람에게 '끝났어요 + 지금 갈 만한 축제'를 보여주기 위해서. API 호출은 없다.
 ARCHIVE_PATH = ROOT / "data" / "archive.json"
 ARCHIVE_DAYS = 400
+WEATHER_PATH = ROOT / "data" / "weather.json"  # scripts/fetch_weather.py 가 매일 새벽 저장
+
+
+def load_weather(today: str) -> dict[str, dict[str, dict]]:
+    """이번 주말(오늘 이후) 날짜만 {날짜: {지역: 예보}} 로. 파일이 없거나 지난 주말 것이면 빈 dict."""
+    try:
+        days = json.loads(WEATHER_PATH.read_text(encoding="utf-8")).get("days", {})
+    except (OSError, ValueError):
+        return {}
+    t = date.fromisoformat(today)
+    sat = t - timedelta(days=1) if t.weekday() == 6 else t + timedelta(days=(5 - t.weekday()) % 7)
+    want = {sat.isoformat(), (sat + timedelta(days=1)).isoformat()}
+    return {k: v for k, v in sorted(days.items()) if k in want and k >= today and v}
+
+
+def wx_text(w: dict) -> str:
+    pop = f" · ☂{w['pop']}%" if w.get("pop") else ""
+    return f"{w['icon']} {w['sky']} {w['min']}~{w['max']}°{pop}"
+
+
+def wx_day(d: str) -> str:
+    x = date.fromisoformat(d)
+    return f"{'월화수목금토일'[x.weekday()]} {x.month}.{x.day}"
+
+
+WX: dict[str, dict[str, dict]] = {}  # main() 에서 채움
 OUT_DIR = ROOT / "festival"
 MAX_FETCH_PER_RUN = 200  # 한 번 실행에 상세를 새로 받는 축제 수 상한 (축제당 호출 3번)
 
@@ -485,6 +511,12 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
         ended_html = f'<div class="ended"><b>{kdate(f["end"])}에 끝난 축제예요.</b>{more}</div>'
         if rel_html:
             rel_html = rel_html.replace("함께 가볼 만한 축제", "지금 갈 만한 비슷한 축제")
+    wx_html = ""
+    wx_rows = [(d, w[f["region"]]) for d, w in WX.items() if f["region"] in w and f["start"] <= d <= f["end"]]
+    if wx_rows:
+        wx_html = (f'<div class="wx"><b>이번 주말 날씨 · {e(f["region"])}</b>'
+                   + "".join(f'<span><em>{wx_day(d)}</em>{e(wx_text(w))}</span>' for d, w in wx_rows)
+                   + '<small>기상청 예보 · 매일 새벽 갱신. 지역 대표 지점 기준이라 축제 장소와 다를 수 있어요.</small></div>')
     save_btn = f'<button type="button" class="btn sbtn save" data-save="{e(f["id"])}" aria-pressed="false">♡ 찜하기</button>'
     share_html = SHARE_HTML.replace("</div>", save_btn + "</div>")
     return f"""<!doctype html>
@@ -560,6 +592,8 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .rel{{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}}
 .rel a{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}}
 .rel a:hover{{border-color:var(--lantern)}} .rel span{{font-size:12px;color:var(--muted)}}
+.wx{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;display:flex;flex-direction:column;gap:2px;font-size:14px}}
+.wx b{{font-size:14px;margin-bottom:2px}} .wx em{{font-style:normal;color:var(--muted);display:inline-block;width:52px}} .wx small{{color:var(--muted);font-size:11px;margin-top:4px}}
 .ended{{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:12px 16px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px;font-size:14px}}
 .ended b{{font-size:15px}} .ended span{{color:var(--muted)}} .ended .next{{font-weight:700;color:var(--lantern);text-decoration:none}}
 .cta{{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}}
@@ -581,6 +615,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
     <div class="chips"><span class="chip dd" id="dday">{"종료" if ended else ""}</span><span class="chip th">{e(th_name)}</span><span class="chip">{e(f['region'])}</span>{'<span class="chip">무료</span>' if f.get('free') is True else ''}</div>
     {share_html}
     <dl class="info">{info_html}</dl>
+    {wx_html}
     {maps}
     {cal_html}
   </div>
@@ -637,6 +672,7 @@ def main() -> None:
     import build_site  # 모아보기·블로그·소개 페이지 (API 호출 없음)
     from og_images import OgMaker  # 링크 공유 이미지 (바뀐 축제만 새로 그림)
     HUBS.update(build_site.hub_paths(items, today))
+    WX.update(load_weather(today))
     fetcher = Fetcher(key)
     og = OgMaker()
     for f in targets:

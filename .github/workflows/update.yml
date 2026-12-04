@@ -40,6 +40,7 @@ jobs:
           TOUR_API_KEY: ${{ secrets.TOUR_API_KEY }}
         run: |
           python scripts/fetch_festivals.py
+          python scripts/fetch_weather.py   # 이번 주말 지역별 날씨 (실패해도 계속)
           python scripts/build_pages.py
 
       - name: 바뀐 데이터 커밋

@@ -66,6 +66,10 @@ h2{font-size:20px;margin:36px 0 12px} h3{font-size:16px;margin:24px 0 8px}
 .intro{margin-top:18px}
 .intro p{margin:0 0 10px} .intro p:last-child{margin:0}
 .summary{margin-top:14px;font-size:14px;color:var(--muted)}
+.wxgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.wxgrid div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:13px;display:flex;flex-direction:column;gap:1px}
+.wxgrid b{font-size:14px}.wxgrid b small{font-weight:400;color:var(--muted);font-size:11px}.wxgrid em{font-style:normal;color:var(--muted);margin-right:4px}.wxgrid i{font-style:normal;color:var(--muted);font-size:11px}
+.wxnote{font-size:12px;color:var(--muted);margin-top:6px}
 .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-width:96px}
 .stat small{display:block;font-size:12px;color:var(--muted)} .stat b{font-size:20px}
@@ -649,7 +653,7 @@ def weekend_page(items: list[dict], today: str, has_blog: bool) -> tuple[str, st
     trail = [("가볼까", "/"), ("이번 주말 축제", path)]
     body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>이번 주말 축제 · {span}</h1><p class="lead">{e(summary)}</p>{bp.SHARE_HTML}'
             + stats_html([("이번 주말", len(fs)), ("새로 시작", len(new)), ("마지막 주말", len(ending)), ("무료", len(free))])
-            + "</div>")
+            + "</div><!--wx-->")
     if new:
         body += f"<h2>이번 주말 새로 시작 <small>({len(new)})</small></h2>" + fest_list(new, today)
     if ending:
@@ -659,6 +663,18 @@ def weekend_page(items: list[dict], today: str, has_blog: bool) -> tuple[str, st
     by_region: dict[str, list] = {}
     for f in sorted(fs, key=lambda f: f["start"]):
         by_region.setdefault(f["region"], []).append(f)
+    wx = bp.load_weather(today)
+    if wx and by_region:
+        cells = ""
+        for region in sorted(by_region, key=lambda r: -len(by_region[r])):
+            rows = "".join(f'<span title="{e(w[region]["sky"])}"><em>{bp.wx_day(d)[0]}</em>{w[region]["icon"]} {w[region]["min"]}~{w[region]["max"]}°'
+                           + (f' <i>☂{w[region]["pop"]}%</i>' if w[region].get("pop") else "") + "</span>"
+                           for d, w in wx.items() if region in w)
+            if rows:
+                cells += f"<div><b>{e(region)} <small>축제 {len(by_region[region])}곳</small></b>{rows}</div>"
+        if cells:
+            body = body.replace("<!--wx-->", '<h2>지역별 주말 날씨</h2><div class="wxgrid">' + cells + '</div>'
+                                '<p class="wxnote">기상청 예보(매일 새벽 갱신) · 지역 대표 지점 기준 · ☂ 강수확률</p>')
     body += "<h2>지역별 전체</h2>"
     for region in sorted(by_region, key=lambda r: -len(by_region[r])):
         body += f"<h3>{e(region)} <small>({len(by_region[region])})</small></h3>" + fest_list(by_region[region], today)
