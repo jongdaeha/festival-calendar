@@ -78,7 +78,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .theme.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 .theme small{font-size:11px;opacity:.6;font-variant-numeric:tabular-nums}
 .theme{white-space:nowrap;flex:none}
-@media (max-width:640px){#themes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}#themes::-webkit-scrollbar{display:none}}
+@media (max-width:640px){
+  /* 휴대폰: 테마 칩을 옆으로 숨기지 않고 여러 줄로 다 보여준다. 줄이 늘어 고정 바가 화면을 가리지 않게 고정은 푼다 */
+  #themes{gap:6px}
+  #themes .theme{padding:4px 10px;font-size:12px}
+  .filters{position:static}
+}
 select,.search input{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
 .search{margin-left:auto;flex:0 1 240px;min-width:0}
 @media (max-width:640px){.search{margin-left:0;flex:1 1 100%}}
