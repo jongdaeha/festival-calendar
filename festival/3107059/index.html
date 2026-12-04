@@ -71,6 +71,8 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
+.ended{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:12px 16px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px;font-size:14px}
+.ended b{font-size:15px} .ended span{color:var(--muted)} .ended .next{font-weight:700;color:var(--lantern);text-decoration:none}
 .cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
 .cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
@@ -95,12 +97,14 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <div class="head">
     <p class="crumbs"><a href="/">가볼까</a> › <a href="/region/seoul/">서울 축제</a> › 전통·역사</p>
     <h1>2026 숭례문 파수의식</h1>
+    
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">전통·역사</span><span class="chip">서울</span><span class="chip">무료</span></div>
     <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button><button type="button" class="btn sbtn save" data-save="3107059" aria-pressed="false">♡ 찜하기</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.1.1(목) ~ 2026.12.31(목) · 365일간</dd></div><div><dt>운영 시간</dt><dd>10:00~15:40</dd></div><div><dt>장소</dt><dd>숭례문 광장</dd></div><div><dt>주소</dt><dd>서울특별시 중구 세종대로 40 (남대문로4가)</dd></div><div><dt>요금</dt><dd>무료</dd></div><div><dt>문의</dt><dd>02-3789-7402</dd></div><div><dt>홈페이지</dt><dd><a href="https://www.royalguard.kr" target="_blank" rel="noopener">www.royalguard.kr</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/2026 숭례문 파수의식,37.55992837962214,126.97536090852309" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 숭례문 파수의식,37.55992837962214,126.97536090852309" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=2026+%EC%88%AD%EB%A1%80%EB%AC%B8+%ED%8C%8C%EC%88%98%EC%9D%98%EC%8B%9D&amp;dates=20260101%2F20270101&amp;location=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+%EC%A4%91%EA%B5%AC+%EC%84%B8%EC%A2%85%EB%8C%80%EB%A1%9C+40+%28%EB%82%A8%EB%8C%80%EB%AC%B8%EB%A1%9C4%EA%B0%80%29&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F3107059%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/3107059/event.ics" download="3107059.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
   </div>
+  
   <section class="about"><h2>축제 소개</h2><p>숭례문을 지키는 &#x27;숭례문 파수의식&#x27; 은 월요일은 공식 휴무일이며, 월요일 제외 매일 10:00~15:40 운영된다. 파수(把守)란 도성(都城)을 수비하는 것으로 조선시대 중요한 군례의식의 하나이다. 조선시대 도성수비는 가장 중요한 문제였으며, 특히 선조 때 임진왜란과 병자호란 등을 겪으면서 심각한 문제로 대두되었다. 파수의식은 인정과 파루에 도성문을 열고 닫는 도성문 개폐의식과 순라의식 등을 연결하는 조선시대 군례의식으로 중앙군제 중 그 위치와 역할 등을 고려해보면 궁성을 수위하는 것 못지않게 중요한 의식이다. &#x27;숭례문 파수의식&#x27; 행사 절차는 파수군들이 근무지인 숭례문 앞에 도열, 파루를 알리는 금루관이 등장하며 이후 나각과 나발의 신호가 울린다. 호군의 명령에 따라 파수군은 숭례문 개문의식을 진행한다. 이후 숭례문을 수위하는 파수의식이 시작되며 1대파수군과 2대파수군의 근무교대 후 파수의식을 진행한다. 이후 6회의 교대의식 및 파수의식을 진행하며 이후 호군의 명령에 따라 파수군은 숭례문 폐문의식을 진행한다.</p></section>
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">숭례문 파수의식</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>숭례문 파수군들의 순라의식</span><span>숭례문 개폐의식</span><span>원데이!순라군 등</span></div></div></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/00/4001600_image2_1.jpg" alt="2026 숭례문 파수의식 (2).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/01/4001601_image2_1.jpg" alt="2026 숭례문 파수의식 (3).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>

@@ -30,6 +30,10 @@ import fetch_festivals as api  # noqa: E402
 ROOT = api.ROOT
 SITE = "https://gabolkka.com"
 DETAIL_DIR = ROOT / "data" / "details"
+# 끝나서 목록(festivals.json)에서 빠진 축제도 페이지를 이만큼 남겨 둔다.
+# 내년 같은 축제를 찾는 검색으로 들어온 사람에게 '끝났어요 + 지금 갈 만한 축제'를 보여주기 위해서. API 호출은 없다.
+ARCHIVE_PATH = ROOT / "data" / "archive.json"
+ARCHIVE_DAYS = 400
 OUT_DIR = ROOT / "festival"
 MAX_FETCH_PER_RUN = 200  # 한 번 실행에 상세를 새로 받는 축제 수 상한 (축제당 호출 3번)
 
@@ -327,7 +331,21 @@ def related(items: list[dict], f: dict, today: str, n: int = 4) -> list[dict]:
     same_region = [x for x in cands if x["region"] == f["region"]]
     same_theme = [x for x in cands if f["theme"] in x.get("tags", [x["theme"]]) and x not in same_region]
     picked = (sorted(same_region, key=lambda x: x["start"]) + sorted(same_theme, key=lambda x: x["start"]))[:n]
+    if len(picked) < n:  # 모자라면 곧 열리는 축제로 채운다
+        picked += sorted((x for x in cands if x not in picked), key=lambda x: x["start"])[:n - len(picked)]
     return picked
+
+
+def base_name(name: str) -> str:
+    """'제9회 전주가족영화제 2026' → '전주가족영화제' (회차·연도·괄호·띄어쓰기를 빼고 비교)"""
+    return re.sub(r"제?\s*\d+\s*회|\d{4}\s*년?|\([^)]*\)|\s", "", name)
+
+
+def next_edition(f: dict, items: list[dict], today: str) -> dict | None:
+    """끝난 축제의 다음 회차가 다른 번호로 올라와 있으면 찾는다."""
+    b = base_name(f["name"])
+    c = [x for x in items if x["id"] != f["id"] and x["start"] > f["end"] and x["end"] >= today and base_name(x["name"]) == b]
+    return min(c, key=lambda x: x["start"]) if c else None
 
 
 def ics(f: dict, addr: str, url: str) -> str:
@@ -380,7 +398,7 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
     period = f"{kdate(f['start'])} ~ {kdate(f['end'])}" if f["start"] != f["end"] else kdate(f["start"])
     short_place = " ".join(addr.split()[:2]) if addr else f["region"]
     desc_src = overview or f"{period} {short_place}에서 열리는 {name}."
-    description = f"{period} · {short_place}. " + re.sub(r"\s+", " ", desc_src)[:110]
+    description = ("종료 · " if f["end"] < today else "") + f"{period} · {short_place}. " + re.sub(r"\s+", " ", desc_src)[:110]
     url = f"{SITE}/festival/{f['id']}/"
     title = f"{name} {year} 일정·요금·프로그램 | 가볼까"
 
@@ -457,6 +475,16 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
     notice_html = f'<p class="notice">ⓘ {e(notice)}</p>' if notice else ""
     overview_html = "".join(f"<p>{e(p)}</p>" for p in re.split(r"\n+", overview) if p.strip())
 
+    ended = f["end"] < today
+    ended_html = ""
+    if ended:
+        cal_html = ""  # 지난 일정은 캘린더에 넣을 이유가 없다
+        nxt = next_edition(f, items, today)
+        more = (f'<a class="next" href="/festival/{e(nxt["id"])}/">다음 일정 보기: {e(nxt["name"])} ({kdate(nxt["start"])}~) →</a>' if nxt
+                else '<span>다음 일정이 관광공사에 올라오면 가볼까에도 바로 반영돼요. 아래에서 지금 갈 만한 축제를 골라 보세요.</span>')
+        ended_html = f'<div class="ended"><b>{kdate(f["end"])}에 끝난 축제예요.</b>{more}</div>'
+        if rel_html:
+            rel_html = rel_html.replace("함께 가볼 만한 축제", "지금 갈 만한 비슷한 축제")
     save_btn = f'<button type="button" class="btn sbtn save" data-save="{e(f["id"])}" aria-pressed="false">♡ 찜하기</button>'
     share_html = SHARE_HTML.replace("</div>", save_btn + "</div>")
     return f"""<!doctype html>
@@ -532,6 +560,8 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .rel{{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}}
 .rel a{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}}
 .rel a:hover{{border-color:var(--lantern)}} .rel span{{font-size:12px;color:var(--muted)}}
+.ended{{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:12px 16px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px;font-size:14px}}
+.ended b{{font-size:15px}} .ended span{{color:var(--muted)}} .ended .next{{font-weight:700;color:var(--lantern);text-decoration:none}}
 .cta{{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}}
 .cta-q{{margin:0;color:var(--muted);font-size:14px}} .cta .share{{margin:0;justify-content:center}}
 .cta a{{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}}
@@ -547,16 +577,18 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
   <div class="head">
     <p class="crumbs"><a href="/">가볼까</a> › {hub_link(region_path, f"{f['region']} 축제")} › {hub_link(f"/theme/{f['theme']}/", th_name)}</p>
     <h1>{e(name)}</h1>
-    <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">{e(th_name)}</span><span class="chip">{e(f['region'])}</span>{'<span class="chip">무료</span>' if f.get('free') is True else ''}</div>
+    {ended_html}
+    <div class="chips"><span class="chip dd" id="dday">{"종료" if ended else ""}</span><span class="chip th">{e(th_name)}</span><span class="chip">{e(f['region'])}</span>{'<span class="chip">무료</span>' if f.get('free') is True else ''}</div>
     {share_html}
     <dl class="info">{info_html}</dl>
     {maps}
     {cal_html}
   </div>
+  {rel_html if ended else ""}
   <section class="about"><h2>축제 소개</h2>{notice_html}{overview_html or '<p>소개 정보가 아직 없어요.</p>'}</section>
   {prog_html}
   {gallery}
-  {rel_html}
+  {"" if ended else rel_html}
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a>{hub_link(region_path, f"{f['region']} 축제") if region_path in HUBS else ""}<a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 {e(today)}<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
@@ -621,14 +653,28 @@ def main() -> None:
         (out.parent / "event.ics").write_text(ics(f, addr, f"{SITE}/festival/{f['id']}/"), encoding="utf-8", newline="")
 
     if not args.only:
-        keep = {f["id"] for f in items}
+        # 목록에서 빠진(끝난) 축제: 저장해 둔 정보와 상세로 페이지를 계속 만든다
+        archive = json.loads(ARCHIVE_PATH.read_text(encoding="utf-8")) if ARCHIVE_PATH.exists() else {}
+        current = {f["id"] for f in items}
+        cut = (date.fromisoformat(today) - timedelta(days=ARCHIVE_DAYS)).isoformat()
+        archive = {k: v for k, v in archive.items() if k not in current and v["end"] >= cut}
+        archived = [a for a in archive.values() if (DETAIL_DIR / f"{a['id']}.json").exists()]
+        for f in archived:
+            d = json.loads((DETAIL_DIR / f"{f['id']}.json").read_text(encoding="utf-8"))
+            th_name, g1, _ = THEME.get(f["theme"], THEME["etc"])
+            out = OUT_DIR / f["id"] / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(render(f, d, items, today, og.festival(f, th_name, g1)), encoding="utf-8")
+        archive.update({f["id"]: f for f in items})  # 오늘 목록도 넣어 둔다 (내일 빠지면 보관 목록이 됨)
+        ARCHIVE_PATH.write_text(json.dumps(dict(sorted(archive.items())), ensure_ascii=False, indent=0), encoding="utf-8")
+        keep = current | {f["id"] for f in archived}
         removed = 0
         for page_dir in OUT_DIR.iterdir() if OUT_DIR.exists() else []:
             if page_dir.is_dir() and page_dir.name not in keep:
                 shutil.rmtree(page_dir)
                 removed += 1
-        write_sitemap(items, today, build_site.build(items, today, og))
-        print(f"  목록에서 빠진 축제 페이지 {removed}개 삭제, sitemap.xml 갱신")
+        write_sitemap(items + archived, today, build_site.build(items, today, og))
+        print(f"  끝나서 목록에서 빠진 축제 페이지 {len(archived)}개 유지, 보관 기간 지난 페이지 {removed}개 삭제, sitemap.xml 갱신")
     og.finish(prune_prefix=None if args.only else "festival/")
     print(f"  공유 이미지 새로 그림 {og.drawn}장")
     data_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")

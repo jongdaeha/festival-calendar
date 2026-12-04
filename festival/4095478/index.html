@@ -71,6 +71,8 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
+.ended{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:12px 16px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px;font-size:14px}
+.ended b{font-size:15px} .ended span{color:var(--muted)} .ended .next{font-weight:700;color:var(--lantern);text-decoration:none}
 .cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
 .cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
@@ -95,12 +97,14 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <div class="head">
     <p class="crumbs"><a href="/">가볼까</a> › <a href="/region/busan/">부산 축제</a> › <a href="/theme/sport/">걷기·달리기</a></p>
     <h1>부산브릿지마라톤</h1>
+    
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">걷기·달리기</span><span class="chip">부산</span></div>
     <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button><button type="button" class="btn sbtn save" data-save="4095478" aria-pressed="false">♡ 찜하기</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.12.6(일) · 1일간</dd></div><div><dt>운영 시간</dt><dd>07:30 (종료 시간은 코스별로 상이함)</dd></div><div><dt>장소</dt><dd>부산 벡스코 제1전시장</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 APEC로 55 (우동)</dd></div><div><dt>요금</dt><dd>풀코스 80,000원 · 10㎞ 60,000원</dd></div><div><dt>주최</dt><dd>부산광역시, 대한육상연맹, KNN</dd></div><div><dt>문의</dt><dd>070-4111-5620</dd></div><div><dt>홈페이지</dt><dd><a href="https://공식" target="_blank" rel="noopener">공식</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/부산브릿지마라톤,35.1690637155,129.1360182683" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/부산브릿지마라톤,35.1690637155,129.1360182683" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EB%B6%80%EC%82%B0%EB%B8%8C%EB%A6%BF%EC%A7%80%EB%A7%88%EB%9D%BC%ED%86%A4&amp;dates=20261206%2F20261207&amp;location=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+APEC%EB%A1%9C+55+%28%EC%9A%B0%EB%8F%99%29&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F4095478%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/4095478/event.ics" download="4095478.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
   </div>
+  
   <section class="about"><h2>축제 소개</h2><p>부산브릿지마라톤은 아름다운 해양 도시 부산의 매력을 만끽할 수 있는 러닝 축제이다.  행사 집결지는 부산의 랜드마크인 벡스코 제1전시장이며, 전국의 러너들이 모여 활기찬 열기를 나누는 화합의 장이다. 대회 종목은 자신의 체력과 목표에 맞추어 선택할 수 있도록 구성되어 있다. 자신의 한계에 도전하는 풀코스와 누구나 건강하게 즐길 수 있는 10㎞로 운영된다. 특히 풀코스의 경우, 안전하고 내실 있는 대회를 위해 타 대회 공식 기록증 기준 4시간 30분 이내의 완주 기록을 소지해야하며  10㎞ 코스는 만 18세 이상의 건강한 남녀라면 누구나 참여할 수 있다.</p></section>
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>풀코스 마라톤 대회</span><span>10㎞ 로드레이스 대회</span></div></div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>협찬사 이벤트</span><span>사전 웜업 퍼포먼스</span><span>개회식</span><span>포토존 운영 등</span></div></div></div></div></div></section>
   
