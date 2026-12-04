@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2933428@gabolkka.com
+DTSTAMP:20261120T161246
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+SUMMARY:울산 성남동 눈꽃축제
+LOCATION:울산광역시 중구 젊음의거리 15 (성남동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2933428/
+URL:https://gabolkka.com/festival/2933428/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3552019@gabolkka.com
+DTSTAMP:20260922T135644
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261108
+SUMMARY:2026 뷰티썸 수원
+LOCATION:경기도 수원시 영통구 광교중앙로 140 (하동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3552019/
+URL:https://gabolkka.com/festival/3552019/
+END:VEVENT
+END:VCALENDAR

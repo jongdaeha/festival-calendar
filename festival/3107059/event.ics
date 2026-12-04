@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3107059@gabolkka.com
+DTSTAMP:20260119T155233
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+SUMMARY:2026 숭례문 파수의식
+LOCATION:서울특별시 중구 세종대로 40 (남대문로4가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3107059/
+URL:https://gabolkka.com/festival/3107059/
+END:VEVENT
+END:VCALENDAR

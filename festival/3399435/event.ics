@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3399435@gabolkka.com
+DTSTAMP:20261020T101744
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:2026 안성맞춤 상설공연 “톡톡달콤 페스티벌”
+LOCATION:경기도 안성시 죽산면 용설호수길 101
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3399435/
+URL:https://gabolkka.com/festival/3399435/
+END:VEVENT
+END:VCALENDAR

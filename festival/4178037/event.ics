@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4178037@gabolkka.com
+DTSTAMP:20261126T170204
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261209
+SUMMARY:서울한국춤페스티벌
+LOCATION:서울특별시 중구 퇴계로34길 28 (필동2가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4178037/
+URL:https://gabolkka.com/festival/4178037/
+END:VEVENT
+END:VCALENDAR

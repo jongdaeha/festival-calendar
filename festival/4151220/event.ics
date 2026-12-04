@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4151220@gabolkka.com
+DTSTAMP:20261112T193037
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:2026년 제7회 김치의 날 X 제4회 위킴 페스티벌
+LOCATION:서울특별시 서초구 강남대로 27 (양재동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4151220/
+URL:https://gabolkka.com/festival/4151220/
+END:VEVENT
+END:VCALENDAR

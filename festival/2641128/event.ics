@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2641128@gabolkka.com
+DTSTAMP:20261126T105335
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270104
+SUMMARY:수성빛예술제
+LOCATION:대구광역시 수성구 무학로 112 (두산동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2641128/
+URL:https://gabolkka.com/festival/2641128/
+END:VEVENT
+END:VCALENDAR

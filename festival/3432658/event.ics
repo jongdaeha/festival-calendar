@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3432658@gabolkka.com
+DTSTAMP:20261116T163511
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270101
+SUMMARY:함평 겨울빛축제
+LOCATION:전남광주통합특별시 함평군 함평읍 곤재로 27
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3432658/
+URL:https://gabolkka.com/festival/3432658/
+END:VEVENT
+END:VCALENDAR

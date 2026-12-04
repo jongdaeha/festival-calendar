@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3401306@gabolkka.com
+DTSTAMP:20261105T101546
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:김포 해병대 문화축제 in 대명항
+LOCATION:경기도 김포시 대곶면 대명항1로 110-36
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3401306/
+URL:https://gabolkka.com/festival/3401306/
+END:VEVENT
+END:VCALENDAR

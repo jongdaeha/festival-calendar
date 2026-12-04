@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3478890@gabolkka.com
+DTSTAMP:20260630T184428
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20261108
+SUMMARY:2026 금남로 차 없는 거리 ‘걷자잉’
+LOCATION:전남광주통합특별시 동구 금남로 245 (금남로1가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3478890/
+URL:https://gabolkka.com/festival/3478890/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2809535@gabolkka.com
+DTSTAMP:20260127T161947
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+SUMMARY:남산봉수의식 등 전통문화행사
+LOCATION:서울특별시 종로구 종로 54 (관철동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2809535/
+URL:https://gabolkka.com/festival/2809535/
+END:VEVENT
+END:VCALENDAR

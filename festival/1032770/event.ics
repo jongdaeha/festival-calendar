@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-1032770@gabolkka.com
+DTSTAMP:20261103T143055
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20261227
+SUMMARY:부산국제매직페스티벌
+LOCATION:부산광역시 해운대구 수영강변대로 120 (우동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/1032770/
+URL:https://gabolkka.com/festival/1032770/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3569496@gabolkka.com
+DTSTAMP:20261117T172242
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:담그랑께 나누랑께
+LOCATION:전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3569496/
+URL:https://gabolkka.com/festival/3569496/
+END:VEVENT
+END:VCALENDAR

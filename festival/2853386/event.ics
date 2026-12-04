@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2853386@gabolkka.com
+DTSTAMP:20261015T102758
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261129
+SUMMARY:2026 단단단페스티벌
+LOCATION:강원특별자치도 강릉시 단오장길 1 (노암동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2853386/
+URL:https://gabolkka.com/festival/2853386/
+END:VEVENT
+END:VCALENDAR

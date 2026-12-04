@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-1882134@gabolkka.com
+DTSTAMP:20261102T151438
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270215
+SUMMARY:철원 한탄강 얼음트레킹 축제
+LOCATION:강원특별자치도 철원군 동송읍 장흥리 725
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/1882134/
+URL:https://gabolkka.com/festival/1882134/
+END:VEVENT
+END:VCALENDAR

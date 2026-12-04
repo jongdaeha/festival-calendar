@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2930662@gabolkka.com
+DTSTAMP:20261201T091410
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+SUMMARY:부안 설(雪)숭어축제
+LOCATION:전북특별자치도 부안군 부안읍 서외리
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2930662/
+URL:https://gabolkka.com/festival/2930662/
+END:VEVENT
+END:VCALENDAR

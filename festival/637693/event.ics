@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-637693@gabolkka.com
+DTSTAMP:20261028T171537
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261109
+SUMMARY:마산가고파국화축제
+LOCATION:경상남도 창원시 마산합포구 월남동1가
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/637693/
+URL:https://gabolkka.com/festival/637693/
+END:VEVENT
+END:VCALENDAR

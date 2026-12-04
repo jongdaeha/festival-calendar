@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2802702@gabolkka.com
+DTSTAMP:20261126T102844
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270210
+SUMMARY:포천백운계곡 동장군축제
+LOCATION:경기도 포천시 이동면 포화로 259
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2802702/
+URL:https://gabolkka.com/festival/2802702/
+END:VEVENT
+END:VCALENDAR

@@ -20,7 +20,8 @@ import os
 import re
 import shutil
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
+from urllib.parse import urlencode
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -281,7 +282,30 @@ def related(items: list[dict], f: dict, today: str, n: int = 4) -> list[dict]:
     return picked
 
 
-def render(f: dict, d: dict, items: list[dict], today: str) -> str:
+def ics(f: dict, addr: str, url: str) -> str:
+    """하루 종일 일정으로 넣는 캘린더 파일. 끝나는 날은 '다음 날'로 적는 게 규칙."""
+    def esc(t: str) -> str:
+        return re.sub(r"([,;\\])", r"\\\1", t or "").replace("\n", "\\n")
+    end_next = (date.fromisoformat(f["end"]) + timedelta(days=1)).strftime("%Y%m%d")
+    m = f.get("modified", "")
+    stamp = f"{m[:8]}T{m[8:14]}" if re.fullmatch(r"\d{14}", m) else f["start"].replace("-", "") + "T000000"
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//gabolkka.com//festival//KO", "CALSCALE:GREGORIAN",
+             "BEGIN:VEVENT", f"UID:festival-{f['id']}@gabolkka.com",
+             f"DTSTAMP:{stamp}",  # 매일 바뀌지 않게 관광공사 수정 시각을 쓴다
+             f"DTSTART;VALUE=DATE:{f['start'].replace('-', '')}", f"DTEND;VALUE=DATE:{end_next}",
+             f"SUMMARY:{esc(f['name'])}", f"LOCATION:{esc(addr)}", f"DESCRIPTION:{esc('가볼까 축제 정보: ' + url)}",
+             f"URL:{url}", "END:VEVENT", "END:VCALENDAR"]
+    return "\r\n".join(lines) + "\r\n"
+
+
+def gcal_link(f: dict, addr: str, url: str) -> str:
+    end_next = (date.fromisoformat(f["end"]) + timedelta(days=1)).strftime("%Y%m%d")
+    q = urlencode({"action": "TEMPLATE", "text": f["name"], "dates": f"{f['start'].replace('-', '')}/{end_next}",
+                   "location": addr, "details": f"가볼까 축제 정보: {url}"})
+    return f"https://calendar.google.com/calendar/render?{q}"
+
+
+def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str:
     c, it = d.get("common", {}), d.get("intro", {})
     name = f["name"]
     year = f["start"][:4]
@@ -373,6 +397,14 @@ def render(f: dict, d: dict, items: list[dict], today: str) -> str:
             for x in rel) + "</div></section>"
 
     hero_bg = f"url('{e(cover)}'), linear-gradient(135deg,{g1},{g2})" if cover else f"linear-gradient(135deg,{g1},{g2})"
+    og_img = f"{SITE}{og}" if og else cover
+    og_meta = ""
+    if og_img:
+        og_meta = (f'<meta property="og:image" content="{e(og_img)}">'
+                   + ('<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' if og else "")
+                   + f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{e(og_img)}">')
+    cal_html = (f'<div class="maps cal"><a class="btn" href="{e(gcal_link(f, addr, url))}" target="_blank" rel="noopener">＋ 구글 캘린더</a>'
+                f'<a class="btn" href="/festival/{e(f["id"])}/event.ics" download="{e(f["id"])}.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>')
     notice_html = f'<p class="notice">ⓘ {e(notice)}</p>' if notice else ""
     overview_html = "".join(f"<p>{e(p)}</p>" for p in re.split(r"\n+", overview) if p.strip())
 
@@ -388,7 +420,7 @@ def render(f: dict, d: dict, items: list[dict], today: str) -> str:
 <meta property="og:title" content="{e(name)} {year} | 가볼까">
 <meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{url}">
-{f'<meta property="og:image" content="{e(cover)}">' if cover else ''}
+{og_meta}
 <meta property="og:locale" content="ko_KR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -418,7 +450,7 @@ h1{{font-family:var(--f-display);font-weight:400;font-size:clamp(26px,5vw,38px);
 dl.info{{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:18px 0 0}}
 dl.info div{{min-width:0}} dl.info dt{{font-size:12px;color:var(--muted)}} dl.info dd{{margin:0;font-weight:500;overflow-wrap:anywhere}}
 @media (max-width:600px){{dl.info{{grid-template-columns:1fr}}}}
-.maps{{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}}
+.maps{{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}} .maps.cal{{margin-top:8px}}
 .btn{{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px;font-size:13px;font-weight:700;text-decoration:none}}
 .btn:hover{{border-color:var(--lantern)}}
 section{{margin-top:34px}}
@@ -463,6 +495,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">{e(th_name)}</span><span class="chip">{e(f['region'])}</span>{'<span class="chip">무료</span>' if f.get('free') is True else ''}</div>
     <dl class="info">{info_html}</dl>
     {maps}
+    {cal_html}
   </div>
   <section class="about"><h2>축제 소개</h2>{notice_html}{overview_html or '<p>소개 정보가 아직 없어요.</p>'}</section>
   {prog_html}
@@ -512,8 +545,10 @@ def main() -> None:
         sys.exit(f"{args.only} 축제를 찾지 못했어요.")
 
     import build_site  # 모아보기·블로그·소개 페이지 (API 호출 없음)
+    from og_images import OgMaker  # 링크 공유 이미지 (바뀐 축제만 새로 그림)
     HUBS.update(build_site.hub_paths(items, today))
     fetcher = Fetcher(key)
+    og = OgMaker()
     for f in targets:
         d = fetcher.get(f)
         fee_text = d.get("intro", {}).get("usetimefestival", "")
@@ -521,7 +556,11 @@ def main() -> None:
             f["free"], f["fee"] = api.parse_fee(fee_text)
         out = OUT_DIR / f["id"] / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(render(f, d, items, today), encoding="utf-8")
+        th_name, g1, _ = THEME.get(f["theme"], THEME["etc"])
+        og_url = og.festival(f, th_name, g1)
+        out.write_text(render(f, d, items, today, og_url), encoding="utf-8")
+        addr = d.get("common", {}).get("addr1") or f["place"]
+        (out.parent / "event.ics").write_text(ics(f, addr, f"{SITE}/festival/{f['id']}/"), encoding="utf-8", newline="")
 
     if not args.only:
         keep = {f["id"] for f in items}
@@ -530,8 +569,10 @@ def main() -> None:
             if page_dir.is_dir() and page_dir.name not in keep:
                 shutil.rmtree(page_dir)
                 removed += 1
-        write_sitemap(items, today, build_site.build(items, today))
+        write_sitemap(items, today, build_site.build(items, today, og))
         print(f"  목록에서 빠진 축제 페이지 {removed}개 삭제, sitemap.xml 갱신")
+    og.finish(prune_prefix=None if args.only else "festival/")
+    print(f"  공유 이미지 새로 그림 {og.drawn}장")
     data_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"페이지 {len(targets)}개 생성 · 상세 새로 받음 {fetcher.fetched}건(API {fetcher.fetched * 3}회) · 저장본 재사용 {fetcher.reused}건")
 

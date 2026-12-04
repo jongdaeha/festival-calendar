@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4114621@gabolkka.com
+DTSTAMP:20260923T100608
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261111
+SUMMARY:2026 대한민국 제주정원문화박람회
+LOCATION:제주특별자치도 서귀포시 서호남로 19-30 (서호동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4114621/
+URL:https://gabolkka.com/festival/4114621/
+END:VEVENT
+END:VCALENDAR

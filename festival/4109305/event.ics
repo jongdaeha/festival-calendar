@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4109305@gabolkka.com
+DTSTAMP:20260909T161137
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20261108
+SUMMARY:달밤에체조 부산 챌린지
+LOCATION:부산광역시 부산진구 시민공원로 73 (범전동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4109305/
+URL:https://gabolkka.com/festival/4109305/
+END:VEVENT
+END:VCALENDAR

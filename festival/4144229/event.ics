@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4144229@gabolkka.com
+DTSTAMP:20261104T110619
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270301
+SUMMARY:MATERIALISM｜비야케 잉겔스 그룹 기획 전시
+LOCATION:서울특별시 중구 세종대로 119 (태평로1가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4144229/
+URL:https://gabolkka.com/festival/4144229/
+END:VEVENT
+END:VCALENDAR

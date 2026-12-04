@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2802077@gabolkka.com
+DTSTAMP:20261126T132127
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:2026 과학영재교육 페스티벌
+LOCATION:서울특별시 강남구 테헤란로7길 22 (역삼동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2802077/
+URL:https://gabolkka.com/festival/2802077/
+END:VEVENT
+END:VCALENDAR

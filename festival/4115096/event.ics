@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4115096@gabolkka.com
+DTSTAMP:20261029T125420
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:달려라부산 러닝페스티벌
+LOCATION:부산광역시 동구 이순신대로 164 (초량동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4115096/
+URL:https://gabolkka.com/festival/4115096/
+END:VEVENT
+END:VCALENDAR

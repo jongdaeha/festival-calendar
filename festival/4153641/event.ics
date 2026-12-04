@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4153641@gabolkka.com
+DTSTAMP:20261116T102303
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270111
+SUMMARY:2026 럭키칠곡 크리스마스 마켓
+LOCATION:경상북도 칠곡군 왜관읍 중앙로8길 10
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4153641/
+URL:https://gabolkka.com/festival/4153641/
+END:VEVENT
+END:VCALENDAR

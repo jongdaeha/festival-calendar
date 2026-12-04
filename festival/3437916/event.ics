@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3437916@gabolkka.com
+DTSTAMP:20261109T104906
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261226
+SUMMARY:크리스마스 빌리지 부산 2026
+LOCATION:부산광역시 해운대구 수영강변대로 120 (우동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3437916/
+URL:https://gabolkka.com/festival/3437916/
+END:VEVENT
+END:VCALENDAR

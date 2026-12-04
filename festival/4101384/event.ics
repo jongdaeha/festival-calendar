@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4101384@gabolkka.com
+DTSTAMP:20261116T131542
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270329
+SUMMARY:20세기 사진 거장전 - 빛\, 시간을 멈추다
+LOCATION:서울특별시 중구 세종대로21길 30 (태평로1가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4101384/
+URL:https://gabolkka.com/festival/4101384/
+END:VEVENT
+END:VCALENDAR

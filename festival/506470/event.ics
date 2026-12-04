@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-506470@gabolkka.com
+DTSTAMP:20261102T170820
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261111
+SUMMARY:김해분청도자기축제
+LOCATION:경상남도 김해시 장유로 551 (신문동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/506470/
+URL:https://gabolkka.com/festival/506470/
+END:VEVENT
+END:VCALENDAR

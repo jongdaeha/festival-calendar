@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4058556@gabolkka.com
+DTSTAMP:20260417T101807
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20261216
+SUMMARY:컬처라운지 경기\, 장(場)
+LOCATION:경기도 수원시 영통구 도청로 지하36 (이의동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4058556/
+URL:https://gabolkka.com/festival/4058556/
+END:VEVENT
+END:VCALENDAR

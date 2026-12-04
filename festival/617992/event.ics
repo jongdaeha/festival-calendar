@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-617992@gabolkka.com
+DTSTAMP:20260831T101143
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20261116
+SUMMARY:제16회 광주비엔날레
+LOCATION:전남광주통합특별시 북구 비엔날레로 111 (용봉동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/617992/
+URL:https://gabolkka.com/festival/617992/
+END:VEVENT
+END:VCALENDAR

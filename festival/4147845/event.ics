@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4147845@gabolkka.com
+DTSTAMP:20261106T173342
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:순천 올랑가 일일마켓
+LOCATION:전남광주통합특별시 순천시 별미길 18 (남내동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4147845/
+URL:https://gabolkka.com/festival/4147845/
+END:VEVENT
+END:VCALENDAR

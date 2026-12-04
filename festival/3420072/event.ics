@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3420072@gabolkka.com
+DTSTAMP:20261120T174254
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:2027 선양 맨몸마라톤
+LOCATION:대전광역시 유성구 대덕대로 480 (도룡동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3420072/
+URL:https://gabolkka.com/festival/3420072/
+END:VEVENT
+END:VCALENDAR

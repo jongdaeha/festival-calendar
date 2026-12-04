@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4185183@gabolkka.com
+DTSTAMP:20261203T184636
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261224
+SUMMARY:2026 소공인 페스타
+LOCATION:서울특별시 강남구 남부순환로 3104 (대치동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4185183/
+URL:https://gabolkka.com/festival/4185183/
+END:VEVENT
+END:VCALENDAR

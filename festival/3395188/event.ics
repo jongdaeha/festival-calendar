@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3395188@gabolkka.com
+DTSTAMP:20261123T170634
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
+SUMMARY:순창 KOREA 떡볶이 페스타
+LOCATION:전북특별자치도 순창군 순창읍 장류로 55
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3395188/
+URL:https://gabolkka.com/festival/3395188/
+END:VEVENT
+END:VCALENDAR

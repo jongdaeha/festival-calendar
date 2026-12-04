@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4178087@gabolkka.com
+DTSTAMP:20261126T172749
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261226
+SUMMARY:제3회 익산 크리스마스 마켓
+LOCATION:전북특별자치도 익산시 중앙로 12-151 (중앙동2가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4178087/
+URL:https://gabolkka.com/festival/4178087/
+END:VEVENT
+END:VCALENDAR

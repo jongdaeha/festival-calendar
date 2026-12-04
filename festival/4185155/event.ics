@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4185155@gabolkka.com
+DTSTAMP:20261203T182013
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261228
+SUMMARY:2026 강릉 로컬 푸드 팝업스토어
+LOCATION:강원특별자치도 강릉시 성남동 109-1
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4185155/
+URL:https://gabolkka.com/festival/4185155/
+END:VEVENT
+END:VCALENDAR

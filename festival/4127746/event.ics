@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4127746@gabolkka.com
+DTSTAMP:20261016T095844
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261122
+SUMMARY:2026 남산 야간 트래킹 「반짝반짝 남산밤길」
+LOCATION:서울특별시 중구 퇴계로34길 28 (필동2가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4127746/
+URL:https://gabolkka.com/festival/4127746/
+END:VEVENT
+END:VCALENDAR

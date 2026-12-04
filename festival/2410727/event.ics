@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2410727@gabolkka.com
+DTSTAMP:20261007T095207
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
+SUMMARY:2026 보드게임페스타(시즌2)
+LOCATION:서울특별시 강남구 남부순환로 3104 (대치동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2410727/
+URL:https://gabolkka.com/festival/2410727/
+END:VEVENT
+END:VCALENDAR

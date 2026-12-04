@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4143368@gabolkka.com
+DTSTAMP:20261202T163509
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261109
+SUMMARY:부락페스타
+LOCATION:부산광역시 금정구 장전로12번길 55 (장전동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4143368/
+URL:https://gabolkka.com/festival/4143368/
+END:VEVENT
+END:VCALENDAR

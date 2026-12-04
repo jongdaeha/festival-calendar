@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4163259@gabolkka.com
+DTSTAMP:20261117T174724
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
+SUMMARY:2026 전남 콘텐츠 페어 수도권 특별 체험전 〈10개의 이야기\, 하나의 만남〉
+LOCATION:서울특별시 종로구 인사동9길 26 (견지동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4163259/
+URL:https://gabolkka.com/festival/4163259/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3370452@gabolkka.com
+DTSTAMP:20261015T164834
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261123
+SUMMARY:2026 수성국제비엔날레
+LOCATION:대구광역시 수성구 무학로 112 (두산동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3370452/
+URL:https://gabolkka.com/festival/3370452/
+END:VEVENT
+END:VCALENDAR

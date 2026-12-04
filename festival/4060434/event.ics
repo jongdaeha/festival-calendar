@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4060434@gabolkka.com
+DTSTAMP:20260427T151557
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+SUMMARY:국악공연 진연
+LOCATION:서울특별시 종로구 인사동5길 10 (인사동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4060434/
+URL:https://gabolkka.com/festival/4060434/
+END:VEVENT
+END:VCALENDAR

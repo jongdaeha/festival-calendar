@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3377038@gabolkka.com
+DTSTAMP:20260330T113621
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20261113
+SUMMARY:2026 국제선명상대회
+LOCATION:서울특별시 강남구 봉은사로 531 (삼성동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3377038/
+URL:https://gabolkka.com/festival/3377038/
+END:VEVENT
+END:VCALENDAR

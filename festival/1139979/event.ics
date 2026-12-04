@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-1139979@gabolkka.com
+DTSTAMP:20261127T175527
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:논산양촌곶감축제
+LOCATION:충청남도 논산시 양촌면 양촌리
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/1139979/
+URL:https://gabolkka.com/festival/1139979/
+END:VEVENT
+END:VCALENDAR

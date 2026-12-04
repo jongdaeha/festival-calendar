@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2720203@gabolkka.com
+DTSTAMP:20260427T132654
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20270101
+SUMMARY:2026 서울거리공연 구석구석라이브
+LOCATION:서울특별시 종로구 세종대로 지하172 (세종로)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2720203/
+URL:https://gabolkka.com/festival/2720203/
+END:VEVENT
+END:VCALENDAR

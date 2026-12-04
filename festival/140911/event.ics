@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-140911@gabolkka.com
+DTSTAMP:20261124T091623
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20261109
+SUMMARY:홍성남당항 대하축제
+LOCATION:충청남도 홍성군 서부면 남당항로213번길 1-1
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/140911/
+URL:https://gabolkka.com/festival/140911/
+END:VEVENT
+END:VCALENDAR

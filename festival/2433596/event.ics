@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2433596@gabolkka.com
+DTSTAMP:20260630T184428
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20270101
+SUMMARY:왕가의 산책
+LOCATION:인천광역시 영종구 공항로 272 (운서동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2433596/
+URL:https://gabolkka.com/festival/2433596/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3488421@gabolkka.com
+DTSTAMP:20261117T173306
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20261227
+SUMMARY:2026 국립극장 쏙쏙들이페스티벌
+LOCATION:경기도 파주시 탄현면 헤이리로 16
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3488421/
+URL:https://gabolkka.com/festival/3488421/
+END:VEVENT
+END:VCALENDAR

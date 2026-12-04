@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4115201@gabolkka.com
+DTSTAMP:20260928T113159
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:2026 대전 세계태양광총회 개최 기념 온시민에너지걷기한마당
+LOCATION:대전광역시 서구 둔산대로 169 (만년동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4115201/
+URL:https://gabolkka.com/festival/4115201/
+END:VEVENT
+END:VCALENDAR

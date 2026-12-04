@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-386053@gabolkka.com
+DTSTAMP:20261103T102721
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:평창송어축제
+LOCATION:강원특별자치도 평창군 진부면 경강로 3562
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/386053/
+URL:https://gabolkka.com/festival/386053/
+END:VEVENT
+END:VCALENDAR

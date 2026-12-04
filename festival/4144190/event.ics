@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4144190@gabolkka.com
+DTSTAMP:20261120T131831
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:2026 인천공항 온-아트 페스티벌
+LOCATION:인천광역시 영종구 공항로 271 (운서동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4144190/
+URL:https://gabolkka.com/festival/4144190/
+END:VEVENT
+END:VCALENDAR

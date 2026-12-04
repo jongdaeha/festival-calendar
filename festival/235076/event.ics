@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-235076@gabolkka.com
+DTSTAMP:20261027T091333
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:부산불꽃축제
+LOCATION:부산광역시 수영구 광안해변로 219 (광안동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/235076/
+URL:https://gabolkka.com/festival/235076/
+END:VEVENT
+END:VCALENDAR

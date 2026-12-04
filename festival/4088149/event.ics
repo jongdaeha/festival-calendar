@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4088149@gabolkka.com
+DTSTAMP:20261201T163837
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:발코니 뮤직쇼 앤 스트릿 페스타
+LOCATION:부산광역시 중구 광복로 72-1 (광복동2가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4088149/
+URL:https://gabolkka.com/festival/4088149/
+END:VEVENT
+END:VCALENDAR

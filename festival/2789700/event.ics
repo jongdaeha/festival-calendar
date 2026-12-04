@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2789700@gabolkka.com
+DTSTAMP:20261020T180336
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270101
+SUMMARY:운정호수공원 불꽃축제
+LOCATION:경기도 파주시 소리천로 67 (와동동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2789700/
+URL:https://gabolkka.com/festival/2789700/
+END:VEVENT
+END:VCALENDAR

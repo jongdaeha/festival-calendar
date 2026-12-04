@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3396705@gabolkka.com
+DTSTAMP:20261104T092934
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261130
+SUMMARY:울산문화박람회
+LOCATION:울산광역시 울주군 삼남읍 울산역로 255
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3396705/
+URL:https://gabolkka.com/festival/3396705/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4115260@gabolkka.com
+DTSTAMP:20260928T135832
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261228
+SUMMARY:쿼드\, 연극의 질문들：〈서안화차〉
+LOCATION:서울특별시 종로구 동숭길 122 (동숭동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4115260/
+URL:https://gabolkka.com/festival/4115260/
+END:VEVENT
+END:VCALENDAR

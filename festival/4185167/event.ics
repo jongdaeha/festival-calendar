@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4185167@gabolkka.com
+DTSTAMP:20261203T183159
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:2026 경기도교육청미래과학교육원 해피온데이
+LOCATION:경기도 수원시 장안구 수일로 135 (송죽동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4185167/
+URL:https://gabolkka.com/festival/4185167/
+END:VEVENT
+END:VCALENDAR

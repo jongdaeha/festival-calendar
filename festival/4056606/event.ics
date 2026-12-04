@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4056606@gabolkka.com
+DTSTAMP:20260811T150046
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20261108
+SUMMARY:청백리의 집\, 오늘을 비추다
+LOCATION:경기도 광명시 오리로347번길 5-6 (소하동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4056606/
+URL:https://gabolkka.com/festival/4056606/
+END:VEVENT
+END:VCALENDAR

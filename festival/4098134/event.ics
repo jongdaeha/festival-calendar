@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4098134@gabolkka.com
+DTSTAMP:20260813T102611
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20261212
+SUMMARY:유성온날
+LOCATION:대전광역시 유성구 온천로 89 (봉명동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4098134/
+URL:https://gabolkka.com/festival/4098134/
+END:VEVENT
+END:VCALENDAR

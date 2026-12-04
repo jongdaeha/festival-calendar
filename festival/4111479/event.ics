@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4111479@gabolkka.com
+DTSTAMP:20261117T175904
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261130
+SUMMARY:제3회 추도 섬 영화제
+LOCATION:경상남도 통영시 산양읍
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4111479/
+URL:https://gabolkka.com/festival/4111479/
+END:VEVENT
+END:VCALENDAR

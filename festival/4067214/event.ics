@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4067214@gabolkka.com
+DTSTAMP:20260630T184428
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20270101
+SUMMARY:2026 섬 방문의 해
+LOCATION:전남광주통합특별시 여수시 선어시장길 6 (중앙동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4067214/
+URL:https://gabolkka.com/festival/4067214/
+END:VEVENT
+END:VCALENDAR

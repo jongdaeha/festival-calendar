@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3012116@gabolkka.com
+DTSTAMP:20261022T153219
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261109
+SUMMARY:부여국화축제
+LOCATION:충청남도 부여군 부여읍 동남리
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3012116/
+URL:https://gabolkka.com/festival/3012116/
+END:VEVENT
+END:VCALENDAR

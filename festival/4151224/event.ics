@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4151224@gabolkka.com
+DTSTAMP:20261111T084803
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:역사랑께 배우랑께
+LOCATION:전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4151224/
+URL:https://gabolkka.com/festival/4151224/
+END:VEVENT
+END:VCALENDAR

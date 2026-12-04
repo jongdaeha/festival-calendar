@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3111722@gabolkka.com
+DTSTAMP:20260601T162947
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20261116
+SUMMARY:한강역사탐방
+LOCATION:서울특별시 영등포구 여의동로 330 (여의도동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3111722/
+URL:https://gabolkka.com/festival/3111722/
+END:VEVENT
+END:VCALENDAR

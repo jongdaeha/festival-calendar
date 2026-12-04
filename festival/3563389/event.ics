@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3563389@gabolkka.com
+DTSTAMP:20261026T170226
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261109
+SUMMARY:죽변항 수산물축제
+LOCATION:경상북도 울진군 죽변면 죽변항길 150
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3563389/
+URL:https://gabolkka.com/festival/3563389/
+END:VEVENT
+END:VCALENDAR

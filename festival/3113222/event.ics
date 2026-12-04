@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3113222@gabolkka.com
+DTSTAMP:20261113T101843
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:온 가족 책 잔치
+LOCATION:서울특별시 종로구 북촌로5길 48 (화동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3113222/
+URL:https://gabolkka.com/festival/3113222/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3035607@gabolkka.com
+DTSTAMP:20261112T161205
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270111
+SUMMARY:광화문 마켓
+LOCATION:서울특별시 종로구 세종대로 지하172 (세종로)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3035607/
+URL:https://gabolkka.com/festival/3035607/
+END:VEVENT
+END:VCALENDAR

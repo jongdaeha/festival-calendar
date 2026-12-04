@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3557873@gabolkka.com
+DTSTAMP:20261104T094631
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261116
+SUMMARY:2026 은행나무길 거리예술제  〈아트 스트리트：Art Street〉
+LOCATION:충청남도 아산시 염치읍 은행나무길 293
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3557873/
+URL:https://gabolkka.com/festival/3557873/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2563387@gabolkka.com
+DTSTAMP:20261021T170051
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261116
+SUMMARY:단풍나무숲길 힐링축제
+LOCATION:충청남도 천안시 동남구 목천읍 독립기념관로 1
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2563387/
+URL:https://gabolkka.com/festival/2563387/
+END:VEVENT
+END:VCALENDAR

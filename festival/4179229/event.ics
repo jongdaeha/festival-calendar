@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4179229@gabolkka.com
+DTSTAMP:20261127T135536
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261130
+SUMMARY:거제 K-푸드로드 92데이
+LOCATION:경상남도 거제시 옥포로6길 16 (옥포동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4179229/
+URL:https://gabolkka.com/festival/4179229/
+END:VEVENT
+END:VCALENDAR

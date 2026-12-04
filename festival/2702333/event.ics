@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2702333@gabolkka.com
+DTSTAMP:20261202T151829
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:카운트다운 부산
+LOCATION:부산광역시 수영구 광안해변로 219 (광안동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2702333/
+URL:https://gabolkka.com/festival/2702333/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4142164@gabolkka.com
+DTSTAMP:20261102T162607
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261115
+SUMMARY:양동 백투더 장(BACK TO THE 장) 홍탁페스타
+LOCATION:전남광주통합특별시 서구 천변좌로 238 (양동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4142164/
+URL:https://gabolkka.com/festival/4142164/
+END:VEVENT
+END:VCALENDAR

@@ -30,6 +30,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: 공유 이미지용 Pillow 설치
+        if: github.event_name != 'push'
+        run: pip install pillow
+
       - name: 축제 데이터 받기
         if: github.event_name != 'push'
         env:

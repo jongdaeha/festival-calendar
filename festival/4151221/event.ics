@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4151221@gabolkka.com
+DTSTAMP:20261117T165442
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261122
+SUMMARY:2026 제1회 강원 도시재생 집수리의 날
+LOCATION:강원특별자치도 원주시 남산로218번길 7 (학성동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4151221/
+URL:https://gabolkka.com/festival/4151221/
+END:VEVENT
+END:VCALENDAR

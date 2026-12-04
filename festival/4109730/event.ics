@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4109730@gabolkka.com
+DTSTAMP:20260911T085628
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261107
+SUMMARY:6.10만세운동 100주년 기념 독립페어
+LOCATION:경상북도 안동시 도산면 월천길 301
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4109730/
+URL:https://gabolkka.com/festival/4109730/
+END:VEVENT
+END:VCALENDAR

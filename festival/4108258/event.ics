@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4108258@gabolkka.com
+DTSTAMP:20260908T112830
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261109
+SUMMARY:2026 한글문화특별기획전 〈세종과 남준〉
+LOCATION:세종특별자치시 중앙공원로 60 (세종동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4108258/
+URL:https://gabolkka.com/festival/4108258/
+END:VEVENT
+END:VCALENDAR

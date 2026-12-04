@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4134331@gabolkka.com
+DTSTAMP:20261026T164150
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261116
+SUMMARY:코리아 그랜드 페스티벌
+LOCATION:경상북도 안동시 경동로 684 (운흥동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4134331/
+URL:https://gabolkka.com/festival/4134331/
+END:VEVENT
+END:VCALENDAR

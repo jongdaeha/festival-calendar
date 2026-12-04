@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-141375@gabolkka.com
+DTSTAMP:20261130T153508
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:간절곶 해맞이
+LOCATION:울산광역시 울주군 서생면 대송리
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/141375/
+URL:https://gabolkka.com/festival/141375/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-1738695@gabolkka.com
+DTSTAMP:20261027T182831
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261109
+SUMMARY:2026 진주국제농식품박람회 농업체험관
+LOCATION:경상남도 진주시 동진로 415 (충무공동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/1738695/
+URL:https://gabolkka.com/festival/1738695/
+END:VEVENT
+END:VCALENDAR

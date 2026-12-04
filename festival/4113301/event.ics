@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4113301@gabolkka.com
+DTSTAMP:20261105T123249
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261116
+SUMMARY:2026 렉키의 수상한 피크닉
+LOCATION:경상남도 창원시 마산합포구 돝섬1길 275 (월영동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4113301/
+URL:https://gabolkka.com/festival/4113301/
+END:VEVENT
+END:VCALENDAR

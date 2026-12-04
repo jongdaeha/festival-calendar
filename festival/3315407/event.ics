@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3315407@gabolkka.com
+DTSTAMP:20261112T113745
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
+SUMMARY:2026 제4차 제물포웨이브마켓
+LOCATION:인천광역시 제물포구 월미로 33 (북성동1가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3315407/
+URL:https://gabolkka.com/festival/3315407/
+END:VEVENT
+END:VCALENDAR

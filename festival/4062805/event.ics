@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4062805@gabolkka.com
+DTSTAMP:20260508T135106
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20261207
+SUMMARY:충북 괴산 우주특별시：별별탐사대
+LOCATION:충청북도 괴산군 괴산읍 충민로검승1길 6
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4062805/
+URL:https://gabolkka.com/festival/4062805/
+END:VEVENT
+END:VCALENDAR

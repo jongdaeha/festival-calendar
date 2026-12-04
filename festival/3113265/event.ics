@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3113265@gabolkka.com
+DTSTAMP:20260331T103623
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20261201
+SUMMARY:APAP 작품투어 (안양공공예술프로젝트)
+LOCATION:경기도 안양시 만안구 예술공원로 180 (안양동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3113265/
+URL:https://gabolkka.com/festival/3113265/
+END:VEVENT
+END:VCALENDAR

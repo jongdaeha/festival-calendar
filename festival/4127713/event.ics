@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4127713@gabolkka.com
+DTSTAMP:20261016T092505
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261207
+SUMMARY:《소장품\, 시대의 장면들》
+LOCATION:서울특별시 종로구 동숭길 3 (동숭동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4127713/
+URL:https://gabolkka.com/festival/4127713/
+END:VEVENT
+END:VCALENDAR

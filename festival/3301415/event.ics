@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3301415@gabolkka.com
+DTSTAMP:20261127T133443
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261123
+SUMMARY:무안 YD 페스티벌
+LOCATION:전남광주통합특별시 무안군 삼향읍 대죽서로16번길 16
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3301415/
+URL:https://gabolkka.com/festival/3301415/
+END:VEVENT
+END:VCALENDAR

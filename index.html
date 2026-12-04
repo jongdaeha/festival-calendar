@@ -13,6 +13,11 @@
 <meta property="og:url" content="https://gabolkka.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://gabolkka.com/og/page/site.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gabolkka.com/og/page/site.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
@@ -159,6 +164,7 @@ select,.search input{font:inherit;color:var(--fg);background:var(--surface);bord
 .glinks b{font-size:13px;color:var(--muted);width:48px}
 .glinks a{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;text-decoration:none;color:inherit}
 .glinks a:hover{border-color:var(--lantern)}
+.glinks a.hot{background:var(--lantern);border-color:var(--lantern);color:#fff;font-weight:700}
 .sec-h small a{color:inherit}
 .sitefoot{margin-top:40px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .sitefoot nav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .sitefoot nav a{color:inherit;text-decoration:none;font-weight:400} .sitefoot nav a:hover{text-decoration:underline}
@@ -223,8 +229,8 @@ select,.search input{font:inherit;color:var(--fg);background:var(--surface);bord
     테마는 축제 이름과 관광공사 분류를 보고 자동으로 나눠서 일부 틀릴 수 있어요. 한 축제가 여러 테마에 같이 나올 수 있어요.
   </section>
   <!--guides-->
-  <section class="sec guides"><div class="sec-h"><h2>축제 모아보기</h2><small><a href="/guide/">전체 보기 →</a></small></div><div class="glinks"><b>월별</b><a href="/month/2026-12/">2026년 12월</a><a href="/month/2027-01/">2027년 1월</a><a href="/month/2027-02/">2027년 2월</a></div><div class="glinks"><b>지역별</b><a href="/region/seoul/">서울</a><a href="/region/busan/">부산</a><a href="/region/ulsan/">울산</a><a href="/region/gyeonggi/">경기</a><a href="/region/gangwon/">강원</a><a href="/region/chungnam/">충남</a><a href="/region/jeonbuk/">전북</a></div><div class="glinks"><b>테마별</b><a href="/theme/xmas/">크리스마스·마켓</a><a href="/theme/light/">빛·불꽃</a><a href="/theme/winter/">겨울·눈</a><a href="/theme/food/">먹거리</a><a href="/theme/perform/">공연·영화</a><a href="/theme/exhibit/">전시·박람회</a><a href="/theme/sport/">걷기·달리기</a><a href="/theme/etc/">체험·기타</a></div></section>
-  <footer class="sitefoot"><nav><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>가볼까 · 축제 정보 출처: 한국관광공사 TourAPI. 일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
+  <section class="sec guides"><div class="sec-h"><h2>축제 모아보기</h2><small><a href="/guide/">전체 보기 →</a></small></div><div class="glinks"><b>주말</b><a class="hot" href="/weekend/">이번 주말 (12월 5일~6일) · 16곳</a></div><div class="glinks"><b>월별</b><a href="/month/2026-12/">2026년 12월</a><a href="/month/2027-01/">2027년 1월</a><a href="/month/2027-02/">2027년 2월</a></div><div class="glinks"><b>지역별</b><a href="/region/seoul/">서울</a><a href="/region/busan/">부산</a><a href="/region/ulsan/">울산</a><a href="/region/gyeonggi/">경기</a><a href="/region/gangwon/">강원</a><a href="/region/chungnam/">충남</a><a href="/region/jeonbuk/">전북</a></div><div class="glinks"><b>테마별</b><a href="/theme/xmas/">크리스마스·마켓</a><a href="/theme/light/">빛·불꽃</a><a href="/theme/winter/">겨울·눈</a><a href="/theme/food/">먹거리</a><a href="/theme/perform/">공연·영화</a><a href="/theme/exhibit/">전시·박람회</a><a href="/theme/sport/">걷기·달리기</a><a href="/theme/etc/">체험·기타</a></div></section>
+  <footer class="sitefoot"><nav><a href="/">축제 캘린더</a><a href="/weekend/">이번 주말 축제</a><a href="/guide/">축제 모아보기</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>가볼까 · 축제 정보 출처: 한국관광공사 TourAPI. 일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
   <!--/guides-->
 </main>
 

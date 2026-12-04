@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3049823@gabolkka.com
+DTSTAMP:20261124T174742
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:제4회 겨울엔 양평
+LOCATION:경기도 양평군 양평읍 양평시장길 11-1
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3049823/
+URL:https://gabolkka.com/festival/3049823/
+END:VEVENT
+END:VCALENDAR

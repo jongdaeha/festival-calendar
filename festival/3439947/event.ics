@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3439947@gabolkka.com
+DTSTAMP:20261203T104155
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261228
+SUMMARY:강남아이즈 미디어 윈터페스타
+LOCATION:서울특별시 강남구 테헤란로 지하538 (삼성동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3439947/
+URL:https://gabolkka.com/festival/3439947/
+END:VEVENT
+END:VCALENDAR

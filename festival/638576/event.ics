@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-638576@gabolkka.com
+DTSTAMP:20261019T175115
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261109
+SUMMARY:대한민국 국향대전
+LOCATION:전남광주통합특별시 함평군 함평읍 곤재로 27
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/638576/
+URL:https://gabolkka.com/festival/638576/
+END:VEVENT
+END:VCALENDAR

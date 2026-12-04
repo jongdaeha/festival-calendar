@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4137577@gabolkka.com
+DTSTAMP:20261027T184740
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:2026 국민건강 리부트 마음건강 걷기대회
+LOCATION:세종특별자치시 중앙공원로 60 (세종동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4137577/
+URL:https://gabolkka.com/festival/4137577/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4181749@gabolkka.com
+DTSTAMP:20261130T174646
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:횡성 트윙클 크리스마스가든 축제
+LOCATION:강원특별자치도 횡성군 횡성읍 문예로 75
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4181749/
+URL:https://gabolkka.com/festival/4181749/
+END:VEVENT
+END:VCALENDAR

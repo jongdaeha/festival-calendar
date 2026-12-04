@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-674023@gabolkka.com
+DTSTAMP:20261203T110331
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제
+LOCATION:강원특별자치도 강릉시 경포로 515 (안현동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/674023/
+URL:https://gabolkka.com/festival/674023/
+END:VEVENT
+END:VCALENDAR

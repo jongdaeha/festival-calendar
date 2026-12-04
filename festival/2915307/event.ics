@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2915307@gabolkka.com
+DTSTAMP:20261202T142653
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
+SUMMARY:유성온천 크리스마스축제
+LOCATION:대전광역시 유성구 어은로 27 (봉명동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2915307/
+URL:https://gabolkka.com/festival/2915307/
+END:VEVENT
+END:VCALENDAR

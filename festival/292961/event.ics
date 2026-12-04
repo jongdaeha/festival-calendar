@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-292961@gabolkka.com
+DTSTAMP:20260312T090840
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+SUMMARY:서울 왕궁수문장 교대의식
+LOCATION:서울특별시 중구 세종대로 99 (정동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/292961/
+URL:https://gabolkka.com/festival/292961/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3555835@gabolkka.com
+DTSTAMP:20261106T132145
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261109
+SUMMARY:안산사이언스밸리(ASV) 과학축제
+LOCATION:경기도 안산시 상록구 한양대학로 55 (사동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3555835/
+URL:https://gabolkka.com/festival/3555835/
+END:VEVENT
+END:VCALENDAR

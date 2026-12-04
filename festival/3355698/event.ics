@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3355698@gabolkka.com
+DTSTAMP:20260827T180058
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20261108
+SUMMARY:한강수계 걷기행사
+LOCATION:경기도 가평군 가평읍 대곡리 174-3
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3355698/
+URL:https://gabolkka.com/festival/3355698/
+END:VEVENT
+END:VCALENDAR

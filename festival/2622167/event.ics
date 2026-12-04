@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2622167@gabolkka.com
+DTSTAMP:20261021T162448
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261105
+SUMMARY:2026 경북사과홍보행사
+LOCATION:서울특별시 중구 을지로 지하12 (을지로1가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2622167/
+URL:https://gabolkka.com/festival/2622167/
+END:VEVENT
+END:VCALENDAR

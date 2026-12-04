@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3468240@gabolkka.com
+DTSTAMP:20261013T172847
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261130
+SUMMARY:전라관찰사의 탄생
+LOCATION:전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3468240/
+URL:https://gabolkka.com/festival/3468240/
+END:VEVENT
+END:VCALENDAR

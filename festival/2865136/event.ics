@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2865136@gabolkka.com
+DTSTAMP:20260630T184428
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20261108
+SUMMARY:2026 라온페스타
+LOCATION:전남광주통합특별시 동구 충장로 94 (충장로2가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2865136/
+URL:https://gabolkka.com/festival/2865136/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2854855@gabolkka.com
+DTSTAMP:20261109T130039
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261123
+SUMMARY:2026 대한민국 관광기념품 박람회
+LOCATION:서울특별시 중구 을지로 281 (을지로7가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2854855/
+URL:https://gabolkka.com/festival/2854855/
+END:VEVENT
+END:VCALENDAR

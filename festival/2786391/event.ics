@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2786391@gabolkka.com
+DTSTAMP:20261117T170859
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20270101
+SUMMARY:광안리 M(Marvelous) 드론 × 레이저쇼
+LOCATION:부산광역시 수영구 광안해변로 219 (광안동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2786391/
+URL:https://gabolkka.com/festival/2786391/
+END:VEVENT
+END:VCALENDAR

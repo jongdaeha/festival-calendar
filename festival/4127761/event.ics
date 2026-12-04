@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4127761@gabolkka.com
+DTSTAMP:20261016T103429
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261109
+SUMMARY:마산야외도서관 [오롯이 마도로]
+LOCATION:경상남도 창원시 마산합포구 용마산길 12 (산호동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4127761/
+URL:https://gabolkka.com/festival/4127761/
+END:VEVENT
+END:VCALENDAR

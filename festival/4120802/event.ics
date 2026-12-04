@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4120802@gabolkka.com
+DTSTAMP:20261027T153811
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261109
+SUMMARY:양재천을 품은 양재도서관 「물길 따라 그림책 여행」
+LOCATION:서울특별시 서초구 양재천로 33 (양재동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4120802/
+URL:https://gabolkka.com/festival/4120802/
+END:VEVENT
+END:VCALENDAR

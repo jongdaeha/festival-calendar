@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-293030@gabolkka.com
+DTSTAMP:20260407T152926
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20261130
+SUMMARY:안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’
+LOCATION:경기도 안성시 보개면 남사당로 198-2
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/293030/
+URL:https://gabolkka.com/festival/293030/
+END:VEVENT
+END:VCALENDAR

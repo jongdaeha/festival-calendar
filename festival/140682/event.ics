@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-140682@gabolkka.com
+DTSTAMP:20261203T140322
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:서천 마량진항 해넘이 해돋이 행사
+LOCATION:충청남도 서천군 서면 서인로 58
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/140682/
+URL:https://gabolkka.com/festival/140682/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4116779@gabolkka.com
+DTSTAMP:20261006T155717
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261109
+SUMMARY:국가유산 미디어아트 여수 진남관
+LOCATION:전남광주통합특별시 여수시 동문로 11 (군자동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4116779/
+URL:https://gabolkka.com/festival/4116779/
+END:VEVENT
+END:VCALENDAR

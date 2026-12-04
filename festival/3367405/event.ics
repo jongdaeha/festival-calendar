@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3367405@gabolkka.com
+DTSTAMP:20260828T172940
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:비건·할랄뷰티페어
+LOCATION:서울특별시 강남구 영동대로 513 (삼성동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3367405/
+URL:https://gabolkka.com/festival/3367405/
+END:VEVENT
+END:VCALENDAR

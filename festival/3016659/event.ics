@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3016659@gabolkka.com
+DTSTAMP:20261023T172552
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:부산종합민속예술제
+LOCATION:부산광역시 부산진구 시민공원로 73 (범전동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3016659/
+URL:https://gabolkka.com/festival/3016659/
+END:VEVENT
+END:VCALENDAR

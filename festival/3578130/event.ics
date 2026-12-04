@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3578130@gabolkka.com
+DTSTAMP:20261123T095646
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261227
+SUMMARY:울산 크리스마스 마켓
+LOCATION:울산광역시 남구 대공원로 94 (옥동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3578130/
+URL:https://gabolkka.com/festival/3578130/
+END:VEVENT
+END:VCALENDAR

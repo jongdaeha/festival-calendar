@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-650690@gabolkka.com
+DTSTAMP:20261202T172536
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:영동곶감축제
+LOCATION:충청북도 영동군 영동읍 영동천2길 1
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/650690/
+URL:https://gabolkka.com/festival/650690/
+END:VEVENT
+END:VCALENDAR

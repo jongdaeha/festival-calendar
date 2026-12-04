@@ -21,6 +21,9 @@ GitHub Actions (매일 05:00)
 | `scripts/build_pages.py` | 축제별 상세 페이지 + sitemap.xml 생성 (바뀐 축제만 상세 API 호출) |
 | `festival/<id>/` | 생성된 축제 상세 페이지 |
 | `scripts/build_site.py` | 모아보기(월·지역·테마), 블로그, 소개·개인정보처리방침·약관·문의 페이지 생성 (build_pages.py 가 끝에서 부름) |
+| `scripts/og_images.py` | 링크 공유 이미지(1200×630) 생성. 바뀐 축제만 다시 그림. Pillow 필요 (`pip install pillow`) |
+| `og/` | 생성된 공유 이미지. 관광공사 사진은 공공누리 제3유형(변경 금지)이라 사진 없이 글자 카드로 만듦 |
+| `fonts/` | 공유 이미지용 Noto Sans KR 글꼴 (SIL Open Font License, `fonts/OFL.txt`) |
 | `content/` | 직접 쓰는 블로그 글과 모아보기 소개글. 쓰는 법은 `content/README.md` |
 | `guide/` `month/` `region/` `theme/` `blog/` `about/` `privacy/` `terms/` `contact/` | 생성된 페이지 (직접 고치지 말 것, 매일 다시 만듦) |
 | `.github/workflows/update.yml` | 매일 자동 실행 + Pages 배포 |

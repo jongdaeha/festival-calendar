@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-507599@gabolkka.com
+DTSTAMP:20260618T130324
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270201
+SUMMARY:얼음나라화천 산천어축제
+LOCATION:강원특별자치도 화천군 화천읍 산천어길 137
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/507599/
+URL:https://gabolkka.com/festival/507599/
+END:VEVENT
+END:VCALENDAR

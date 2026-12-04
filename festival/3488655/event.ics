@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3488655@gabolkka.com
+DTSTAMP:20260630T184428
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20261212
+SUMMARY:2026 문화가 있는 날 청춘마이크
+LOCATION:전남광주통합특별시 북구 하서로 50 (운암동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3488655/
+URL:https://gabolkka.com/festival/3488655/
+END:VEVENT
+END:VCALENDAR

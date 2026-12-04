@@ -30,7 +30,7 @@ SITE = bp.SITE
 CONTENT = ROOT / "content"
 EMAIL = "contact@gabolkka.com"  # Cloudflare 이메일 라우팅으로 개인 메일함에 전달
 POLICY_DATE = "2026-12-03"     # 개인정보처리방침·약관 시행일 (내용을 바꾸면 같이 바꾼다)
-OWNED_DIRS = ["guide", "month", "region", "theme", "blog", "about", "privacy", "terms", "contact"]
+OWNED_DIRS = ["weekend", "guide", "month", "region", "theme", "blog", "about", "privacy", "terms", "contact"]
 
 REGION_SLUG = bp.REGION_SLUG
 MIN_LIST = 3  # 축제가 이보다 적은 지역·테마는 페이지를 만들지 않는다 (내용 없는 페이지 방지)
@@ -89,7 +89,9 @@ h2{font-size:20px;margin:36px 0 12px} h3{font-size:16px;margin:24px 0 8px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 14px} th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top} th{background:var(--surface-2)}
 """
 
-FOOT_LINKS = [("/", "축제 캘린더"), ("/guide/", "축제 모아보기"), ("/blog/", "블로그"), ("/about/", "소개"),
+OG = None          # og_images.OgMaker (build 에서 받음)
+DEFAULT_OG = ""    # 따로 이미지가 없는 페이지의 공유 이미지
+FOOT_LINKS = [("/", "축제 캘린더"), ("/weekend/", "이번 주말 축제"), ("/guide/", "축제 모아보기"), ("/blog/", "블로그"), ("/about/", "소개"),
               ("/privacy/", "개인정보처리방침"), ("/terms/", "이용약관"), ("/contact/", "문의")]
 BEACON = """<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>"""
 
@@ -104,7 +106,12 @@ def footer_html(has_blog: bool) -> str:
 def page(path: str, title: str, desc: str, body: str, *, has_blog: bool, ld: list[dict] | None = None,
          og_type: str = "website", image: str = "", nav: str = "") -> str:
     url = f"{SITE}{path}"
-    nav_items = [("/", "캘린더"), ("/guide/", "모아보기")] + ([("/blog/", "블로그")] if has_blog else [])
+    image = image or DEFAULT_OG
+    if image.startswith("/"):
+        image = SITE + image
+    og_meta = (f'<meta property="og:image" content="{e(image)}"><meta name="twitter:card" content="summary_large_image">'
+               f'<meta name="twitter:image" content="{e(image)}">') if image else ""
+    nav_items = [("/", "캘린더"), ("/weekend/", "이번 주말"), ("/guide/", "모아보기")] + ([("/blog/", "블로그")] if has_blog else [])
     cur = ' aria-current="page"'
     nav_html = "".join(f'<a href="{h}"{cur if h == nav else ""}>{t}</a>' for h, t in nav_items)
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld or [])
@@ -120,7 +127,7 @@ def page(path: str, title: str, desc: str, body: str, *, has_blog: bool, ld: lis
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
-{f'<meta property="og:image" content="{e(image)}">' if image else ''}
+{og_meta}
 <meta property="og:locale" content="ko_KR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap">
@@ -353,7 +360,8 @@ def month_pages(items: list[dict], today: str, has_blog: bool, fest_by_id: dict)
         body += '<div class="cta"><a href="/">달력으로 날짜별 보기 →</a></div>'
         desc = f"{label} 전국 축제 {len(short)}개 일정을 주별로 정리했어요. 무료 축제 {len(free)}개, 지역·테마별 정보."
         write(path, page(path, f"{label} 전국 축제 일정 총정리 ({len(short)}개) | 가볼까", desc, body, has_blog=has_blog,
-                         ld=[crumbs_ld(trail), item_list_ld(f"{label} 축제", short)], nav="/guide/"))
+                         ld=[crumbs_ld(trail), item_list_ld(f"{label} 축제", short)], nav="/guide/",
+                         image=hub_og(f"page/month-{ym}.jpg", f"{label} 축제 총정리", "월별 총정리", len(short), "#9b74f7")))
         pages.append((path, label, len(short)))
     return pages
 
@@ -394,7 +402,8 @@ def region_pages(items, today, has_blog, fest_by_id) -> list[tuple[str, str, int
                 + '<div class="cta"><a href="/">달력으로 날짜별 보기 →</a></div>')
         desc = f"{region} 지역 축제 {len(fs)}개의 일정·장소를 한눈에. 진행 중 {len(on)}개, 무료 {len(free)}개."
         write(path, page(path, f"{region} 축제 일정 모음 ({len(fs)}개) | 가볼까", desc, body, has_blog=has_blog,
-                         ld=[crumbs_ld(trail), item_list_ld(f"{region} 축제", fs)], nav="/guide/"))
+                         ld=[crumbs_ld(trail), item_list_ld(f"{region} 축제", fs)], nav="/guide/",
+                         image=hub_og(f"page/region-{slug}.jpg", f"{region} 축제 일정", "지역별", len(fs), "#34b27d")))
         pages.append((path, region, len(fs)))
     return pages
 
@@ -420,7 +429,8 @@ def theme_pages(items, today, has_blog, fest_by_id) -> list[tuple[str, str, int]
                 + '<div class="cta"><a href="/">달력으로 날짜별 보기 →</a></div>')
         desc = f"{name} 테마 축제 {len(fs)}개 일정 모음. 진행 중 {len(on)}개, 무료 {len(free)}개, 지역별 정리."
         write(path, page(path, f"{name} 축제 일정 모음 ({len(fs)}개) | 가볼까", desc, body, has_blog=has_blog,
-                         ld=[crumbs_ld(trail), item_list_ld(f"{name} 축제", fs)], nav="/guide/"))
+                         ld=[crumbs_ld(trail), item_list_ld(f"{name} 축제", fs)], nav="/guide/",
+                         image=hub_og(f"page/theme-{key}.jpg", f"{name} 축제 모음", "테마별", len(fs), bp.THEME[key][1])))
         pages.append((path, name, len(fs)))
     return pages
 
@@ -573,13 +583,14 @@ def static_pages(has_blog: bool, n_fest: int) -> list[str]:
 
 
 # ── 첫 화면에 정적 링크 넣기 (검색엔진이 모아보기 페이지를 찾을 수 있게) ──
-def update_index(months, regions, themes, has_blog: bool) -> None:
+def update_index(weekend, months, regions, themes, has_blog: bool) -> None:
     p = ROOT / "index.html"
     text = p.read_text(encoding="utf-8")
     def links(ps):
         return "".join(f'<a href="{x[0]}">{e(x[1])}</a>' for x in ps)
     block = ('<!--guides-->\n  <section class="sec guides"><div class="sec-h"><h2>축제 모아보기</h2>'
              '<small><a href="/guide/">전체 보기 →</a></small></div>'
+             f'<div class="glinks"><b>주말</b><a class="hot" href="{weekend[0]}">{e(weekend[1])} · {weekend[2]}곳</a></div>'
              f'<div class="glinks"><b>월별</b>{links(months)}</div>'
              f'<div class="glinks"><b>지역별</b>{links(regions)}</div>'
              f'<div class="glinks"><b>테마별</b>{links(themes)}</div></section>\n'
@@ -589,22 +600,86 @@ def update_index(months, regions, themes, has_blog: bool) -> None:
         p.write_text(new, encoding="utf-8")
 
 
-def build(items: list[dict], today: str) -> list[tuple[str, str, str]]:
+def weekend_of(today: str) -> tuple[date, date]:
+    """오늘이 토·일이면 이번 주말, 아니면 다가오는 주말."""
+    t = date.fromisoformat(today)
+    sat = t - timedelta(days=1) if t.weekday() == 6 else t + timedelta(days=(5 - t.weekday()) % 7)
+    return sat, sat + timedelta(days=1)
+
+
+def weekend_page(items: list[dict], today: str, has_blog: bool) -> tuple[str, str, int]:
+    sat, sun = weekend_of(today)
+    s, u = sat.isoformat(), sun.isoformat()
+    fs = [f for f in items if f["start"] <= u and f["end"] >= s and not f.get("long")]
+    long_n = sum(1 for f in items if f["start"] <= u and f["end"] >= s and f.get("long"))
+    new = sorted([f for f in fs if s <= f["start"] <= u], key=lambda f: f["start"])
+    ending = sorted([f for f in fs if s <= f["end"] <= u and f not in new], key=lambda f: f["end"])
+    free = [f for f in fs if f.get("free") is True]
+    span = f"{sat.month}월 {sat.day}일~{sun.day}일" if sat.month == sun.month else f"{sat.month}월 {sat.day}일~{sun.month}월 {sun.day}일"
+    label = f"{span}(토·일)"
+    summary = (f"이번 주말인 {label}에 전국에서 열리는 축제는 {len(fs)}곳이에요. "
+               f"이번 주말에 새로 시작하는 축제가 {len(new)}곳, 이번 주말이 마지막인 축제가 {len(ending)}곳이고, "
+               f"무료로 즐길 수 있는 곳은 {len(free)}곳이에요."
+               + (f" 축제가 많은 지역은 {top_counts([f['region'] for f in fs])} 순이에요." if fs else ""))
+    path = "/weekend/"
+    trail = [("가볼까", "/"), ("이번 주말 축제", path)]
+    body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>이번 주말 축제 · {span}</h1><p class="lead">{e(summary)}</p>'
+            + stats_html([("이번 주말", len(fs)), ("새로 시작", len(new)), ("마지막 주말", len(ending)), ("무료", len(free))])
+            + "</div>")
+    if new:
+        body += f"<h2>이번 주말 새로 시작 <small>({len(new)})</small></h2>" + fest_list(new, today)
+    if ending:
+        body += f"<h2>이번 주말이 마지막 <small>({len(ending)})</small></h2>" + fest_list(ending, today)
+    if free:
+        body += f"<h2>무료 축제 <small>({len(free)})</small></h2>" + fest_list(sorted(free, key=lambda f: f["region"]), today)
+    by_region: dict[str, list] = {}
+    for f in sorted(fs, key=lambda f: f["start"]):
+        by_region.setdefault(f["region"], []).append(f)
+    body += "<h2>지역별 전체</h2>"
+    for region in sorted(by_region, key=lambda r: -len(by_region[r])):
+        body += f"<h3>{e(region)} <small>({len(by_region[region])})</small></h3>" + fest_list(by_region[region], today)
+    if long_n:
+        body += f'<p class="summary">두 달 넘게 이어지는 상설 공연·전시 {long_n}곳은 빼고 셌어요. <a href="/">달력</a>에서 "장기 행사 포함"을 켜면 함께 볼 수 있어요.</p>'
+    body += '<div class="cta"><a href="/">다른 날짜 축제 보기 →</a></div>'
+    img = ""
+    if OG:
+        img = OG.make("page/weekend.jpg", "이번 주말 축제", span + "(토·일)",
+                      [f"전국 {len(fs)}곳 · 새로 시작 {len(new)}곳 · 무료 {len(free)}곳"], "#ff6b4a")
+    desc = f"이번 주말 {label} 전국 축제 {len(fs)}곳. 새로 시작 {len(new)}곳, 마지막 주말 {len(ending)}곳, 무료 {len(free)}곳을 한눈에."
+    write(path, page(path, f"이번 주말 축제 {span} 전국 {len(fs)}곳 | 가볼까", desc, body, has_blog=has_blog,
+                     ld=[crumbs_ld(trail), item_list_ld("이번 주말 축제", fs)], nav="/weekend/", image=img))
+    return path, f"이번 주말 ({span})", len(fs)
+
+
+def hub_og(rel: str, title: str, chip: str, n: int, glow: str) -> str:
+    return OG.make(rel, title, chip, [f"축제 {n}곳 일정 한눈에 보기"], glow) if OG else ""
+
+
+def build(items: list[dict], today: str, og=None) -> list[tuple[str, str, str]]:
     """사이트 페이지를 만들고 sitemap 용 (주소, lastmod, changefreq) 목록을 돌려준다."""
+    global OG, DEFAULT_OG
+    OG = og
     for d in OWNED_DIRS:
         shutil.rmtree(ROOT / d, ignore_errors=True)
     fest_by_id = {f["id"]: f for f in items}
     posts = load_posts()
     has_blog = bool(posts)
+    n_active = len(active(items, today))
+    if OG:
+        DEFAULT_OG = OG.make("page/site.jpg", "전국 축제 캘린더", "이번 주말 어디 갈까?",
+                             [f"축제 {n_active}곳 일정을 날짜·지역·테마별로"], "#ff6b4a")
+    weekend = weekend_page(items, today, has_blog)
     months = month_pages(items, today, has_blog, fest_by_id)
     regions = region_pages(items, today, has_blog, fest_by_id)
     themes = theme_pages(items, today, has_blog, fest_by_id)
-    urls = [(guide_hub(months, regions, themes, has_blog), today, "daily")]
+    urls = [(weekend[0], today, "daily"), (guide_hub(months, regions, themes, has_blog), today, "daily")]
     urls += [(p, today, "daily") for p, _, _ in months + regions + themes]
     if has_blog:
         urls += [("/blog/", posts[0]["date"] or today, "weekly")]
         urls += [(p, d or today, "monthly") for p, d in blog_pages(posts, fest_by_id)]
     urls += [(p, POLICY_DATE, "yearly") for p in static_pages(has_blog, len(active(items, today)))]
-    update_index(months, regions, themes, has_blog)
+    update_index(weekend, months, regions, themes, has_blog)
+    if OG:
+        OG.finish(prune_prefix="page/")
     print(f"  사이트 페이지: 월별 {len(months)} · 지역 {len(regions)} · 테마 {len(themes)} · 블로그 글 {len(posts)} · 안내 4")
     return urls

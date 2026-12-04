@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4076709@gabolkka.com
+DTSTAMP:20261130T151231
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:문구전 2026 겨울
+LOCATION:경기도 고양시 일산서구 킨텍스로 217-59 (대화동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4076709/
+URL:https://gabolkka.com/festival/4076709/
+END:VEVENT
+END:VCALENDAR
