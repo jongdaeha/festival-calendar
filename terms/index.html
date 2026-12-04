@@ -97,13 +97,14 @@ table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 14px} th,td{
 <script>
 (function(){
   var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
-  var title=document.title.replace(/ \| 가볼까$/,'');
+\| 가볼까$/,'');
   function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
   function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
     try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
   function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
   document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
-    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+    // 제목을 같이 보내면 카카오톡이 글로 취급해 미리보기 카드를 안 만드는 경우가 있어 주소만 보낸다
+    if(navigator.share){navigator.share({url:url}).catch(function(){})}else{copy()}})});
   document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
