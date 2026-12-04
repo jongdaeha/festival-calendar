@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › <a href="/region/jeonbuk/">전북 축제</a> › <a href="/theme/perform/">공연·영화</a></p>
     <h1>제9회 전주가족영화제</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">공연·영화</span><span class="chip">전북</span><span class="chip">무료</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.12.4(금) ~ 2026.12.5(토) · 2일간</dd></div><div><dt>운영 시간</dt><dd>- 12/4 19:00~21:00 - 12/5 09:30~17:30</dd></div><div><dt>장소</dt><dd>전주 조이앤시네마</dd></div><div><dt>주소</dt><dd>전북특별자치도 전주시 완산구 전주객사3길 74-25 (고사동)</dd></div><div><dt>요금</dt><dd>무료</dd></div><div><dt>주최</dt><dd>사)문화콘텐츠연구소 시네숲</dd></div><div><dt>문의</dt><dd>062-253-4045</dd></div><div><dt>홈페이지</dt><dd><a href="https://www.jfff.kr" target="_blank" rel="noopener">www.jfff.kr</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/제9회 전주가족영화제,35.8210538273,127.1422469345" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/제9회 전주가족영화제,35.8210538273,127.1422469345" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EC%A0%9C9%ED%9A%8C+%EC%A0%84%EC%A3%BC%EA%B0%80%EC%A1%B1%EC%98%81%ED%99%94%EC%A0%9C&amp;dates=20261204%2F20261206&amp;location=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84+%EC%A0%84%EC%A3%BC%EC%8B%9C+%EC%99%84%EC%82%B0%EA%B5%AC+%EC%A0%84%EC%A3%BC%EA%B0%9D%EC%82%AC3%EA%B8%B8+74-25+%28%EA%B3%A0%EC%82%AC%EB%8F%99%29&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F2828029%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/2828029/event.ics" download="2828029.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>개막식</h3><div class="kv"><span class="k">기간</span><div class="v">12월 4일 (금)</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>〈영광세탁소〉</span><span>〈입에서 손 떼기〉</span><span>〈국일다방〉 (이진우 감독·사회, 최재성 외 3명 공연 개막작)</span></div></div></div></div><div class="pgroup"><h3>핵가족섹션</h3><div class="kv"><span class="k">기간</span><div class="v">12월 5일 (토)</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>〈민들레를 피우는 방법〉</span><span>〈캐모마일〉</span><span>〈어쩌라고 빙빙〉</span><span>〈자격지심〉</span><span>〈틴트〉</span></div></div></div></div><div class="pgroup"><h3>전가족섹션</h3><div class="kv"><span class="k">기간</span><div class="v">12월 5일 (토)</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>〈유등놀이〉</span><span>〈생일〉</span><span>〈영광세탁소〉</span><span>〈국일다방〉</span><span>〈입에서 손 떼기〉</span><span>〈잘가, 안녕〉</span></div></div></div></div><div class="pgroup"><h3>대가족섹션·폐막식</h3><div class="kv"><span class="k">기간</span><div class="v">12월 5일 (토)</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>〈그 여자가 데려갔어〉</span><span>〈엄마딸〉</span><span>〈슈퍼맨을 죽이는 법〉</span><span>〈예감은 틀리지 않는다〉</span></div></div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/2930662/"><b>부안 설(雪)숭어축제</b><span>전북 · 12.11~12.12</span></a><a href="/festival/4178087/"><b>제3회 익산 크리스마스 마켓</b><span>전북 · 12.18~12.25</span></a><a href="/festival/4115275/"><b>쿼드, 연극의 질문들：〈화염〉</b><span>서울 · 11.14~12.06</span></a><a href="/festival/4144190/"><b>2026 인천공항 온-아트 페스티벌</b><span>인천 · 12.05~12.05</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/region/jeonbuk/">전북 축제</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-12-04T00:00:00+09:00"), en=new Date("2026-12-05T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

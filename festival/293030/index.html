@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › <a href="/region/gyeonggi/">경기 축제</a> › <a href="/theme/perform/">공연·영화</a></p>
     <h1>안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">공연·영화</span><span class="chip">경기</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.4.4(토) ~ 2026.11.29(일) · 240일간</dd></div><div><dt>운영 시간</dt><dd>매주 토, 일 14:00</dd></div><div><dt>장소</dt><dd>안성 남사당 공연장</dd></div><div><dt>주소</dt><dd>경기도 안성시 보개면 남사당로 198-2</dd></div><div><dt>요금</dt><dd>성인 12,000원 · 청소년 6,000원 · 어린이 3,000원※ 안성시민, 경로 할인 50%</dd></div><div><dt>주최</dt><dd>안성시</dd></div><div><dt>문의</dt><dd>031-678-2518</dd></div><div><dt>홈페이지</dt><dd><a href="https://공식" target="_blank" rel="noopener">공식</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’,37.0317706868448,127.310126633916" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’,37.0317706868448,127.310126633916" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EC%95%88%EC%84%B1+%EB%82%A8%EC%82%AC%EB%8B%B9%EB%B0%94%EC%9A%B0%EB%8D%95%EC%9D%B4+%ED%92%8D%EB%AC%BC%EB%8B%A8+%EC%83%81%EC%84%A4+%EA%B3%B5%EC%97%B0+%E2%80%98%EA%B3%B0%EB%B1%85%EC%9D%B4%ED%85%84%EB%8B%A4%E2%80%99&amp;dates=20260404%2F20261130&amp;location=%EA%B2%BD%EA%B8%B0%EB%8F%84+%EC%95%88%EC%84%B1%EC%8B%9C+%EB%B3%B4%EA%B0%9C%EB%A9%B4+%EB%82%A8%EC%82%AC%EB%8B%B9%EB%A1%9C+198-2&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F293030%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/293030/event.ics" download="293030.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">풍물단 공연</div></div><ul class="plist"><li>안성 남사당놀이 6마당(풍물, 어름, 버나, 살판, 덧뵈기, 덜미)</li></ul><div class="kv"><span class="k">풍 물</span><div class="v"><div class="chips"><span>태평소</span><span>꽹과리</span><span>징</span><span>장구</span><span>북</span><span>소고 등의 악기로 경쾌한 장단과 몸놀림으로 구성</span></div></div></div><div class="kv"><span class="k">어 름</span><div class="v">높이3m. 길이 10m  줄에서 화려한 기예와 재담으로 이뤄진 해학 가득한 놀이</div></div><div class="kv"><span class="k">버 나</span><div class="v">쳇바퀴나 대접 등을 앵두나무 막대기, 담뱃대 등으로 돌리는 재주</div></div><div class="kv"><span class="k">살 판</span><div class="v">신체를 활용한 덤블링과 유사한 곡예</div></div><div class="kv"><span class="k">덧뵈기</span><div class="v">탈을 쓰고 덧본다는 뜻에서 유래된 탈놀이</div></div><div class="kv"><span class="k">덜 미</span><div class="v">나무를 깍아만든 인형의 목덜미를 잡고 논다하여 붙여진 이름으로 우리나라 전통 인형극</div></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/31/4039531_image2_1.jpg" alt="2026 안성 남사당바우덕이 풍물단 상설 공연 &#x27;곰뱅이텄다&#x27;_(3).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/30/4039530_image2_1.jpg" alt="2026 안성 남사당바우덕이 풍물단 상설 공연 &#x27;곰뱅이텄다&#x27;_(2).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/29/4039529_image2_1.jpeg" alt="2026 안성 남사당바우덕이 풍물단 상설 공연 &#x27;곰뱅이텄다&#x27;_(1).jpeg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4185167/"><b>2026 경기도교육청미래과학교육원 해피온데이</b><span>경기 · 12.05~12.05</span></a><a href="/festival/3352452/"><b>코믹월드 WINTER 2026</b><span>경기 · 12.12~12.13</span></a><a href="/festival/4076709/"><b>문구전 2026 겨울</b><span>경기 · 12.19~12.20</span></a><a href="/festival/2802702/"><b>포천백운계곡 동장군축제</b><span>경기 · 12.24~02.09</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/region/gyeonggi/">경기 축제</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-04-04T00:00:00+09:00"), en=new Date("2026-11-29T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

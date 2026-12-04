@@ -49,6 +49,31 @@ COMMERCIAL_OK = {"Type1", "Type3"}  # 공공누리 1·3유형만 광고가 붙�
 DOW = "월화수목금토일"
 HUBS: set[str] = set()  # 실제로 만들어지는 지역·테마 페이지 주소 (main 에서 채움)
 
+# 공유 버튼: 휴대폰은 기기 공유 창(카톡·문자 등), 공유 창이 없으면 링크 복사. build_site.py 도 같이 쓴다.
+SHARE_HTML = ('<div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button>'
+              '<button type="button" class="btn sbtn" data-copy>링크 복사</button></div>')
+SHARE_CSS = r"""
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+"""
+SHARE_JS = r"""<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
+})();
+</script>"""
+
 
 def hub_link(path: str, text: str) -> str:
     return f'<a href="{path}">{e(text)}</a>' if path in HUBS else e(text)
@@ -478,8 +503,10 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .rel{{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}}
 .rel a{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}}
 .rel a:hover{{border-color:var(--lantern)}} .rel span{{font-size:12px;color:var(--muted)}}
-.cta{{margin-top:34px;text-align:center}}
+.cta{{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}}
+.cta-q{{margin:0;color:var(--muted);font-size:14px}} .cta .share{{margin:0;justify-content:center}}
 .cta a{{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}}
+{SHARE_CSS}
 footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}}
 .fnav{{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px}} .fnav a{{text-decoration:none}} .fnav a:hover{{text-decoration:underline}}
 </style>
@@ -492,6 +519,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
     <p class="crumbs"><a href="/">가볼까</a> › {hub_link(region_path, f"{f['region']} 축제")} › {hub_link(f"/theme/{f['theme']}/", th_name)}</p>
     <h1>{e(name)}</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">{e(th_name)}</span><span class="chip">{e(f['region'])}</span>{'<span class="chip">무료</span>' if f.get('free') is True else ''}</div>
+    {SHARE_HTML}
     <dl class="info">{info_html}</dl>
     {maps}
     {cal_html}
@@ -500,7 +528,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
   {prog_html}
   {gallery}
   {rel_html}
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p>{SHARE_HTML}<a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a>{hub_link(region_path, f"{f['region']} 축제") if region_path in HUBS else ""}<a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 {e(today)}<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -510,6 +538,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
 }})();
 </script>
+{SHARE_JS}
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}}'></script>
 </body>
 </html>

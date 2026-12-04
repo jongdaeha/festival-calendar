@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › 전남 축제 › 꽃·자연</p>
     <h1>대한민국 국향대전</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">꽃·자연</span><span class="chip">전남</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.10.23(금) ~ 2026.11.8(일) · 17일간</dd></div><div><dt>운영 시간</dt><dd>09:00~18:00</dd></div><div><dt>장소</dt><dd>함평 엑스포공원 일원</dd></div><div><dt>주소</dt><dd>전남광주통합특별시 함평군 함평읍 곤재로 27</dd></div><div><dt>요금</dt><dd>유료</dd></div><div><dt>주최</dt><dd>함평군</dd></div><div><dt>문의</dt><dd>061-320-2247</dd></div><div><dt>홈페이지</dt><dd><a href="https://www.hpftf.or.kr/" target="_blank" rel="noopener">www.hpftf.or.kr</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/대한민국 국향대전,35.0561887483,126.5199494216" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/대한민국 국향대전,35.0561887483,126.5199494216" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD+%EA%B5%AD%ED%96%A5%EB%8C%80%EC%A0%84&amp;dates=20261023%2F20261109&amp;location=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C+%ED%95%A8%ED%8F%89%EA%B5%B0+%ED%95%A8%ED%8F%89%EC%9D%8D+%EA%B3%A4%EC%9E%AC%EB%A1%9C+27&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F638576%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/638576/event.ics" download="638576.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>공연</h3><div class="chips"><span>국향 가을음악회</span><span>브라스밴드 거리공연 행진</span><span>제2회 끼스타를 찾아라</span></div></div><div class="pgroup"><h3>프로그램</h3><div class="chips"><span>국화랜드 탈출체험</span><span>국화 DAY in 함평</span><span>국화 공주옷 입기</span><span>국화 공예품 만들기 프로그램  습지정거장 전기카트 체험 등</span></div></div><div class="pgroup"><h3>판매부스</h3><div class="chips"><span>농특산품 판매장</span><span>수공예품 판매장</span><span>먹거리장터</span><span>과일홍보관</span><span>국화분재판매장</span><span>황박이&amp;뽐비 팝업스토어</span></div></div><div class="pgroup"><h3>기타</h3><ul class="plist"><li>유모차∙휠체어 대여소, 식물판매소</li></ul></div><h3 class="psub">이용요금</h3><div class="pgroup"><h3>사전예매</h3><ul class="plist"><li>9. 23.(수) ~ 10. 22.(목)</li></ul><div class="kv"><span class="k">개인</span><div class="v"><div class="chips"><span>성인 6,300원</span><span>청소년·군인 4,500원</span><span>유치원·어린이·경로 2,700원</span></div></div></div><div class="kv"><span class="k">단체</span><div class="v"><div class="chips"><span>성인 5,400원</span><span>청소년·군인 3,600원</span><span>유치원·어린이·경로 1,800원</span></div></div></div></div><div class="pgroup"><h3>현장예매</h3><ul class="plist"><li>10. 23.(목) ~ 11. 8.(일)</li></ul><div class="kv"><span class="k">개인</span><div class="v"><div class="chips"><span>성인 7,000원</span><span>청소년·군인 5,000원</span><span>유치원·어린이·경로 3,000원</span></div></div></div><div class="kv"><span class="k">단체</span><div class="v"><div class="chips"><span>성인 6,000원</span><span>청소년·군인 4,000원</span><span>유치원·어린이·경로 2,000원</span></div></div></div></div><div class="pgroup"><h3>무료입장</h3><div class="chips"><span>함평군민</span><span>만 4세 미만 영유아</span><span>장애인(장애 정도가 심한 장애인은 동반 보호자 1인 포함)</span><span>국가보훈대상자</span></div></div><div class="pgroup"><h3>기타</h3><div class="chips"><span>단체 20명 이상</span><span>경로 만 65세 이상</span><span>자매결연 자치단체 주민 50% 할인</span><span>문화누리카드 사용 가능</span></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/07/4114407_image2_1.JPG" alt="2026 대한민국 국향대전 (2).JPG" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/11/4114411_image2_1.jpg" alt="2026 대한민국 국향대전 포스터.jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/08/4114408_image2_1.JPG" alt="2026 대한민국 국향대전 (3).JPG" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/09/4114409_image2_1.JPG" alt="2026 대한민국 국향대전 (4).JPG" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/10/4114410_image2_1.JPG" alt="2026 대한민국 국향대전 (5).JPG" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3432658/"><b>함평 겨울빛축제</b><span>전남 · 12.18~12.31</span></a><a href="/festival/2614198/"><b>2027 ACE Fair</b><span>전남 · 09.23~09.26</span></a><a href="/festival/3067459/"><b>대천겨울바다사랑축제</b><span>충남 · 12.24~12.27</span></a><a href="/festival/2802702/"><b>포천백운계곡 동장군축제</b><span>경기 · 12.24~02.09</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-10-23T00:00:00+09:00"), en=new Date("2026-11-08T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

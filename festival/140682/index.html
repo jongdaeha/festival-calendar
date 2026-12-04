@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › <a href="/region/chungnam/">충남 축제</a> › <a href="/theme/etc/">체험·기타</a></p>
     <h1>서천 마량진항 해넘이 해돋이 행사</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">체험·기타</span><span class="chip">충남</span><span class="chip">무료</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.12.31(목) ~ 2027.1.1(금) · 2일간</dd></div><div><dt>운영 시간</dt><dd>17:00~24:00</dd></div><div><dt>장소</dt><dd>서천 마량진항</dd></div><div><dt>주소</dt><dd>충청남도 서천군 서면 서인로 58</dd></div><div><dt>요금</dt><dd>무료</dd></div><div><dt>주최</dt><dd>서면개발위원회</dd></div><div><dt>문의</dt><dd>041-952-9123</dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/서천 마량진항 해넘이 해돋이 행사,36.1297476590,126.5036863958" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/서천 마량진항 해넘이 해돋이 행사,36.1297476590,126.5036863958" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EC%84%9C%EC%B2%9C+%EB%A7%88%EB%9F%89%EC%A7%84%ED%95%AD+%ED%95%B4%EB%84%98%EC%9D%B4+%ED%95%B4%EB%8F%8B%EC%9D%B4+%ED%96%89%EC%82%AC&amp;dates=20261231%2F20270102&amp;location=%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84+%EC%84%9C%EC%B2%9C%EA%B5%B0+%EC%84%9C%EB%A9%B4+%EC%84%9C%EC%9D%B8%EB%A1%9C+58&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F140682%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/140682/event.ics" download="140682.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>메인프로그램</h3><div class="chips"><span>새해맞이 불꽃놀이</span><span>일출 맞이 행사</span><span>지역 가수 공연 등</span></div></div><div class="pgroup"><h3>부대프로그램</h3><div class="chips"><span>소원등·소원패달기</span><span>떡국 나눔 행사</span><span>신년 운세 이벤트</span><span>포토존 조성 등</span></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/87/4184787_image2_1.jpg" alt="2026 서천 마량진항 해넘이 해돋이 행사 포스터.jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/1139979/"><b>논산양촌곶감축제</b><span>충남 · 12.11~12.13</span></a><a href="/festival/3067459/"><b>대천겨울바다사랑축제</b><span>충남 · 12.24~12.27</span></a><a href="/festival/2531702/"><b>겨울공주 군밤축제</b><span>충남 · 01.20~01.24</span></a><a href="/festival/4185167/"><b>2026 경기도교육청미래과학교육원 해피온데이</b><span>경기 · 12.05~12.05</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/region/chungnam/">충남 축제</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-12-31T00:00:00+09:00"), en=new Date("2027-01-01T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

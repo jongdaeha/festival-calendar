@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › <a href="/region/gangwon/">강원 축제</a> › <a href="/theme/food/">먹거리</a></p>
     <h1>2026 강릉 로컬 푸드 팝업스토어</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">먹거리</span><span class="chip">강원</span><span class="chip">무료</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.12.1(화) ~ 2026.12.27(일) · 27일간</dd></div><div><dt>운영 시간</dt><dd>11:00~21:00</dd></div><div><dt>장소</dt><dd>성남동 공영주차장</dd></div><div><dt>주소</dt><dd>강원특별자치도 강릉시 성남동 109-1</dd></div><div><dt>요금</dt><dd>무료</dd></div><div><dt>주최</dt><dd>강릉시, 문화체육관광부, 강원특별자치도</dd></div><div><dt>문의</dt><dd>033-655-3230</dd></div><div><dt>홈페이지</dt><dd><a href="https://공식" target="_blank" rel="noopener">공식</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/2026 강릉 로컬 푸드 팝업스토어,37.7517354875,128.8966076947" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 강릉 로컬 푸드 팝업스토어,37.7517354875,128.8966076947" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=2026+%EA%B0%95%EB%A6%89+%EB%A1%9C%EC%BB%AC+%ED%91%B8%EB%93%9C+%ED%8C%9D%EC%97%85%EC%8A%A4%ED%86%A0%EC%96%B4&amp;dates=20261201%2F20261228&amp;location=%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84+%EA%B0%95%EB%A6%89%EC%8B%9C+%EC%84%B1%EB%82%A8%EB%8F%99+109-1&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F4185155%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/4185155/event.ics" download="4185155.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">강릉 로컬 푸드 판매 부스 (공모 선정 셀러 10팀·메뉴 34종)</div></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4181749/"><b>횡성 트윙클 크리스마스가든 축제</b><span>강원 · 12.18~12.27</span></a><a href="/festival/674023/"><b>정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제</b><span>강원 · 12.31~01.01</span></a><a href="/festival/386053/"><b>평창송어축제</b><span>강원 · 01.01~01.31</span></a><a href="/festival/507599/"><b>얼음나라화천 산천어축제</b><span>강원 · 01.09~01.31</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/region/gangwon/">강원 축제</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-12-01T00:00:00+09:00"), en=new Date("2026-12-27T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

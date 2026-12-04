@@ -132,7 +132,7 @@ def page(path: str, title: str, desc: str, body: str, *, has_blog: bool, ld: lis
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 {lds}
-<style>{CSS}</style>
+<style>{CSS}{bp.SHARE_CSS}</style>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="/">가볼<b>까</b></a><span class="sp"></span><nav>{nav_html}</nav></div></header>
@@ -140,6 +140,7 @@ def page(path: str, title: str, desc: str, body: str, *, has_blog: bool, ld: lis
 {body}
 {footer_html(has_blog)}
 </main>
+{bp.SHARE_JS}
 {BEACON}
 </body>
 </html>
@@ -343,7 +344,7 @@ def month_pages(items: list[dict], today: str, has_blog: bool, fest_by_id: dict)
         path = f"/month/{ym}/"
         trail = [("가볼까", "/"), ("축제 모아보기", "/guide/"), (f"{label} 축제", path)]
         body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>{label} 전국 축제 일정 총정리</h1>'
-                f'<p class="lead">{e(summary)}</p>'
+                f'<p class="lead">{e(summary)}</p>{bp.SHARE_HTML}'
                 + stats_html([("이달 축제", len(short)), ("새로 시작", len(new)), ("무료", len(free))]) + "</div>"
                 + intro_html(f"month-{ym}", fest_by_id))
         weeks: dict[str, list] = {}
@@ -396,7 +397,7 @@ def region_pages(items, today, has_blog, fest_by_id) -> list[tuple[str, str, int
                    f"가장 길게 열리는 축제는 {longest['name']}({ldays}일간)이에요.")
         path = f"/region/{slug}/"
         trail = [("가볼까", "/"), ("축제 모아보기", "/guide/"), (f"{region} 축제", path)]
-        body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>{region} 축제 일정</h1><p class="lead">{e(summary)}</p>'
+        body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>{region} 축제 일정</h1><p class="lead">{e(summary)}</p>{bp.SHARE_HTML}'
                 + stats_html([("전체", len(fs)), ("진행 중", len(on)), ("무료", len(free))]) + "</div>"
                 + intro_html(f"region-{slug}", fest_by_id) + by_month_sections(fs, today)
                 + '<div class="cta"><a href="/">달력으로 날짜별 보기 →</a></div>')
@@ -422,7 +423,7 @@ def theme_pages(items, today, has_blog, fest_by_id) -> list[tuple[str, str, int]
                    f"지역별로는 {top_counts([f['region'] for f in fs])} 순으로 많아요.")
         path = f"/theme/{key}/"
         trail = [("가볼까", "/"), ("축제 모아보기", "/guide/"), (f"{name} 축제", path)]
-        body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>{name} 축제 모음</h1><p class="lead">{e(summary)}</p>'
+        body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>{name} 축제 모음</h1><p class="lead">{e(summary)}</p>{bp.SHARE_HTML}'
                 + stats_html([("전체", len(fs)), ("진행 중", len(on)), ("무료", len(free))]) + "</div>"
                 + intro_html(f"theme-{key}", fest_by_id) + by_month_sections(fs, today)
                 + '<p class="summary">테마는 축제 이름과 관광공사 분류를 보고 자동으로 나눠서 일부 다를 수 있어요.</p>'
@@ -440,7 +441,7 @@ def guide_hub(months, regions, themes, has_blog) -> str:
         return '<div class="links">' + "".join(f'<a href="{p}">{e(n)}<small>{c}</small></a>' for p, n, c in ps) + "</div>"
     trail = [("가볼까", "/"), ("축제 모아보기", "/guide/")]
     body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>축제 모아보기</h1>'
-            '<p class="lead">월별·지역별·테마별로 축제를 묶어 정리했어요. 매일 새벽 관광공사 자료로 다시 만들어요.</p></div>'
+            '<p class="lead">월별·지역별·테마별로 축제를 묶어 정리했어요. 매일 새벽 관광공사 자료로 다시 만들어요.</p>' + bp.SHARE_HTML + '</div>'
             f"<h2>월별 총정리</h2>{links(months)}<h2>지역별</h2>{links(regions)}<h2>테마별</h2>{links(themes)}")
     path = "/guide/"
     write(path, page(path, "축제 모아보기: 월별·지역별·테마별 축제 일정 | 가볼까",
@@ -623,7 +624,7 @@ def weekend_page(items: list[dict], today: str, has_blog: bool) -> tuple[str, st
                + (f" 축제가 많은 지역은 {top_counts([f['region'] for f in fs])} 순이에요." if fs else ""))
     path = "/weekend/"
     trail = [("가볼까", "/"), ("이번 주말 축제", path)]
-    body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>이번 주말 축제 · {span}</h1><p class="lead">{e(summary)}</p>'
+    body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>이번 주말 축제 · {span}</h1><p class="lead">{e(summary)}</p>{bp.SHARE_HTML}'
             + stats_html([("이번 주말", len(fs)), ("새로 시작", len(new)), ("마지막 주말", len(ending)), ("무료", len(free))])
             + "</div>")
     if new:

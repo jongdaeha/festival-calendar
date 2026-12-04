@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › 충북 축제 › <a href="/theme/exhibit/">전시·박람회</a></p>
     <h1>충북 괴산 우주특별시：별별탐사대</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">전시·박람회</span><span class="chip">충북</span><span class="chip">무료</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.4.30(목) ~ 2026.12.6(일) · 221일간</dd></div><div><dt>운영 시간</dt><dd>10:00~18:00※ 매주 월요일은 휴관</dd></div><div><dt>장소</dt><dd>충북 괴산 생태뮤지엄</dd></div><div><dt>주소</dt><dd>충청북도 괴산군 괴산읍 충민로검승1길 6</dd></div><div><dt>요금</dt><dd>무료</dd></div><div><dt>주최</dt><dd>충청북도, 괴산군</dd></div><div><dt>문의</dt><dd>043-299-9314</dd></div><div><dt>홈페이지</dt><dd><a href="https://공식" target="_blank" rel="noopener">공식</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/충북 괴산 우주특별시：별별탐사대,36.8053358842675,127.824356316082" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/충북 괴산 우주특별시：별별탐사대,36.8053358842675,127.824356316082" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EC%B6%A9%EB%B6%81+%EA%B4%B4%EC%82%B0+%EC%9A%B0%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%8B%9C%EF%BC%9A%EB%B3%84%EB%B3%84%ED%83%90%EC%82%AC%EB%8C%80&amp;dates=20260430%2F20261207&amp;location=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84+%EA%B4%B4%EC%82%B0%EA%B5%B0+%EA%B4%B4%EC%82%B0%EC%9D%8D+%EC%B6%A9%EB%AF%BC%EB%A1%9C%EA%B2%80%EC%8A%B91%EA%B8%B8+6&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F4062805%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/4062805/event.ics" download="4062805.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>제 1 전시실 별별아트</h3><ul class="plist"><li>우주생태&#x27; 가설 기반으로 작가들이 만든 다양한 설치 미술을 경험하는 공간</li><li>설치미술, 그래피티, UV아트 사운드 인터랙티브 등 다양한 현대미술 요소를 경험</li></ul></div><div class="pgroup"><h3>제 2 전시실 별별놀이</h3><ul class="plist"><li>동화적 상상력으로 은유한 &#x27;은하수&#x27;를 놀이로 통해 인지하며 체험하는 공간</li></ul></div><div class="pgroup"><h3>제 3 전시실 별별생각</h3><ul class="plist"><li>&#x27;우주는 무한한 상상의 캔버스&#x27;라는 명제로 연출된 다양한 기초 미술 교육 체험 공간</li><li>전시를 통해 떠올린 상상과 아이디어를 능동적으로 참여하여 완성하는 창작 활동</li></ul></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/650690/"><b>영동곶감축제</b><span>충북 · 01.22~01.24</span></a><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/2515174/"><b>2026 전국민 AI 페스티벌</b><span>서울 · 12.11~12.13</span></a><a href="/festival/3352452/"><b>코믹월드 WINTER 2026</b><span>경기 · 12.12~12.13</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-04-30T00:00:00+09:00"), en=new Date("2026-12-06T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

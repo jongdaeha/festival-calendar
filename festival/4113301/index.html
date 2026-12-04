@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › 경남 축제 › <a href="/theme/etc/">체험·기타</a></p>
     <h1>2026 렉키의 수상한 피크닉</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">체험·기타</span><span class="chip">경남</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.11.14(토) ~ 2026.11.15(일) · 2일간</dd></div><div><dt>운영 시간</dt><dd>11:00~17:00</dd></div><div><dt>장소</dt><dd>창원 돝섬</dd></div><div><dt>주소</dt><dd>경상남도 창원시 마산합포구 돝섬1길 275 (월영동)</dd></div><div><dt>요금</dt><dd>입장료 무료 · 돝섬 입도 유람선 도선료 9,000원 (행사기간 한정 할인가, 정상가 12,000원) · Trace247 미션투어(1인) 5,000원 · 요트 체험 프로그램(1인) 15,000원 (11/14~15 한정 운영)</dd></div><div><dt>주최</dt><dd>한국관광공사 부울경지사, 창원시</dd></div><div><dt>문의</dt><dd>02-6953-7101</dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/2026 렉키의 수상한 피크닉,35.1782828634,128.5809535308" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 렉키의 수상한 피크닉,35.1782828634,128.5809535308" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=2026+%EB%A0%89%ED%82%A4%EC%9D%98+%EC%88%98%EC%83%81%ED%95%9C+%ED%94%BC%ED%81%AC%EB%8B%89&amp;dates=20261114%2F20261116&amp;location=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84+%EC%B0%BD%EC%9B%90%EC%8B%9C+%EB%A7%88%EC%82%B0%ED%95%A9%ED%8F%AC%EA%B5%AC+%EB%8F%9D%EC%84%AC1%EA%B8%B8+275+%28%EC%9B%94%EC%98%81%EB%8F%99%29&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F4113301%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/4113301/event.ics" download="4113301.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>피크닉 프로그램</h3><ul class="plist"><li>Rest in the 피크닉 — 잔디광장 캠핑·피크닉 테마 프로그램</li><li>Fun in the 피크닉 — 운동회·야유회 컨셉의 현장 참여형 레크레이션</li><li>Play in the 피크닉 — 가족 단위 관광객을 위한 놀이소품 플레이존</li><li>Melody in the 피크닉 — 작은음악회 및 하모니 콘서트</li></ul></div><div class="pgroup"><h3>지도 기반 DX 프로그램</h3><ul class="plist"><li>Trace247 — 웹앱 기반 추리 해결형 미션투어 (유료, 1인 5,000원)</li><li>Race247 — 웹앱 기반 도보투어 프로그램 (무료)</li></ul></div><div class="pgroup"><h3>수상한 매점</h3><ul class="plist"><li>경남관광기업지원센터·관광스타트업 홍보 팝업 운영</li></ul></div><div class="pgroup"><h3>기타 프로그램</h3><div class="chips"><span>요트투어</span><span>한복체험</span><span>포토존 등</span></div></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4185167/"><b>2026 경기도교육청미래과학교육원 해피온데이</b><span>경기 · 12.05~12.05</span></a><a href="/festival/2828431/"><b>한강페스티벌</b><span>서울 · 12.19~12.27</span></a><a href="/festival/4185183/"><b>2026 소공인 페스타</b><span>서울 · 12.22~12.23</span></a><a href="/festival/2802077/"><b>2026 과학영재교육 페스티벌</b><span>서울 · 12.23~12.23</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-11-14T00:00:00+09:00"), en=new Date("2026-11-15T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

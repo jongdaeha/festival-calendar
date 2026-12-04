@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › <a href="/region/seoul/">서울 축제</a> › 전통·역사</p>
     <h1>서울 왕궁수문장 교대의식</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">전통·역사</span><span class="chip">서울</span><span class="chip">무료</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.1.1(목) ~ 2026.12.31(목) · 365일간</dd></div><div><dt>운영 시간</dt><dd>11:00 / 14:00※ 매주 월요일 휴무</dd></div><div><dt>장소</dt><dd>덕수궁 대한문 앞</dd></div><div><dt>주소</dt><dd>서울특별시 중구 세종대로 99 (정동)</dd></div><div><dt>요금</dt><dd>무료</dd></div><div><dt>주최</dt><dd>서울특별시</dd></div><div><dt>문의</dt><dd>02-6242-7402</dd></div><div><dt>홈페이지</dt><dd><a href="http://www.royalguard.kr" target="_blank" rel="noopener">www.royalguard.kr</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/서울 왕궁수문장 교대의식,37.565054919430565,126.97657463444833" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/서울 왕궁수문장 교대의식,37.565054919430565,126.97657463444833" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EC%84%9C%EC%9A%B8+%EC%99%95%EA%B6%81%EC%88%98%EB%AC%B8%EC%9E%A5+%EA%B5%90%EB%8C%80%EC%9D%98%EC%8B%9D&amp;dates=20260101%2F20270101&amp;location=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+%EC%A4%91%EA%B5%AC+%EC%84%B8%EC%A2%85%EB%8C%80%EB%A1%9C+99+%28%EC%A0%95%EB%8F%99%29&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F292961%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/292961/event.ics" download="292961.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">주요 프로그램</span><div class="v">서울왕궁수문장 교대의식</div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>&#x27;나도 수문장이다&#x27; 체험</span><span>&#x27;개식타고&#x27; 체험</span><span>전통복식 체험</span><span>&#x27;내 생애 특별한 날’ 촬영 체험</span></div></div></div></div><h3 class="psub">부대 행사 및 프로그램 세부 정보</h3><div class="pgroup"><h3>나도 수문장이다</h3><div class="kv"><span class="k">운영 기간</span><div class="v">매주 화요일~일요일 (교대의식 진행 시간)</div></div><div class="kv"><span class="k">체험 인원</span><div class="v">회당 1명</div></div><div class="kv"><span class="k">주요 내용</span><div class="v"><div class="chips"><span>수문군 역할 체험</span><span>복식 착용</span><span>역할 교육</span></div></div></div><div class="kv"><span class="k">비고</span><div class="v">사전 신청 필수 / 체험일 1시간 전 대기실 도착</div></div></div><div class="pgroup"><h3>개식타고</h3><div class="kv"><span class="k">운영 기간</span><div class="v">매주 화요일~일요일 (교대의식 진행 시간)</div></div><div class="kv"><span class="k">체험 인원</span><div class="v">회당 1명</div></div><div class="kv"><span class="k">주요 내용</span><div class="v"><div class="chips"><span>엄고수 역할 체험</span><span>복식 착용</span><span>역할 교육</span></div></div></div><div class="kv"><span class="k">비고</span><div class="v">사전 신청 필수 / 체험일 30분 전 대기실 도착</div></div></div><div class="pgroup"><h3>전통복식 체험</h3><div class="kv"><span class="k">운영 기간</span><div class="v">주말 및 공휴일 10:30~15:30</div></div><div class="kv"><span class="k">체험 인원</span><div class="v">제한 없음</div></div><div class="kv"><span class="k">주요 내용</span><div class="v">현장 복식 착용 체험</div></div><div class="kv"><span class="k">비고</span><div class="v">무료 운영</div></div></div><div class="pgroup"><h3>내 생애 특별한 날</h3><div class="kv"><span class="k">운영 기간</span><div class="v"><div class="chips"><span>매주 화요일</span><span>수요일</span><span>금요일 (10:00, 13:00, 15:00)</span></div></div></div><div class="kv"><span class="k">체험 인원</span><div class="v">회당 1팀(5명 이내)</div></div><div class="kv"><span class="k">주요 내용</span><div class="v"><div class="chips"><span>수문장과 기념사진 촬영</span><span>즉석사진 1매 제공</span></div></div></div><div class="kv"><span class="k">비고</span><div class="v"><div class="chips"><span>동일 인 중복 신청 불가</span><span>사진 장비·의상·소품·메이크업 등 미제공</span><span>수문군 이동 촬영 불가</span></div></div></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/23/4003323_image2_1.jpg" alt="서울 왕궁수문장 교대의식 (1).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/25/4003325_image2_1.jpg" alt="서울 왕궁수문장 교대의식 (3).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/26/4003326_image2_1.jpg" alt="서울 왕궁수문장 교대의식 (4).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/21/4003321_image2_1.jpg" alt="서울 왕궁수문장 교대의식 (8).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/24/4003324_image2_1.jpg" alt="서울 왕궁수문장 교대의식 (2).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/27/4003327_image2_1.jpg" alt="서울 왕궁수문장 교대의식 (5).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/19/4003319_image2_1.jpg" alt="서울 왕궁수문장 교대의식 (6).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/20/4003320_image2_1.jpg" alt="서울 왕궁수문장 교대의식 (7).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/4115275/"><b>쿼드, 연극의 질문들：〈화염〉</b><span>서울 · 11.14~12.06</span></a><a href="/festival/3439947/"><b>강남아이즈 미디어 윈터페스타</b><span>서울 · 12.03~12.27</span></a><a href="/festival/4108260/"><b>2026 HUG RUN 허그런</b><span>서울 · 12.05~12.05</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/region/seoul/">서울 축제</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-01-01T00:00:00+09:00"), en=new Date("2026-12-31T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

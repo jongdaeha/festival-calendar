@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › 전남 축제 › <a href="/theme/sport/">걷기·달리기</a></p>
     <h1>2026 금남로 차 없는 거리 ‘걷자잉’</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">걷기·달리기</span><span class="chip">전남</span><span class="chip">무료</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.4.4(토) ~ 2026.11.7(토) · 218일간</dd></div><div><dt>운영 시간</dt><dd>13:00~19:00</dd></div><div><dt>장소</dt><dd>전일빌딩245</dd></div><div><dt>주소</dt><dd>전남광주통합특별시 동구 금남로 245 (금남로1가)</dd></div><div><dt>요금</dt><dd>무료</dd></div><div><dt>주최</dt><dd>광주광역시 동구</dd></div><div><dt>문의</dt><dd>062-413-2535</dd></div><div><dt>홈페이지</dt><dd><a href="https://공식" target="_blank" rel="noopener">공식</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/2026 금남로 차 없는 거리 ‘걷자잉’,35.14836487617714,126.91873155733187" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/2026 금남로 차 없는 거리 ‘걷자잉’,35.14836487617714,126.91873155733187" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=2026+%EA%B8%88%EB%82%A8%EB%A1%9C+%EC%B0%A8+%EC%97%86%EB%8A%94+%EA%B1%B0%EB%A6%AC+%E2%80%98%EA%B1%B7%EC%9E%90%EC%9E%89%E2%80%99&amp;dates=20260404%2F20261108&amp;location=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C+%EB%8F%99%EA%B5%AC+%EA%B8%88%EB%82%A8%EB%A1%9C+245+%28%EA%B8%88%EB%82%A8%EB%A1%9C1%EA%B0%80%29&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F3478890%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/3478890/event.ics" download="3478890.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>상설프로그램</h3><div class="kv"><span class="k">쉬자잉</span><div class="v"><div class="chips"><span>보드게임존</span><span>독서라운지</span><span>종합운영본부(안내 및 이벤트 운영)</span><span>메인무대</span></div></div></div><div class="kv"><span class="k">줄여잉</span><div class="v"><div class="chips"><span>지역상인 플리마켓</span><span>친환경 단체부스</span><span>분필아트존</span><span>푸드트럭</span><span>다회용기 반납소</span><span>대형포토존</span></div></div></div><div class="kv"><span class="k">놀자잉</span><div class="v"><div class="chips"><span>플레이그라운드(에어바운스/오락기기)</span><span>생활체육공간(농구장/탁구장)</span><span>시민참여광장(지역 청년 버스킹)</span><span>자전거 수리소 및 교육장</span></div></div></div></div><div class="pgroup"><h3>월별콘텐츠</h3><ul class="plist"><li>4월 : 선포식(14:00~16:00 / 오프닝 공연, 그래피티 버스퍼포먼스, EDM 대자보워킹)</li><li>5월 : 유소년 축구대회(14:00~17:00), 청소년 농구대회(15:00~18:00)</li><li>6월: 호국보훈 꽃이 피었습니다.(15:00~17:00), 무드 선셋 요가클래스(18:30~19:30)</li><li>7-8월: 금남로 무비나잇(20:00~22:00 / 월 1회), 썸머페스티벌(16:00~20:00 / 월 1회)</li><li>9월: 독서파티 &#x27;북가티&#x27;(14:00~17:00), 인문골든벨(17:00~19:00)</li><li>11월: 2026 걷자잉 송년회(14:00~17:00 / 성과 공유, 탄소절감 우수시민 시상, 퍼레이드)</li></ul></div><div class="pgroup"><h3>이벤트</h3><div class="chips"><span>걷자잉 여권 및 굿즈 배포</span><span>대자보 실천 인증 인센티브</span><span>금남지하상가 페이백</span></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/17/4040617_image2_1.jpg" alt="2026 금남로 차 없는 거리 &#x27;걷자잉&#x27; (3).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/18/4040618_image2_1.jpg" alt="2026 금남로 차 없는 거리 &#x27;걷자잉&#x27; (4).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/16/4040616_image2_1.jpg" alt="2026 금남로 차 없는 거리 &#x27;걷자잉&#x27; (2).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/15/4040615_image2_1.jpg" alt="2026 금남로 차 없는 거리 &#x27;걷자잉&#x27; (1).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3432658/"><b>함평 겨울빛축제</b><span>전남 · 12.18~12.31</span></a><a href="/festival/2614198/"><b>2027 ACE Fair</b><span>전남 · 09.23~09.26</span></a><a href="/festival/4108260/"><b>2026 HUG RUN 허그런</b><span>서울 · 12.05~12.05</span></a><a href="/festival/4095478/"><b>부산브릿지마라톤</b><span>부산 · 12.06~12.06</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-04-04T00:00:00+09:00"), en=new Date("2026-11-07T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › 인천 축제 › <a href="/theme/xmas/">크리스마스·마켓</a></p>
     <h1>오슬로우 빈티지 크리스마스 마켓</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">크리스마스·마켓</span><span class="chip">인천</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.12.4(금) ~ 2026.12.20(일) · 17일간</dd></div><div><dt>운영 시간</dt><dd>11:00~19:00</dd></div><div><dt>장소</dt><dd>인천 상상플랫폼 1관·2관·라운지</dd></div><div><dt>주소</dt><dd>인천광역시 제물포구 월미로 33 (북성동1가)</dd></div><div><dt>요금</dt><dd>온라인 예매 8,000원 · 현장 구매 10,000원※ 무료- 초등학생 이하</dd></div><div><dt>주최</dt><dd>한국빈티지문화협회</dd></div><div><dt>문의</dt><dd>010-2258-9475</dd></div><div><dt>홈페이지</dt><dd><a href="https://공식" target="_blank" rel="noopener">공식</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/오슬로우 빈티지 크리스마스 마켓,37.4765685240,126.6144291728" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/오슬로우 빈티지 크리스마스 마켓,37.4765685240,126.6144291728" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EC%98%A4%EC%8A%AC%EB%A1%9C%EC%9A%B0+%EB%B9%88%ED%8B%B0%EC%A7%80+%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4+%EB%A7%88%EC%BC%93&amp;dates=20261204%2F20261221&amp;location=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C+%EC%A0%9C%EB%AC%BC%ED%8F%AC%EA%B5%AC+%EC%9B%94%EB%AF%B8%EB%A1%9C+33+%28%EB%B6%81%EC%84%B1%EB%8F%991%EA%B0%80%29&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F3522322%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/3522322/event.ics" download="3522322.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><div class="kv"><span class="k">기간</span><div class="v">2026. 12. 4.(금) ~ 12. 20.(일), 매주 금·토·일 (총 9일)</div></div><div class="kv"><span class="k">시간</span><div class="v">11:00~19:00</div></div><div class="kv"><span class="k">장소</span><div class="v">인천 상상플랫폼 1관·2관·라운지</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v"><div class="chips"><span>빈티지 의류</span><span>패션 잡화</span><span>소품 및 공예품 전시·판매</span></div></div></div><div class="kv"><span class="k">부대 행사 및 프로그램</span><div class="v"><div class="chips"><span>공연 프로그램 (재즈·어쿠스틱·시티팝·프렌치 샹송·라틴 음악·DJ 공연)</span><span>크리스마스 포토존 운영</span><span>F&amp;B 판매</span><span>크리스마스 오너먼트 만들기 체험 등</span></div></div></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/31/4136131_image2_1.png" alt="2026 오슬로우 빈티지 크리스마스 마켓 (7).png" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/32/4136132_image2_1.png" alt="2026 오슬로우 빈티지 크리스마스 마켓 (8).png" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/30/4136130_image2_1.png" alt="2026 오슬로우 빈티지 크리스마스 마켓 (6).png" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/29/4136129_image2_1.png" alt="2026 오슬로우 빈티지 크리스마스 마켓 (5).png" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/27/4136127_image2_1.png" alt="2026 오슬로우 빈티지 크리스마스 마켓 (3).png" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/28/4136128_image2_1.png" alt="2026 오슬로우 빈티지 크리스마스 마켓 (4).png" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/25/4136125_image2_1.png" alt="2026 오슬로우 빈티지 크리스마스 마켓 (1).png" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/26/4136126_image2_1.png" alt="2026 오슬로우 빈티지 크리스마스 마켓 (2).png" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/4144190/"><b>2026 인천공항 온-아트 페스티벌</b><span>인천 · 12.05~12.05</span></a><a href="/festival/3437916/"><b>크리스마스 빌리지 부산 2026</b><span>부산 · 11.26~12.25</span></a><a href="/festival/3578130/"><b>울산 크리스마스 마켓</b><span>울산 · 11.27~12.26</span></a><a href="/festival/4153641/"><b>2026 럭키칠곡 크리스마스 마켓</b><span>경북 · 12.01~01.10</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-12-04T00:00:00+09:00"), en=new Date("2026-12-20T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

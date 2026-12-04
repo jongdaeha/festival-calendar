@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › 전남 축제 › <a href="/theme/exhibit/">전시·박람회</a></p>
     <h1>제16회 광주비엔날레</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">전시·박람회</span><span class="chip">전남</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.9.5(토) ~ 2026.11.15(일) · 72일간</dd></div><div><dt>운영 시간</dt><dd>10:00~18:00</dd></div><div><dt>장소</dt><dd>광주비엔날레전시관</dd></div><div><dt>주소</dt><dd>전남광주통합특별시 북구 비엔날레로 111 (용봉동)</dd></div><div><dt>요금</dt><dd>본판매권 20,000원 · 사전예매 17,000원 · 전남광주통합특별할인 14,000원※ 자세한 이용요금은 공식 홈페이지 참조</dd></div><div><dt>주최</dt><dd>(재)광주비엔날레</dd></div><div><dt>문의</dt><dd>062-608-4500</dd></div><div><dt>홈페이지</dt><dd><a href="https://youmustchangeyourlife.kr/" target="_blank" rel="noopener">youmustchangeyourlife.kr</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/제16회 광주비엔날레,35.1830982815,126.8892086565" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/제16회 광주비엔날레,35.1830982815,126.8892086565" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EC%A0%9C16%ED%9A%8C+%EA%B4%91%EC%A3%BC%EB%B9%84%EC%97%94%EB%82%A0%EB%A0%88&amp;dates=20260905%2F20261116&amp;location=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C+%EB%B6%81%EA%B5%AC+%EB%B9%84%EC%97%94%EB%82%A0%EB%A0%88%EB%A1%9C+111+%28%EC%9A%A9%EB%B4%89%EB%8F%99%29&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F617992%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/617992/event.ics" download="617992.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><ul class="plist"><li>개막주간프로그램</li></ul></div><div class="pgroup"><h3>참여작가퍼포먼스</h3><div class="kv"><span class="k">기간</span><div class="v">2026. 9. 5.-9. 6.</div></div><div class="kv"><span class="k">안젤라고 - 11</span><div class="v"><div class="chips"><span>00</span><span>12:00</span><span>13:00</span><span>14:00</span><span>15:00</span><span>16:00</span><span>17:00</span></div></div></div><div class="kv"><span class="k">권병준, 박찬경 – 12</span><div class="v">00</div></div><div class="kv"><span class="k">장소</span><div class="v">광주비엔날레 전시관</div></div><div class="kv"><span class="k">주요 프로그램</span><div class="v">참여작가퍼포먼스</div></div></div><div class="pgroup"><h3>전시 연계 토크 프로그램</h3><div class="kv"><span class="k">기간</span><div class="v">2026. 9. 5. 13:00-19:00</div></div><div class="kv"><span class="k">장소</span><div class="v">광주비엔날레 전시관 거시기홀</div></div></div><div class="pgroup"><h3>큐레이터 전시 투어</h3><div class="kv"><span class="k">기간</span><div class="v">2026. 9. 6. 13:00-17:00</div></div><p class="plabel">시간표</p><div class="kv"><span class="k">제1전시실</span><div class="v">13:00-14:00</div></div><div class="kv"><span class="k">제2전시실</span><div class="v">14:00-15:00</div></div><div class="kv"><span class="k">제3전시실</span><div class="v">15:00-16:00</div></div><div class="kv"><span class="k">제4전시실</span><div class="v">16:00-17:00</div></div><div class="kv"><span class="k">제5전시실</span><div class="v">17:00-17:30</div></div><div class="kv"><span class="k">장소</span><div class="v">광주비엔날레 전시관</div></div></div><div class="pgroup"><h3>광주비엔날레 아카데미</h3><div class="kv"><span class="k">기간</span><div class="v">2026. 9. 5.-9. 13., 일 2회(11:00 / 14:00)</div></div><ul class="plist"><li>2026. 9. 19.-11. 15., 매주 토·일요일 일 2회(11:00 / 14:00)</li></ul><div class="kv"><span class="k">＊미운영일</span><div class="v"><div class="chips"><span>9. 26.</span><span>9. 27.</span><span>10. 3.</span><span>10. 4.</span></div></div></div><div class="kv"><span class="k">장소</span><div class="v">국립아시아문화전당(ACC) → 은암미술관 → 전일빌딩245 → 5·18민주화운동기록관</div></div><p class="pnote">※ 네이버 예약하기에서 ‘도시 기억의 변화’ 검색하여 사전 신청</p></div></div></section>
   
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/3432658/"><b>함평 겨울빛축제</b><span>전남 · 12.18~12.31</span></a><a href="/festival/2614198/"><b>2027 ACE Fair</b><span>전남 · 09.23~09.26</span></a><a href="/festival/4127713/"><b>《소장품, 시대의 장면들》</b><span>서울 · 10.16~12.06</span></a><a href="/festival/2515174/"><b>2026 전국민 AI 페스티벌</b><span>서울 · 12.11~12.13</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-09-05T00:00:00+09:00"), en=new Date("2026-11-15T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

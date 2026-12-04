@@ -69,8 +69,17 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
 .rel a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .rel a:hover{border-color:var(--lantern)} .rel span{font-size:12px;color:var(--muted)}
-.cta{margin-top:34px;text-align:center}
+.cta{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.cta-q{margin:0;color:var(--muted);font-size:14px} .cta .share{margin:0;justify-content:center}
 .cta a{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+
 footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .fnav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .fnav a{text-decoration:none} .fnav a:hover{text-decoration:underline}
 </style>
@@ -83,6 +92,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › <a href="/region/jeonbuk/">전북 축제</a> › <a href="/theme/xmas/">크리스마스·마켓</a></p>
     <h1>제3회 익산 크리스마스 마켓</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">크리스마스·마켓</span><span class="chip">전북</span><span class="chip">무료</span></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.12.18(금) ~ 2026.12.25(금) · 8일간</dd></div><div><dt>운영 시간</dt><dd>14:00~20:00</dd></div><div><dt>장소</dt><dd>익산근대역사관</dd></div><div><dt>주소</dt><dd>전북특별자치도 익산시 중앙로 12-151 (중앙동2가)</dd></div><div><dt>요금</dt><dd>무료</dd></div><div><dt>주최</dt><dd>익산시</dd></div><div><dt>문의</dt><dd>063-853-6783</dd></div><div><dt>홈페이지</dt><dd><a href="https://공식" target="_blank" rel="noopener">공식</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/제3회 익산 크리스마스 마켓,35.9381102381,126.9480061240" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/제3회 익산 크리스마스 마켓,35.9381102381,126.9480061240" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EC%A0%9C3%ED%9A%8C+%EC%9D%B5%EC%82%B0+%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4+%EB%A7%88%EC%BC%93&amp;dates=20261218%2F20261226&amp;location=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84+%EC%9D%B5%EC%82%B0%EC%8B%9C+%EC%A4%91%EC%95%99%EB%A1%9C+12-151+%28%EC%A4%91%EC%95%99%EB%8F%992%EA%B0%80%29&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F4178087%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/4178087/event.ics" download="4178087.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -91,7 +101,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   <section><h2>프로그램</h2><div class="program"><div class="pgroup"><h3>눈 내리는 점등식</h3><div class="kv"><span class="k">기간</span><div class="v">12월 18일 19:00</div></div><div class="kv"><span class="k">장소</span><div class="v">익산근대역사관 야외광장</div></div></div><div class="pgroup"><h3>이리오숍 플리마켓</h3><div class="kv"><span class="k">기간</span><div class="v"><div class="chips"><span>12월 18일</span><span>19일</span><span>20일</span><span>24일</span><span>25일 14:00~20:00</span></div></div></div><div class="kv"><span class="k">장소</span><div class="v">익산근대역사관 앞 원도심 일부 일원</div></div></div><div class="pgroup"><h3>체험 프로그램</h3><div class="kv"><span class="k">기간</span><div class="v"><div class="chips"><span>12월 19일</span><span>20일</span><span>24일</span><span>25일</span><span>15시 ~19시</span></div></div></div><div class="kv"><span class="k">장소</span><div class="v">익산근대역사관 앞 원도심 일부 일원</div></div><div class="kv"><span class="k">트리점등</span><div class="v">행사 기간 내 17:00~22:00</div></div></div></div></section>
   <section><h2>사진</h2><div class="gal"><figure><img src="https://tong.visitkorea.or.kr/cms/resource/90/4178090_image2_1.jpg" alt="2026 제3회 익산 크리스마스 마켓 (2).jpg" loading="lazy" width="400" height="300"></figure><figure><img src="https://tong.visitkorea.or.kr/cms/resource/89/4178089_image2_1.jpg" alt="2026 제3회 익산 크리스마스 마켓 (1).jpg" loading="lazy" width="400" height="300"></figure></div><p class="src">사진 출처: 한국관광공사 (공공누리 제3유형)</p></section>
   <section><h2>함께 가볼 만한 축제</h2><div class="rel"><a href="/festival/2828029/"><b>제9회 전주가족영화제</b><span>전북 · 12.04~12.05</span></a><a href="/festival/2930662/"><b>부안 설(雪)숭어축제</b><span>전북 · 12.11~12.12</span></a><a href="/festival/3437916/"><b>크리스마스 빌리지 부산 2026</b><span>부산 · 11.26~12.25</span></a><a href="/festival/3578130/"><b>울산 크리스마스 마켓</b><span>울산 · 11.27~12.26</span></a></div></section>
-  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a><a href="/region/jeonbuk/">전북 축제</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 2026-12-04<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
@@ -99,6 +109,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
   var s=new Date("2026-12-18T00:00:00+09:00"), en=new Date("2026-12-25T23:59:59+09:00"), now=new Date(), el=document.getElementById("dday");
   var d=Math.ceil((s-now)/864e5);
   el.textContent = now>en ? "종료" : now>=s ? "진행 중" : "D-"+d;
+})();
+</script>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

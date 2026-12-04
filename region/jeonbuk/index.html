@@ -63,14 +63,34 @@ h2{font-size:20px;margin:36px 0 12px} h3{font-size:16px;margin:24px 0 8px}
 .sitefoot{margin-top:56px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .sitefoot nav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .sitefoot nav a{text-decoration:none} .sitefoot nav a:hover{text-decoration:underline}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 14px} th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top} th{background:var(--surface-2)}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="/">가볼<b>까</b></a><span class="sp"></span><nav><a href="/">캘린더</a><a href="/weekend/">이번 주말</a><a href="/guide/" aria-current="page">모아보기</a></nav></div></header>
 <main class="wrap">
-<div class="pagehead"><p class="crumbs"><a href="/">가볼까</a> › <a href="/guide/">축제 모아보기</a></p><h1>전북 축제 일정</h1><p class="lead">전북에서 지금 진행 중이거나 앞으로 열릴 축제는 3개예요. 지금 열리고 있는 축제가 1개, 무료 축제가 3개이고, 테마로는 공연·영화(1개), 겨울·눈(1개)가 많아요. 가장 길게 열리는 축제는 제3회 익산 크리스마스 마켓(8일간)이에요.</p><div class="stats"><div class="stat"><small>전체</small><b>3</b></div><div class="stat"><small>진행 중</small><b>1</b></div><div class="stat"><small>무료</small><b>3</b></div></div></div><h2>지금 진행 중 <small>(1)</small></h2><div class="flist"><a class="fcard" href="/festival/2828029/"><span class="th" style="background-image:url('https://tong.visitkorea.or.kr/cms/resource/79/4180879_image3_1.jpg')"></span><span class="tx"><b>제9회 전주가족영화제</b><span>12.4(금) ~ 12.5(토)</span><span><i class="tag on">진행 중</i><i class="tag free">무료</i>전북특별자치도 전주시</span></span></a></div><h2><a href="/month/2026-12/">2026년 12월</a> 시작 <small>(2)</small></h2><div class="flist"><a class="fcard" href="/festival/2930662/"><span class="th" style="background-image:url('https://tong.visitkorea.or.kr/cms/resource/01/4181801_image3_1.jpg')"></span><span class="tx"><b>부안 설(雪)숭어축제</b><span>12.11(금) ~ 12.12(토)</span><span><i class="tag free">무료</i>전북특별자치도 부안군</span></span></a><a class="fcard" href="/festival/4178087/"><span class="th" style="background-image:url('https://tong.visitkorea.or.kr/cms/resource/91/4178091_image3_1.png')"></span><span class="tx"><b>제3회 익산 크리스마스 마켓</b><span>12.18(금) ~ 12.25(금)</span><span><i class="tag free">무료</i>전북특별자치도 익산시</span></span></a></div><div class="cta"><a href="/">달력으로 날짜별 보기 →</a></div>
+<div class="pagehead"><p class="crumbs"><a href="/">가볼까</a> › <a href="/guide/">축제 모아보기</a></p><h1>전북 축제 일정</h1><p class="lead">전북에서 지금 진행 중이거나 앞으로 열릴 축제는 3개예요. 지금 열리고 있는 축제가 1개, 무료 축제가 3개이고, 테마로는 공연·영화(1개), 겨울·눈(1개)가 많아요. 가장 길게 열리는 축제는 제3회 익산 크리스마스 마켓(8일간)이에요.</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div><div class="stats"><div class="stat"><small>전체</small><b>3</b></div><div class="stat"><small>진행 중</small><b>1</b></div><div class="stat"><small>무료</small><b>3</b></div></div></div><h2>지금 진행 중 <small>(1)</small></h2><div class="flist"><a class="fcard" href="/festival/2828029/"><span class="th" style="background-image:url('https://tong.visitkorea.or.kr/cms/resource/79/4180879_image3_1.jpg')"></span><span class="tx"><b>제9회 전주가족영화제</b><span>12.4(금) ~ 12.5(토)</span><span><i class="tag on">진행 중</i><i class="tag free">무료</i>전북특별자치도 전주시</span></span></a></div><h2><a href="/month/2026-12/">2026년 12월</a> 시작 <small>(2)</small></h2><div class="flist"><a class="fcard" href="/festival/2930662/"><span class="th" style="background-image:url('https://tong.visitkorea.or.kr/cms/resource/01/4181801_image3_1.jpg')"></span><span class="tx"><b>부안 설(雪)숭어축제</b><span>12.11(금) ~ 12.12(토)</span><span><i class="tag free">무료</i>전북특별자치도 부안군</span></span></a><a class="fcard" href="/festival/4178087/"><span class="th" style="background-image:url('https://tong.visitkorea.or.kr/cms/resource/91/4178091_image3_1.png')"></span><span class="tx"><b>제3회 익산 크리스마스 마켓</b><span>12.18(금) ~ 12.25(금)</span><span><i class="tag free">무료</i>전북특별자치도 익산시</span></span></a></div><div class="cta"><a href="/">달력으로 날짜별 보기 →</a></div>
 <footer class="sitefoot"><nav><a href="/">축제 캘린더</a><a href="/weekend/">이번 주말 축제</a><a href="/guide/">축제 모아보기</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>가볼까 · 축제 정보 출처: 한국관광공사 TourAPI. 일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
+})();
+</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>
 </body>
 </html>

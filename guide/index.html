@@ -63,14 +63,34 @@ h2{font-size:20px;margin:36px 0 12px} h3{font-size:16px;margin:24px 0 8px}
 .sitefoot{margin-top:56px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:12px}
 .sitefoot nav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px} .sitefoot nav a{text-decoration:none} .sitefoot nav a:hover{text-decoration:underline}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 14px} th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top} th{background:var(--surface-2)}
+
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
+.sbtn:hover{border-color:var(--lantern)}
+.sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
+  border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="/">가볼<b>까</b></a><span class="sp"></span><nav><a href="/">캘린더</a><a href="/weekend/">이번 주말</a><a href="/guide/" aria-current="page">모아보기</a></nav></div></header>
 <main class="wrap">
-<div class="pagehead"><p class="crumbs"><a href="/">가볼까</a></p><h1>축제 모아보기</h1><p class="lead">월별·지역별·테마별로 축제를 묶어 정리했어요. 매일 새벽 관광공사 자료로 다시 만들어요.</p></div><h2>월별 총정리</h2><div class="links"><a href="/month/2026-12/">2026년 12월<small>45</small></a><a href="/month/2027-01/">2027년 1월<small>20</small></a><a href="/month/2027-02/">2027년 2월<small>3</small></a></div><h2>지역별</h2><div class="links"><a href="/region/seoul/">서울<small>17</small></a><a href="/region/busan/">부산<small>6</small></a><a href="/region/ulsan/">울산<small>3</small></a><a href="/region/gyeonggi/">경기<small>5</small></a><a href="/region/gangwon/">강원<small>6</small></a><a href="/region/chungnam/">충남<small>4</small></a><a href="/region/jeonbuk/">전북<small>3</small></a></div><h2>테마별</h2><div class="links"><a href="/theme/xmas/">크리스마스·마켓<small>9</small></a><a href="/theme/light/">빛·불꽃<small>11</small></a><a href="/theme/winter/">겨울·눈<small>13</small></a><a href="/theme/food/">먹거리<small>5</small></a><a href="/theme/perform/">공연·영화<small>7</small></a><a href="/theme/exhibit/">전시·박람회<small>5</small></a><a href="/theme/sport/">걷기·달리기<small>4</small></a><a href="/theme/etc/">체험·기타<small>5</small></a></div>
+<div class="pagehead"><p class="crumbs"><a href="/">가볼까</a></p><h1>축제 모아보기</h1><p class="lead">월별·지역별·테마별로 축제를 묶어 정리했어요. 매일 새벽 관광공사 자료로 다시 만들어요.</p><div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div></div><h2>월별 총정리</h2><div class="links"><a href="/month/2026-12/">2026년 12월<small>45</small></a><a href="/month/2027-01/">2027년 1월<small>20</small></a><a href="/month/2027-02/">2027년 2월<small>3</small></a></div><h2>지역별</h2><div class="links"><a href="/region/seoul/">서울<small>17</small></a><a href="/region/busan/">부산<small>6</small></a><a href="/region/ulsan/">울산<small>3</small></a><a href="/region/gyeonggi/">경기<small>5</small></a><a href="/region/gangwon/">강원<small>6</small></a><a href="/region/chungnam/">충남<small>4</small></a><a href="/region/jeonbuk/">전북<small>3</small></a></div><h2>테마별</h2><div class="links"><a href="/theme/xmas/">크리스마스·마켓<small>9</small></a><a href="/theme/light/">빛·불꽃<small>11</small></a><a href="/theme/winter/">겨울·눈<small>13</small></a><a href="/theme/food/">먹거리<small>5</small></a><a href="/theme/perform/">공연·영화<small>7</small></a><a href="/theme/exhibit/">전시·박람회<small>5</small></a><a href="/theme/sport/">걷기·달리기<small>4</small></a><a href="/theme/etc/">체험·기타<small>5</small></a></div>
 <footer class="sitefoot"><nav><a href="/">축제 캘린더</a><a href="/weekend/">이번 주말 축제</a><a href="/guide/">축제 모아보기</a><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>가볼까 · 축제 정보 출처: 한국관광공사 TourAPI. 일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
+<script>
+(function(){
+  var link=document.querySelector('link[rel=canonical]'), url=link?link.href:location.href;
+  var title=document.title.replace(/ \| 가볼까$/,'');
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
+  function fallback(){var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');toast('링크를 복사했어요')}catch(e){window.prompt('이 링크를 복사하세요',url)}a.remove()}
+  function copy(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){toast('링크를 복사했어요')},fallback)}else{fallback()}}
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:title,url:url}).catch(function(){})}else{copy()}})});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
+})();
+</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>
 </body>
 </html>
