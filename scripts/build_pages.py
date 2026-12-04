@@ -528,7 +528,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
   {prog_html}
   {gallery}
   {rel_html}
-  <div class="cta"><p class="cta-q">같이 갈 사람에게 보내 보세요</p>{SHARE_HTML}<a href="/">다른 축제 일정 보기 →</a></div>
+  <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a>{hub_link(region_path, f"{f['region']} 축제") if region_path in HUBS else ""}<a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 {e(today)}<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
