@@ -297,7 +297,8 @@ function kpis(){
 function filters(){
   const base=F.filter(f=>(S.long||!f.long)&&(S.region==="all"||f.region===S.region)&&(!S.free||f.free===true)&&f.end>=TODAY);
   const cnt=k=>k==="all"?base.length:base.filter(f=>f.tags.includes(k)).length;
-  $("themes").innerHTML=Object.entries(THEMES).map(([k,v])=>`<button type="button" class="theme ${S.theme===k?"on":""}" data-th="${k}">${v[1]?`<i style="background:${v[1]}"></i>`:""}${v[0]} <small>${cnt(k)}</small></button>`).join("");
+  // 0개인 테마는 숨긴다 (전체와 지금 고른 테마는 항상 보임)
+  $("themes").innerHTML=Object.entries(THEMES).filter(([k])=>k==="all"||k===S.theme||cnt(k)>0).map(([k,v])=>`<button type="button" class="theme ${S.theme===k?"on":""}" data-th="${k}">${v[1]?`<i style="background:${v[1]}"></i>`:""}${v[0]} <small>${cnt(k)}</small></button>`).join("");
   const regs=[...new Set(F.map(f=>f.region))].sort((a,b)=>a.localeCompare(b,"ko"));
   $("region").innerHTML=`<option value="all">전국</option>`+regs.map(r=>`<option ${S.region===r?"selected":""}>${esc(r)}</option>`).join("");
   $("legend").innerHTML=Object.entries(THEMES).filter(([k])=>k!=="all").map(([,v])=>`<span><i style="background:${v[1]}"></i>${v[0]}</span>`).join("");
