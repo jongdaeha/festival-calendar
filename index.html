@@ -95,6 +95,15 @@ select,.search input{font:inherit;color:var(--fg);background:var(--surface);bord
 #near{scroll-margin-top:130px}#near .rlist{max-height:none}
 .nwhen{display:flex;gap:6px;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid var(--line)}
 a.ri{text-decoration:none;color:inherit}
+.savebtn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;white-space:nowrap}
+.savebtn.on{color:var(--lantern);border-color:var(--lantern)}
+#saved{scroll-margin-top:130px}#saved .rlist{max-height:none}
+.sv{display:grid;grid-template-columns:minmax(0,1fr) auto;border-bottom:1px solid var(--line)}
+.sv .ri{border-bottom:0}.sv.end{opacity:.55}
+.unsave{border:0;background:transparent;color:var(--lantern);font-size:20px;padding:0 16px;cursor:pointer}
+.art .heart{position:absolute;right:10px;bottom:8px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.35);color:#fff;font-size:18px;line-height:34px;padding:0;cursor:pointer}
+.art .heart.on{color:#ff6b81;background:rgba(255,255,255,.9)}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 .km{color:var(--lantern);font-weight:700}
 
 .main{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:16px;margin-top:20px;align-items:start}
@@ -206,12 +215,14 @@ a.ri{text-decoration:none;color:inherit}
       <label class="toggle"><input type="checkbox" id="freeOnly"> 무료만</label>
       <label class="toggle" title="두 달 넘게 이어지는 상설 공연·전시도 함께 봐요"><input type="checkbox" id="longToo"> 장기 행사 포함</label>
       <button type="button" class="nearbtn" id="nearBtn" aria-pressed="false">📍 내 주변</button>
+      <button type="button" class="savebtn" id="savedBtn" aria-pressed="false">♡ 찜</button>
       <div class="search"><input id="q" type="search" placeholder="축제 이름·장소 검색" aria-label="축제 검색"></div>
     </div>
   </div>
 </div>
 
 <main class="wrap">
+  <section class="results box" id="saved" aria-live="polite" hidden></section>
   <section class="results box" id="near" aria-live="polite" hidden></section>
   <section class="results box" id="results" aria-live="polite" hidden></section>
   <section class="main">
@@ -326,6 +337,31 @@ function locate(){
     near();
   },{enableHighAccuracy:false,timeout:10000,maximumAge:600000});
 }
+// 찜하기: 이 기기 브라우저(localStorage)에만 저장. 축제 상세 페이지의 찜 버튼과 같은 키를 쓴다
+const SAVE_KEY="gabolkka.saved";
+const getSaved=()=>{try{return JSON.parse(localStorage.getItem(SAVE_KEY))||[]}catch(e){return[]}};
+const isSaved=id=>getSaved().includes(id);
+function toggleSave(id){
+  const a=getSaved(),i=a.indexOf(id); if(i>=0)a.splice(i,1); else a.push(id);
+  try{localStorage.setItem(SAVE_KEY,JSON.stringify(a))}catch(e){toast("이 브라우저에서는 찜을 저장할 수 없어요");return}
+  toast(i>=0?"찜을 뺐어요":"찜했어요 · 위쪽 ♥ 찜 버튼에서 모아볼 수 있어요");
+  saved();cards();
+}
+function toast(m){const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
+S.showSaved=false;
+function saved(){
+  const ids=getSaved(), btn=$("savedBtn"), box=$("saved");
+  const L=ids.map(id=>F.find(f=>f.id===id)).filter(Boolean);
+  btn.textContent=L.length?`♥ 찜 ${L.length}`:"♡ 찜";btn.classList.toggle("on",S.showSaved);btn.setAttribute("aria-pressed",S.showSaved);
+  if(!S.showSaved){box.hidden=true;return}
+  // 진행 중·다가오는 축제를 시작일 순으로, 끝난 축제는 맨 아래
+  L.sort((a,b)=>((a.end<TODAY)-(b.end<TODAY))||(a.start-b.start));
+  const dd=f=>f.end<TODAY?"끝남":f.start>TODAY?`D-${Math.round((f.start-TODAY)/DAY)}`:"진행 중";
+  box.innerHTML=`<div class="results-h"><b>찜한 축제 ${L.length}개</b><small>이 기기에만 저장돼요</small><button type="button" id="savedOff">닫기</button></div>`+
+    (L.length?`<div class="rlist">${L.map(f=>`<div class="sv${f.end<TODAY?" end":""}"><a class="ri" href="${detailUrl(f)}"><span class="s" style="background:${THEMES[f.theme][1]}"></span><span><b>${esc(f.name)}</b><span class="m">${esc(f.place||f.region)} · <span class="mono">${md(f.start)}–${md(f.end)}</span>${kmHtml(f)?" · "+kmHtml(f):""}</span></span><span class="dd">${dd(f)}</span></a><button type="button" class="unsave" data-save="${esc(f.id)}" aria-label="${esc(f.name)} 찜 빼기">♥</button></div>`).join("")}</div>`
+      :`<div class="none">아직 찜한 축제가 없어요.<br>축제 카드나 상세 페이지의 ♡ 를 눌러 보세요.</div>`);
+  box.hidden=false;
+}
 const feeHtml=f=>f.free===true?'<span class="free">무료</span>':f.fee?esc(f.fee):"요금 정보 없음";
 const detailUrl=f=>`/festival/${encodeURIComponent(f.id)}/`; // 축제별 상세 페이지 (scripts/build_pages.py 가 매일 생성)
 
@@ -378,7 +414,7 @@ function cards(){
     const dd=toStart>0?`D-${toStart}`:toEnd===0?"오늘 끝":`${toEnd}일 남음`;
     const grad=`linear-gradient(135deg,${th[2]},${th[3]})`; // 사진을 못 불러오면 테마 색이 보이도록 아래에 깔아 둠
     const bg=`background-image:${f.image?`url('${esc(f.image)}'),`:""}${grad}`;
-    return `<article class="card"><div class="art" style="${bg}"><span class="tt">${th[0]}</span><span class="dd">${dd}</span></div>
+    return `<article class="card"><div class="art" style="${bg}"><span class="tt">${th[0]}</span><span class="dd">${dd}</span><button type="button" class="heart${isSaved(f.id)?" on":""}" data-save="${esc(f.id)}" aria-label="${esc(f.name)} 찜하기" aria-pressed="${isSaved(f.id)}">${isSaved(f.id)?"♥":"♡"}</button></div>
       <div class="body"><h3>${esc(f.name)}</h3><div class="m">${kmHtml(f)}${S.me&&f.lat!=null?" · ":""}${esc(f.place||f.region)}</div>
       <div class="m mono">${md(f.start)} – ${md(f.end)} · ${total}일간</div>
       <div class="prog" title="진행률"><i style="width:${Math.round(done/total*100)}%"></i></div>
@@ -386,9 +422,11 @@ function cards(){
   $("more").hidden=L.length<=S.shown;
   $("more").textContent=`더 보기 (${L.length-S.shown}개 남음)`;
 }
-function render(){filters();near();results();calendar();dayPanel();cards()}
+function render(){filters();saved();near();results();calendar();dayPanel();cards()}
 
 document.addEventListener("click",e=>{
+  const sv=e.target.closest("[data-save]"); if(sv){toggleSave(sv.dataset.save);return}
+  if(e.target.closest("#savedOff")){S.showSaved=false;saved();return}
   if(e.target.closest("#nearOff")){S.me=null;S.nearMsg="";render();return}
   if(e.target.closest("#nearMore")){S.nearShown+=10;near();return}
   const nw=e.target.closest("[data-nw]"); if(nw){S.nearWhen=nw.dataset.nw;S.nearShown=10;near();return}
@@ -402,6 +440,7 @@ $("freeOnly").onchange=e=>{S.free=e.target.checked;S.shown=PAGE;render()};
 $("longToo").onchange=e=>{S.long=e.target.checked;S.shown=PAGE;render()};
 $("q").oninput=e=>{S.q=e.target.value;S.shown=PAGE;near();results();calendar();dayPanel();cards()};
 $("nearBtn").onclick=locate;
+$("savedBtn").onclick=()=>{S.showSaved=!S.showSaved;saved();if(S.showSaved)$("saved").scrollIntoView({behavior:"smooth",block:"start"})};
 $("prev").onclick=()=>{S.m--;if(S.m<0){S.m=11;S.y--}calendar()};
 $("next").onclick=()=>{S.m++;if(S.m>11){S.m=0;S.y++}calendar()};
 $("goToday").onclick=()=>{S.sel=TODAY;S.y=TODAY.getUTCFullYear();S.m=TODAY.getUTCMonth();calendar();dayPanel()};
@@ -422,8 +461,12 @@ async function load(){
     $("noticeText").textContent="축제 데이터 파일(data/festivals.json)을 읽지 못했어요. 파일을 직접 열었다면 README의 '내 컴퓨터에서 미리 보기'를 따라 해 주세요.";
     $("notice").hidden=false;
   }
+  if(location.hash==="#saved")S.showSaved=true; // 상세 페이지의 '찜한 축제 보기' 링크
   kpis();render();
+  if(S.showSaved)$("saved").scrollIntoView({block:"start"});
 }
+// 다른 탭(상세 페이지)에서 찜을 바꾸면 반영
+addEventListener("storage",e=>{if(e.key===SAVE_KEY){saved();cards()}});
 
 (function sky(){
   const c=$("sky"),x=c.getContext("2d");let w,h,pts=[];

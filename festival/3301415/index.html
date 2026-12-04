@@ -79,6 +79,8 @@ h3.psub{margin:6px 0 -4px;font-size:15px}
 .sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
 .sbtn:hover{border-color:var(--lantern)}
 .sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.sbtn.save.on{color:var(--lantern);border-color:var(--lantern)}
+.toast a{color:#ffb4a3;font-weight:700}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
   border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 
@@ -94,7 +96,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     <p class="crumbs"><a href="/">가볼까</a> › 전남 축제 › <a href="/theme/etc/">체험·기타</a></p>
     <h1>무안 YD 페스티벌</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">체험·기타</span><span class="chip">전남</span><span class="chip">무료</span></div>
-    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button></div>
+    <div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button><button type="button" class="btn sbtn" data-copy>링크 복사</button><button type="button" class="btn sbtn save" data-save="3301415" aria-pressed="false">♡ 찜하기</button></div>
     <dl class="info"><div><dt>기간</dt><dd>2026.11.20(금) ~ 2026.11.22(일) · 3일간</dd></div><div><dt>운영 시간</dt><dd>09:00~22:00</dd></div><div><dt>장소</dt><dd>남악중앙공원</dd></div><div><dt>주소</dt><dd>전남광주통합특별시 무안군 삼향읍 대죽서로16번길 16</dd></div><div><dt>요금</dt><dd>무료</dd></div><div><dt>주최</dt><dd>무안군</dd></div><div><dt>문의</dt><dd>061-450-5474</dd></div><div><dt>홈페이지</dt><dd><a href="https://tour.muan.go.kr/tour/festival/yd_festival/introduce" target="_blank" rel="noopener">tour.muan.go.kr/tour/festival/yd_festival/introduce</a></dd></div></dl>
     <div class="maps"><a class="btn" href="https://map.kakao.com/link/map/무안 YD 페스티벌,34.8111428583,126.4628109019" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://map.kakao.com/link/to/무안 YD 페스티벌,34.8111428583,126.4628109019" target="_blank" rel="noopener">길찾기</a></div>
     <div class="maps cal"><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EB%AC%B4%EC%95%88+YD+%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C&amp;dates=20261120%2F20261123&amp;location=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C+%EB%AC%B4%EC%95%88%EA%B5%B0+%EC%82%BC%ED%96%A5%EC%9D%8D+%EB%8C%80%EC%A3%BD%EC%84%9C%EB%A1%9C16%EB%B2%88%EA%B8%B8+16&amp;details=%EA%B0%80%EB%B3%BC%EA%B9%8C+%EC%B6%95%EC%A0%9C+%EC%A0%95%EB%B3%B4%3A+https%3A%2F%2Fgabolkka.com%2Ffestival%2F3301415%2F" target="_blank" rel="noopener">＋ 구글 캘린더</a><a class="btn" href="/festival/3301415/event.ics" download="3301415.ics">＋ 내 캘린더 (아이폰·아웃룩)</a></div>
@@ -124,6 +126,26 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px;
     // 제목을 같이 보내면 카카오톡이 글로 취급해 미리보기 카드를 안 만드는 경우가 있어 주소만 보낸다
     if(navigator.share){navigator.share({url:url}).catch(function(){})}else{copy()}})});
   document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copy)});
+})();
+</script>
+<script>
+(function(){
+  var K="gabolkka.saved";
+  function get(){try{return JSON.parse(localStorage.getItem(K))||[]}catch(e){return[]}}
+  function set(a){try{localStorage.setItem(K,JSON.stringify(a));return true}catch(e){return false}}
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.innerHTML=m;document.body.appendChild(t);setTimeout(function(){t.remove()},2600)}
+  document.querySelectorAll('[data-save]').forEach(function(b){
+    var id=b.getAttribute('data-save');
+    function show(){var on=get().indexOf(id)>=0;b.textContent=on?'♥ 찜함':'♡ 찜하기';b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
+    show();
+    b.addEventListener('click',function(){
+      var a=get(),i=a.indexOf(id);
+      if(i>=0){a.splice(i,1)}else{a.push(id)}
+      if(!set(a)){toast('이 브라우저에서는 찜을 저장할 수 없어요');return}
+      show();
+      toast(i>=0?'찜을 뺐어요':'찜했어요 · <a href="/#saved">찜한 축제 보기</a>');
+    });
+  });
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}'></script>

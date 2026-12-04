@@ -52,11 +52,34 @@ HUBS: set[str] = set()  # 실제로 만들어지는 지역·테마 페이지 주
 # 공유 버튼: 휴대폰은 기기 공유 창(카톡·문자 등), 공유 창이 없으면 링크 복사. build_site.py 도 같이 쓴다.
 SHARE_HTML = ('<div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button>'
               '<button type="button" class="btn sbtn" data-copy>링크 복사</button></div>')
+# 찜하기: 이 기기 브라우저(localStorage "gabolkka.saved")에만 저장한다. 첫 화면(index.html)의 찜 목록과 같은 키
+SAVE_JS = r"""<script>
+(function(){
+  var K="gabolkka.saved";
+  function get(){try{return JSON.parse(localStorage.getItem(K))||[]}catch(e){return[]}}
+  function set(a){try{localStorage.setItem(K,JSON.stringify(a));return true}catch(e){return false}}
+  function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.innerHTML=m;document.body.appendChild(t);setTimeout(function(){t.remove()},2600)}
+  document.querySelectorAll('[data-save]').forEach(function(b){
+    var id=b.getAttribute('data-save');
+    function show(){var on=get().indexOf(id)>=0;b.textContent=on?'♥ 찜함':'♡ 찜하기';b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
+    show();
+    b.addEventListener('click',function(){
+      var a=get(),i=a.indexOf(id);
+      if(i>=0){a.splice(i,1)}else{a.push(id)}
+      if(!set(a)){toast('이 브라우저에서는 찜을 저장할 수 없어요');return}
+      show();
+      toast(i>=0?'찜을 뺐어요':'찜했어요 · <a href="/#saved">찜한 축제 보기</a>');
+    });
+  });
+})();
+</script>"""
 SHARE_CSS = r"""
 .share{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .sbtn{font:inherit;font-size:13px;font-weight:700;color:var(--fg);cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:7px 14px}
 .sbtn:hover{border-color:var(--lantern)}
 .sbtn[data-share]{background:var(--lantern);border-color:var(--lantern);color:#fff}
+.sbtn.save.on{color:var(--lantern);border-color:var(--lantern)}
+.toast a{color:#ffb4a3;font-weight:700}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#16192a;color:#fff;
   border-radius:999px;padding:10px 18px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 """
@@ -434,6 +457,8 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
     notice_html = f'<p class="notice">ⓘ {e(notice)}</p>' if notice else ""
     overview_html = "".join(f"<p>{e(p)}</p>" for p in re.split(r"\n+", overview) if p.strip())
 
+    save_btn = f'<button type="button" class="btn sbtn save" data-save="{e(f["id"])}" aria-pressed="false">♡ 찜하기</button>'
+    share_html = SHARE_HTML.replace("</div>", save_btn + "</div>")
     return f"""<!doctype html>
 <html lang="ko">
 <head>
@@ -523,7 +548,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
     <p class="crumbs"><a href="/">가볼까</a> › {hub_link(region_path, f"{f['region']} 축제")} › {hub_link(f"/theme/{f['theme']}/", th_name)}</p>
     <h1>{e(name)}</h1>
     <div class="chips"><span class="chip dd" id="dday"></span><span class="chip th">{e(th_name)}</span><span class="chip">{e(f['region'])}</span>{'<span class="chip">무료</span>' if f.get('free') is True else ''}</div>
-    {SHARE_HTML}
+    {share_html}
     <dl class="info">{info_html}</dl>
     {maps}
     {cal_html}
@@ -543,6 +568,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
 }})();
 </script>
 {SHARE_JS}
+{SAVE_JS}
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "5b5a16e3a70e461e8b40a0dcea46a81f"}}'></script>
 </body>
 </html>
