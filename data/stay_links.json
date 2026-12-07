@@ -1,0 +1,23 @@
+{
+  "_note": "세시간전 Agoda 제휴 링크. key = 지역 키(시군 또는 '서울:중구' 같은 구 단위). 링크는 3ha.in 단축 링크(날짜 없이 city/area만 유지됨).",
+  "areas": {
+    "서울:중구": {"label": "명동", "url": "https://3ha.in/r/1028281", "agoda": "area=31235"},
+    "서울:종로구": {"label": "종로", "url": "https://3ha.in/r/1028291", "agoda": "area=57508"},
+    "서울:강남구": {"label": "강남", "url": "https://3ha.in/r/1028298", "agoda": "area=57498"},
+    "서울:서초구": {"label": "강남", "url": "https://3ha.in/r/1028298", "agoda": "area=57498"},
+    "서울:영등포구": {"label": "여의도", "url": "https://3ha.in/r/1028313", "agoda": "area=31216"},
+    "서울": {"label": "서울", "url": "https://3ha.in/r/1028323", "agoda": "city=14690"},
+    "부산:해운대구": {"label": "해운대", "url": "https://3ha.in/r/1028333", "agoda": "area=31212"},
+    "광주": {"label": "광주", "url": "https://3ha.in/r/1028352", "agoda": "city=19042"},
+    "인천": {"label": "인천", "url": "https://3ha.in/r/1028356", "agoda": "city=17234"},
+    "울산": {"label": "울산", "url": "https://3ha.in/r/1028379", "agoda": "city=10137"},
+    "대전": {"label": "대전", "url": "https://3ha.in/r/1028425", "agoda": "city=17233"},
+    "수원시": {"label": "수원", "url": "https://3ha.in/r/1028437", "agoda": "city=3818"},
+    "전주시": {"label": "전주", "url": "https://3ha.in/r/1028441", "agoda": "city=17831"},
+    "부산:중구": {"label": "남포동", "url": "https://3ha.in/r/1028450", "agoda": "poi=122634"},
+    "부산:부산진구": {"label": "서면", "url": "https://3ha.in/r/1028456", "agoda": "area=94714"},
+    "부산": {"label": "부산", "url": "https://3ha.in/r/1028477", "agoda": "city=17172"},
+    "의정부시": {"label": "의정부", "url": "https://3ha.in/r/1028205", "agoda": "city=106047"},
+    "포천시": {"label": "포천", "url": "https://3ha.in/r/1028258", "agoda": "city=710808"}
+  }
+}

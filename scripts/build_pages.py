@@ -60,6 +60,24 @@ def wx_day(d: str) -> str:
 
 
 WX: dict[str, dict[str, dict]] = {}  # main() 에서 채움
+
+# 근처 숙소 링크: 세시간전(아고다 제휴) 단축 링크. 지역 키는 "서울:중구"(구 단위) → "서울"(도시) → "수원시"(시군) 순으로 찾는다.
+# 아고다 제휴 약관 때문에: 숙소 링크는 본문 버튼으로만 두고(제목·설명 메타·구조화 데이터에 넣지 않음), 경쟁사 링크를 옆에 두지 않는다.
+STAY_PATH = ROOT / "data" / "stay_links.json"
+STAY: dict[str, dict] = {}  # main() 에서 채움
+METRO = {"서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종"}
+
+
+def stay_for(addr: str) -> dict | None:
+    p = (addr or "").split()
+    if not p:
+        return None
+    top = re.sub(r"(특별자치시|특별시|광역시|시)$", "", p[0])  # "서울특별시"·"서울시"·"서울" 모두 "서울"
+    gu = p[1] if len(p) > 1 else ""
+    if top.startswith("전남광주") and gu.endswith("구"):  # 2026 전남·광주 통합 후 옛 광주광역시 자치구(동·서·남·북·광산구)
+        top = "광주"
+    keys = [f"{top}:{gu}", top] if top in METRO else [gu]
+    return next((STAY[k] for k in keys if k in STAY), None)
 OUT_DIR = ROOT / "festival"
 MAX_FETCH_PER_RUN = 200  # 한 번 실행에 상세를 새로 받는 축제 수 상한 (축제당 호출 3번)
 
@@ -517,6 +535,12 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
         wx_html = (f'<div class="wx"><b>이번 주말 날씨 · {e(f["region"])}</b>'
                    + "".join(f'<span><em>{wx_day(d)}</em>{e(wx_text(w))}</span>' for d, w in wx_rows)
                    + '<small>기상청 예보 · 매일 새벽 갱신. 지역 대표 지점 기준이라 축제 장소와 다를 수 있어요.</small></div>')
+    stay_html = ""
+    stay = None if ended else stay_for(addr)
+    if stay:
+        stay_html = (f'<div class="stay"><a class="btn stay-btn" href="{e(stay["url"])}" target="_blank" rel="sponsored nofollow noopener">'
+                     f'🏨 {e(stay["label"])} 근처 숙소 찾기</a>'
+                     '<small><b>[제휴 링크]</b> 아고다 제휴 링크예요. 이 링크로 예약하면 가볼까가 아고다로부터 일부 수수료를 받아요. 예약하는 분이 추가로 내는 비용은 없어요.</small></div>')
     save_btn = f'<button type="button" class="btn sbtn save" data-save="{e(f["id"])}" aria-pressed="false">♡ 찜하기</button>'
     share_html = SHARE_HTML.replace("</div>", save_btn + "</div>")
     return f"""<!doctype html>
@@ -596,6 +620,8 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .wx b{{font-size:14px;margin-bottom:2px}} .wx em{{font-style:normal;color:var(--muted);display:inline-block;width:52px}} .wx small{{color:var(--muted);font-size:11px;margin-top:4px}}
 .ended{{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:12px 16px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px;font-size:14px}}
 .ended b{{font-size:15px}} .ended span{{color:var(--muted)}} .ended .next{{font-weight:700;color:var(--lantern);text-decoration:none}}
+.stay{{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:6px}}
+.stay small{{font-size:13px;line-height:1.5;color:var(--muted)}} .stay small b{{color:var(--fg)}}
 .cta{{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}}
 .cta-q{{margin:0;color:var(--muted);font-size:14px}} .cta .share{{margin:0;justify-content:center}}
 .cta a{{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}}
@@ -618,6 +644,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
     {wx_html}
     {maps}
     {cal_html}
+    {stay_html}
   </div>
   {rel_html if ended else ""}
   <section class="about"><h2>축제 소개</h2>{notice_html}{overview_html or '<p>소개 정보가 아직 없어요.</p>'}</section>
@@ -673,6 +700,10 @@ def main() -> None:
     from og_images import OgMaker  # 링크 공유 이미지 (바뀐 축제만 새로 그림)
     HUBS.update(build_site.hub_paths(items, today))
     WX.update(load_weather(today))
+    try:
+        STAY.update(json.loads(STAY_PATH.read_text(encoding="utf-8")).get("areas", {}))
+    except (OSError, ValueError):
+        pass
     fetcher = Fetcher(key)
     og = OgMaker()
     for f in targets:
