@@ -58,3 +58,10 @@ jobs:
           path: .
       - id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true   # GitHub 쪽 일시 오류("try again later")면 1분 뒤 한 번 더
+      - name: 배포 재시도 대기
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy-retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
