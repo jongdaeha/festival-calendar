@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-07T16:20+09:00",
+ "updatedAt": "2026-12-08T05:50+09:00",
  "source": "tourapi",
- "count": 162,
+ "count": 157,
  "items": [
   {
    "id": "3481597",
@@ -60,7 +60,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/09/4046009_image2_1.png",
    "tel": "02-2153-0310, 0311 (12:00~13:00 점심시간)",
-   "modified": "20260804095512",
+   "modified": "20261207095835",
    "free": false,
    "fee": "일반 10,000원 · 국가유공자 / 군인 / 장애인 / 청소년 단체 8,000원 · 어린이 5,000원",
    "lat": 37.56605,
@@ -1102,28 +1102,6 @@
    "lng": 128.13579
   },
   {
-   "id": "4109730",
-   "name": "6.10만세운동 100주년 기념 독립페어",
-   "start": "2026-11-04",
-   "end": "2026-11-06",
-   "region": "경북",
-   "long": false,
-   "place": "경상북도 안동시 도산면 월천길 301",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit",
-    "tradition"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/31/4109731_image2_1.jpg",
-   "tel": "02-6951-0289",
-   "modified": "20260911085628",
-   "free": true,
-   "fee": "무료",
-   "lat": 36.69585,
-   "lng": 128.84324
-  },
-  {
    "id": "921212",
    "name": "청송사과축제",
    "start": "2026-11-04",
@@ -1164,27 +1142,6 @@
    "fee": "10,000원 (사전 등록 시 무료)",
    "lat": 37.28583,
    "lng": 127.05945
-  },
-  {
-   "id": "2918621",
-   "name": "2026 울산 스타트업 페스타",
-   "start": "2026-11-05",
-   "end": "2026-11-06",
-   "region": "울산",
-   "long": false,
-   "place": "울산광역시 울주군 울산역로 255",
-   "theme": "etc",
-   "tags": [
-    "etc"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/48/4128848_image2_1.jpg",
-   "tel": "070-5080-2804",
-   "modified": "20261019112110",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.55562,
-   "lng": 129.13165
   },
   {
    "id": "2754421",
@@ -2073,27 +2030,6 @@
    "lng": 126.98362
   },
   {
-   "id": "3315407",
-   "name": "2026 제4차 제물포웨이브마켓",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "region": "인천",
-   "long": false,
-   "place": "인천광역시 제물포구 월미로 33 (북성동1가)",
-   "theme": "xmas",
-   "tags": [
-    "xmas"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/10/4151210_image2_1.jpg",
-   "tel": "010-9265-3796",
-   "modified": "20261112113745",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.47608,
-   "lng": 126.61465
-  },
-  {
    "id": "3368470",
    "name": "경기미 디저트 페스타",
    "start": "2026-11-21",
@@ -2278,7 +2214,7 @@
    "code": "EV020800",
    "image": "https://tong.visitkorea.or.kr/cms/resource/10/4163310_image2_1.png",
    "tel": "051-790-9433",
-   "modified": "20261117175904",
+   "modified": "20261207163116",
    "free": false,
    "fee": "100,000원(숙식포함)",
    "lat": 34.75619,
@@ -2643,88 +2579,25 @@
    "lng": 126.97677
   },
   {
-   "id": "1139979",
-   "name": "논산양촌곶감축제",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "region": "충남",
-   "long": false,
-   "place": "충청남도 논산시 양촌면 양촌리",
-   "theme": "food",
-   "tags": [
-    "food"
-   ],
-   "code": "EV010300",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
-   "tel": "041-730-2982, 2952, 2928",
-   "modified": "20261127175527",
-   "free": true,
-   "fee": "무료 (일부 체험 프로그램 유료)",
-   "lat": 36.12926,
-   "lng": 127.24736
-  },
-  {
-   "id": "2930662",
-   "name": "부안 설(雪)숭어축제",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "region": "전북",
-   "long": false,
-   "place": "전북특별자치도 부안군 부안읍 서외리",
-   "theme": "winter",
-   "tags": [
-    "winter"
-   ],
-   "code": "EV010600",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/01/4181801_image2_1.jpg",
-   "tel": "010-4679-3810",
-   "modified": "20261201091410",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.7272,
-   "lng": 126.73123
-  },
-  {
    "id": "3073454",
    "name": "서울라이트 광화문",
    "start": "2026-12-11",
    "end": "2027-01-10",
    "region": "서울",
    "long": false,
-   "place": "서울특별시 종로구 세종대로 지하172 (세종로)",
+   "place": "서울특별시 종로구 세종로 1-68",
    "theme": "light",
    "tags": [
     "light"
    ],
    "code": "EV010200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image2_1.jpg",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/53/4187853_image2_1.png",
    "tel": "02-2133-1936",
-   "modified": "20261202155541",
+   "modified": "20261207091355",
    "free": true,
    "fee": "무료",
-   "lat": 37.57162,
-   "lng": 126.97679
-  },
-  {
-   "id": "1095732",
-   "name": "서울빛초롱축제",
-   "start": "2026-12-11",
-   "end": "2027-01-31",
-   "region": "서울",
-   "long": false,
-   "place": "서울특별시 중구 태평로1가",
-   "theme": "light",
-   "tags": [
-    "light"
-   ],
-   "code": "EV010200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
-   "tel": "02-3788-8168",
-   "modified": "20261112110014",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.5692,
-   "lng": 126.97763
+   "lat": 37.57243,
+   "lng": 126.9769
   },
   {
    "id": "2785797",
@@ -2940,6 +2813,27 @@
    "lng": 127.9752
   },
   {
+   "id": "3315407",
+   "name": "2026 제5차 제물포웨이브마켓",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "region": "인천",
+   "long": false,
+   "place": "인천광역시 제물포구 월미로 33 (북성동1가)",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV030400",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/34/4188834_image2_1.jpg",
+   "tel": "010-9265-3796",
+   "modified": "20261207175324",
+   "free": true,
+   "fee": "무료",
+   "lat": 37.47608,
+   "lng": 126.61465
+  },
+  {
    "id": "4076709",
    "name": "문구전 2026 겨울",
    "start": "2026-12-19",
@@ -2996,7 +2890,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image2_1.jpg",
    "tel": "02-2231-3694",
-   "modified": "20261203184636",
+   "modified": "20261207091409",
    "free": true,
    "fee": "무료",
    "lat": 37.49568,
@@ -3271,7 +3165,7 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image2_1.jpg",
    "tel": "033-336-4000",
-   "modified": "20261103102721",
+   "modified": "20261207092322",
    "free": null,
    "fee": "유료",
    "lat": 37.63318,

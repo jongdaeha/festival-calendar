@@ -4,11 +4,11 @@ PRODID:-//gabolkka.com//festival//KO
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:festival-3073454@gabolkka.com
-DTSTAMP:20261202T155541
+DTSTAMP:20261207T091355
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270111
 SUMMARY:서울라이트 광화문
-LOCATION:서울특별시 종로구 세종대로 지하172 (세종로)
+LOCATION:서울특별시 종로구 세종로 1-68
 DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3073454/
 URL:https://gabolkka.com/festival/3073454/
 END:VEVENT

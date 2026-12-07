@@ -1,12 +1,12 @@
 {
- "modified": "20261103102721",
- "fetchedAt": "2026-12-03T17:01:30",
+ "modified": "20261207092322",
+ "fetchedAt": "2026-12-07T20:51:14",
  "common": {
   "contentid": "386053",
   "contenttypeid": "15",
   "title": "평창송어축제",
   "createdtime": "20141103235001",
-  "modifiedtime": "20261103102721",
+  "modifiedtime": "20261207092322",
   "tel": "033-336-4000",
   "telname": "평창송어축제위원회",
   "homepage": "www.festival700.or.kr",
@@ -58,19 +58,19 @@
  "images": [
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/61/3590461_image2_1.jpg",
-   "imgname": "2026 평창송어축제 포스터",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/61/3590461_image2_1.jpg",
-   "cpyrhtDivCd": "Type3",
-   "serialnum": "3590461_1"
-  },
-  {
-   "contentid": "386053",
    "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/82/4002582_image2_1.jpg",
    "imgname": "2026 평창송어축제 (2).jpg",
    "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/82/4002582_image2_1.jpg",
    "cpyrhtDivCd": "Type3",
    "serialnum": "4002582_1"
+  },
+  {
+   "contentid": "386053",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/67/4187867_image2_1.jpg",
+   "imgname": "2027 평창송어축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/67/4187867_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4187867_1"
   },
   {
    "contentid": "386053",
