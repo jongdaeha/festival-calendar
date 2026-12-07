@@ -39,6 +39,15 @@
     "화천군": {"label": "화천", "url": "https://3ha.in/r/1028800", "agoda": "city=173866"},
     "철원군": {"label": "철원", "url": "https://3ha.in/r/1028806", "agoda": "city=212308"},
     "보령시": {"label": "대천", "url": "https://3ha.in/r/1028810", "agoda": "area=640138"},
+    "상주시": {"label": "상주", "url": "https://3ha.in/r/1028816", "agoda": "city=180281"},
+    "칠곡군": {"label": "칠곡", "url": "https://3ha.in/r/1028819", "agoda": "city=169564"},
+    "횡성군": {"label": "횡성", "url": "https://3ha.in/r/1028821", "agoda": "city=173607"},
+    "부안군": {"label": "부안", "url": "https://3ha.in/r/1028825", "agoda": "city=212245"},
+    "논산시": {"label": "논산", "url": "https://3ha.in/r/1028832", "agoda": "city=268336"},
+    "익산시": {"label": "익산", "url": "https://3ha.in/r/1028837", "agoda": "city=262064"},
+    "함평군": {"label": "함평", "url": "https://3ha.in/r/1028847", "agoda": "city=173091"},
+    "서천군": {"label": "서천", "url": "https://3ha.in/r/1028851", "agoda": "city=212977"},
+    "영동군": {"label": "영동", "url": "https://3ha.in/r/1028852", "agoda": "city=213177"},
     "의정부시": {"label": "의정부", "url": "https://3ha.in/r/1028205", "agoda": "city=106047"},
     "포천시": {"label": "포천", "url": "https://3ha.in/r/1028258", "agoda": "city=710808"}
   }
