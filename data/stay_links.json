@@ -31,6 +31,11 @@
     "공주시": {"label": "공주", "url": "https://3ha.in/r/1028680", "agoda": "city=212520"},
     "양평군": {"label": "양평", "url": "https://3ha.in/r/1028684", "agoda": "city=183852"},
     "고양시": {"label": "고양", "url": "https://3ha.in/r/1028689", "agoda": "city=212527"},
+    "여수시": {"label": "여수", "url": "https://3ha.in/r/1028716", "agoda": "city=213193"},
+    "경주시": {"label": "경주", "url": "https://3ha.in/r/1028720", "agoda": "city=17179"},
+    "통영시": {"label": "통영", "url": "https://3ha.in/r/1028724", "agoda": "city=213092"},
+    "평창군": {"label": "평창", "url": "https://3ha.in/r/1028728", "agoda": "city=17235"},
+    "서귀포시": {"label": "서귀포", "url": "https://3ha.in/r/1028733", "agoda": "area=33857"},
     "의정부시": {"label": "의정부", "url": "https://3ha.in/r/1028205", "agoda": "city=106047"},
     "포천시": {"label": "포천", "url": "https://3ha.in/r/1028258", "agoda": "city=710808"}
   }
