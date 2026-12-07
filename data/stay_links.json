@@ -36,6 +36,9 @@
     "통영시": {"label": "통영", "url": "https://3ha.in/r/1028724", "agoda": "city=213092"},
     "평창군": {"label": "평창", "url": "https://3ha.in/r/1028728", "agoda": "city=17235"},
     "서귀포시": {"label": "서귀포", "url": "https://3ha.in/r/1028733", "agoda": "area=33857"},
+    "화천군": {"label": "화천", "url": "https://3ha.in/r/1028800", "agoda": "city=173866"},
+    "철원군": {"label": "철원", "url": "https://3ha.in/r/1028806", "agoda": "city=212308"},
+    "보령시": {"label": "대천", "url": "https://3ha.in/r/1028810", "agoda": "area=640138"},
     "의정부시": {"label": "의정부", "url": "https://3ha.in/r/1028205", "agoda": "city=106047"},
     "포천시": {"label": "포천", "url": "https://3ha.in/r/1028258", "agoda": "city=710808"}
   }
