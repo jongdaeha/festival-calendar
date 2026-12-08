@@ -624,7 +624,7 @@ def static_pages(has_blog: bool, n_fest: int) -> list[str]:
 
 
 # ── 첫 화면에 정적 링크 넣기 (검색엔진이 모아보기 페이지를 찾을 수 있게) ──
-def update_index(weekend, months, regions, themes, has_blog: bool) -> None:
+def update_index(weekend, months, regions, themes, has_blog: bool, posts: list[dict] = ()) -> None:
     p = ROOT / "index.html"
     text = p.read_text(encoding="utf-8")
     def links(ps):
@@ -637,6 +637,14 @@ def update_index(weekend, months, regions, themes, has_blog: bool) -> None:
              f'<div class="glinks"><b>테마별</b>{links(themes)}</div></section>\n'
              f'  {footer_html(has_blog)}\n  <!--/guides-->')
     new = re.sub(r"<!--guides-->.*?<!--/guides-->", lambda _: block, text, flags=re.S)
+    cards = "".join(
+        f'<a class="bpost" href="/blog/{p["slug"]}/">'
+        + (f'<img src="{e(p["cover"])}" alt="" loading="lazy">' if p["cover"] else "")
+        + f'<div><b>{e(p["title"])}</b><small>{e(p["description"])}</small></div></a>' for p in posts[:3])
+    bblock = ('<!--blogposts-->\n  <section class="sec"><div class="sec-h"><h2>가볼까가 직접 다녀왔어요</h2>'
+              f'<small><a href="/blog/">블로그 전체 보기 →</a></small></div><div class="bposts">{cards}</div></section>\n  <!--/blogposts-->'
+              if posts else "<!--blogposts-->\n  <!--/blogposts-->")
+    new = re.sub(r"<!--blogposts-->.*?<!--/blogposts-->", lambda _: bblock, new, flags=re.S)
     if new != text:
         p.write_text(new, encoding="utf-8")
 
@@ -731,7 +739,7 @@ def build(items: list[dict], today: str, og=None) -> list[tuple[str, str, str]]:
         urls += [("/blog/", posts[0]["date"] or today, "weekly")]
         urls += [(p, d or today, "monthly") for p, d in blog_pages(posts, fest_by_id)]
     urls += [(p, POLICY_DATE, "yearly") for p in static_pages(has_blog, len(active(items, today)))]
-    update_index(weekend, months, regions, themes, has_blog)
+    update_index(weekend, months, regions, themes, has_blog, posts)
     if OG:
         OG.finish(prune_prefix="page/")
     print(f"  사이트 페이지: 월별 {len(months)} · 지역 {len(regions)} · 테마 {len(themes)} · 블로그 글 {len(posts)} · 안내 4")
