@@ -1,17 +1,17 @@
 {
- "modified": "20261207092322",
- "fetchedAt": "2026-12-07T20:51:14",
+ "modified": "20261209091937",
+ "fetchedAt": "2026-12-09T21:02:34",
  "common": {
   "contentid": "386053",
   "contenttypeid": "15",
   "title": "평창송어축제",
   "createdtime": "20141103235001",
-  "modifiedtime": "20261207092322",
+  "modifiedtime": "20261209091937",
   "tel": "033-336-4000",
   "telname": "평창송어축제위원회",
-  "homepage": "www.festival700.or.kr",
-  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image2_1.jpg",
-  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image3_1.jpg",
+  "homepage": "https://festival700.or.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/08/4234408_image2_1.JPG",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/08/4234408_image3_1.JPG",
   "cpyrhtDivCd": "Type3",
   "areacode": "",
   "sigungucode": "",
@@ -24,12 +24,12 @@
   "cat2": "",
   "cat3": "",
   "addr1": "강원특별자치도 평창군 진부면 경강로 3562",
-  "addr2": "",
+  "addr2": "진부면 오대천 평창송어축제장",
   "zipcode": "25332",
   "mapx": "128.5569912325",
   "mapy": "37.6331795130",
   "mlevel": "6",
-  "overview": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다*우리 조상들은 매년 겨울이 되면 눈이 많이 내려 옆집까지 서로 줄을 메어놓고, 그 줄을 따라 눈 터널을 만들어 왕래를 하였고, 차가운 강바람에 개여울이 일찍 합강(合江)되면 강속의 큰 바위를 망치로 두드려 겨울 물고기를 사냥해서 한끼니를 때우던 그 어렵던 시절이 있었다. 바로 이곳에 우리 선조들의 삶의 핍박을 축제로 승화시켜 눈과, 얼음, 송어가 함께하는 겨울이야기 라는 주제로 매년 12월말부터 1월말까지 평창송어축제가 한마당 펼쳐진다. 얼음 위에서 보면 오대천에서 노니는 어류가 투명하게 보이는 가운데 송어낚시의 짜릿한 손맛을 느끼며 다양한 겨울체험 행사와 함께 진정한 겨울축제의 즐거움을 함께 느낄 수 있다."
+  "overview": "*하기 축제 먹거리 내용은 2026년 축제 내용으로, 2027년도 축제 먹거리 내용은 업데이트 중에 있습니다*한강 최상류 지역인 평창군 진부면은 겨울이 가장 먼저 찾아오는 곳이자 한강의 최상류인 오대천이 흐르는 곳이다. 1급수가 흐르는 오대천과 해발 1,000M 이상의 고봉들이 즐비한 자연환경을 갖춘 청정 지역이다. 대한민국 대표 겨울 축제인 평창송어축제는 얼음이 가장 먼저 어는 자연환경과 '대한민국 최초 송어 양식지, 평창'이라는 역사를 결합해 태어나 20여 년 동안 국민의 사랑을 받아왔다. 송어 얼음낚시와 송어 맨손 잡기 등 송어 잡기와 스노우래프팅, 눈썰매, 아르고, 얼음 카트 등의 겨울 레포츠를 즐길 수 있다. 특히 직접 잡은 송어로 즐기는 싱싱한 송어회와 송어구이를 경험할 수 있고 다양한 강원도 산간 향토 음식도 맛볼 수 있는 데다 오대산과 대관령 고원지대의 겨울 풍경 여행까지 겸할 수 있어 인기가 높다. 매년 20만 명 이상이 찾는 겨울이면 평창송어축제를 찾는다. 인근의 스키장과 오대산 전나무 숲과 대관령의 눈꽃 구경을 겸해 찾는다면 일생을 잊지 못할 추억을 남길 수 있다."
  },
  "intro": {
   "contentid": "386053",
@@ -39,14 +39,14 @@
   "sponsor2": "",
   "sponsor2tel": "",
   "eventenddate": "20270131",
-  "playtime": "09:00 ~ 17:00",
-  "eventplace": "평창송어축제장",
+  "playtime": "09:00~17:00",
+  "eventplace": "진부면 오대천 평창송어축제장",
   "eventhomepage": "",
   "agelimit": "",
   "bookingplace": "",
   "placeinfo": "",
   "subevent": "",
-  "program": "얼음낚시, 텐트낚시, 어린이낚시터, 황금송어맨손잡기, 얼음광장체험놀이(눈썰매, 스노우래프팅, 얼음자전거, 아르고탑승체험, 스케이트등)\n* 이용요금\n텐트낚시(종합권) 49,000원 / 텐트낚시 초등학생(종합권) 43,000원\n텐트낚시 39,000원 / 텐트낚시 초등학생 30,000원\n얼음낚시(종합권) 43,000원 / 얼음낚시 초등학생(종합권) 35,000원\n얼음낚시 25,000원 / 얼음낚시 초등학생 20,000원\n실내낚시 20,000원 / 맨손잡기 20,000원\n놀이시설(종합권) 30,000원 / 산송어 20,000원",
+  "program": "1. 송어잡기\n- 송어 얼음낚시, 송어 텐트낚시, 맨손잡기, 실내낚시\n2. 겨울레포츠\n- 눈썰매, 회전눈썰매, 스노우래프팅, 얼음카트, 범퍼카, 얼음자전거, 전통썰매 \n3. 부대프로그램\n- 통기타 공연\n4. 소비자 참여 프로그램\n- 송어낚시대회(매주 토, 일요일), 보이는라디오\n5. 기타 내용\n- 다양한 공연, 황금송어잡기\n\n[이용요금]\n송어 얼음낚시 : 25,000원\n송어 얼음낚시+ 놀이시설 종합(원) : 43,000원\n송어 텐트낚시 : 43,000원 (예약만 가능)\n송어 텐트낚시+ 놀이시설 종합(원) : 49,000원(예약만 가능)\n송어 맨손잡기 : 20,000원\n송어 실내낚시 : 20,000원\n놀이시설 종합 : 28,000원 (눈썰매, 스노우래프팅, 아르고, 얼음자전거, 범퍼카, 얼음카트 각 8000원)",
   "eventstartdate": "20270101",
   "usetimefestival": "유료",
   "discountinfofestival": "",
@@ -58,14 +58,6 @@
  "images": [
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/82/4002582_image2_1.jpg",
-   "imgname": "2026 평창송어축제 (2).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/82/4002582_image2_1.jpg",
-   "cpyrhtDivCd": "Type3",
-   "serialnum": "4002582_1"
-  },
-  {
-   "contentid": "386053",
    "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/67/4187867_image2_1.jpg",
    "imgname": "2027 평창송어축제 포스터.jpg",
    "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/67/4187867_image2_1.jpg",
@@ -74,67 +66,67 @@
   },
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/84/4002584_image2_1.jpg",
-   "imgname": "2026 평창송어축제 (4).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/84/4002584_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/10/4234410_image2_1.JPG",
+   "imgname": "2027 평창송어축제 (3).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/10/4234410_image2_1.JPG",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4002584_2"
+   "serialnum": "4234410_1"
   },
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/85/4002585_image2_1.jpg",
-   "imgname": "2026 평창송어축제 (5).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/85/4002585_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/15/4234415_image2_1.JPG",
+   "imgname": "2027 평창송어축제 (8).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/15/4234415_image2_1.JPG",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4002585_3"
+   "serialnum": "4234415_2"
   },
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/83/4002583_image2_1.jpg",
-   "imgname": "2026 평창송어축제 (3).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/83/4002583_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/14/4234414_image2_1.JPG",
+   "imgname": "2027 평창송어축제 (7).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/14/4234414_image2_1.JPG",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4002583_4"
+   "serialnum": "4234414_3"
   },
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/80/4002580_image2_1.jpg",
-   "imgname": "2026 평창송어축제 (10).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/80/4002580_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/12/4234412_image2_1.JPG",
+   "imgname": "2027 평창송어축제 (5).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/12/4234412_image2_1.JPG",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4002580_5"
+   "serialnum": "4234412_4"
   },
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/79/4002579_image2_1.jpg",
-   "imgname": "2026 평창송어축제 (9).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/79/4002579_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/13/4234413_image2_1.JPG",
+   "imgname": "2027 평창송어축제 (6).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/13/4234413_image2_1.JPG",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4002579_6"
+   "serialnum": "4234413_5"
   },
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/76/4002576_image2_1.jpg",
-   "imgname": "2026 평창송어축제 (6).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/76/4002576_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/11/4234411_image2_1.JPG",
+   "imgname": "2027 평창송어축제 (4).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/11/4234411_image2_1.JPG",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4002576_7"
+   "serialnum": "4234411_6"
   },
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/77/4002577_image2_1.jpg",
-   "imgname": "2026 평창송어축제 (7).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/77/4002577_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/09/4234409_image2_1.JPG",
+   "imgname": "2027 평창송어축제 (2).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/09/4234409_image2_1.JPG",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4002577_8"
+   "serialnum": "4234409_7"
   },
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/78/4002578_image2_1.jpg",
-   "imgname": "2026 평창송어축제 (8).jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/78/4002578_image2_1.jpg",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/07/4234407_image2_1.JPG",
+   "imgname": "2027 평창송어축제 (9).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/07/4234407_image2_1.JPG",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4002578_9"
+   "serialnum": "4234407_8"
   }
  ]
 }
