@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-674004@gabolkka.com
+DTSTAMP:20261210T110140
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:광진구 아차산 새해맞이 축제
+LOCATION:서울특별시 광진구 워커힐로 127 (광장동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/674004/
+URL:https://gabolkka.com/festival/674004/
+END:VEVENT
+END:VCALENDAR

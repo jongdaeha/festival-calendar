@@ -1,0 +1,92 @@
+{
+ "modified": "20261210110140",
+ "fetchedAt": "2026-12-10T21:07:12",
+ "common": {
+  "contentid": "674004",
+  "contenttypeid": "15",
+  "title": "광진구 아차산 새해맞이 축제",
+  "createdtime": "20081230235504",
+  "modifiedtime": "20261210110140",
+  "tel": "02-450-7596",
+  "telname": "광진구",
+  "homepage": "",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "11",
+  "lDongSignguCd": "215",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "서울특별시 광진구 워커힐로 127 (광장동)",
+  "addr2": "아차산 어울림 광장",
+  "zipcode": "04965",
+  "mapx": "127.1012457289",
+  "mapy": "37.5518970832",
+  "mlevel": "6",
+  "overview": "2027 아차산 새해맞이 행사는 2027년 1월 1일 새해를 맞아 서울특별시 광진구 아차산 일대에서 개최되는 새해맞이 축제이다. 아차산은 서울 도심에서 일출을 감상할 수 있는 대표적인 해맞이 명소로, 매년 새해 첫날 많은 시민과 방문객이 새해 소망을 기원하기 위해 찾는 장소이다. 이번 행사는 정미년(丁未年) 붉은 양의 해를 맞아 아차산 어울림광장에서 새해의 희망과 행복을 나누고 시민들과 함께 새해의 시작을 기념하기 위해 마련된 축제이다. 레이저 퍼포먼스와 광진구립여성합창단 공연, 새해 덕담 등 다채로운 무대 프로그램이 진행되며, 새해 카운트다운과 함께 희망찬 새해의 시작을 알리는 시간이 마련된다. 이와 함께 새해 소망을 남기는 참여형 프로그램과 다양한 체험 콘텐츠를 운영하여 가족, 친구, 연인 등 방문객 모두가 함께 즐길 수 있는 축제이다. 별도의 입장료 없이 누구나 자유롭게 참여할 수 있는 열린 행사로, 새해 첫날 아차산에서 희망찬 출발과 특별한 추억을 만들 수 있는 해맞이 축제이다."
+ },
+ "intro": {
+  "contentid": "674004",
+  "contenttypeid": "15",
+  "sponsor1": "광진구",
+  "sponsor1tel": "02-450-7596",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20270101",
+  "playtime": "06:00~10:00",
+  "eventplace": "아차산 어울림 광장",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인 프로그램\n- 정미년 새해맞이 레이저 퍼포먼스 및 희망 메시지 연출\n- 광진구립여성합창단 축하공연\n- 새해 덕담 및 신년 메시지\n- 새해 카운트다운 및 해맞이 행사\n\n2. 부대 프로그램\n- 새해맞이 행사장 경관조명 및 포토존 운영\n- 새해 분위기를 더하는 음악 및 현장 이벤트\n\n3. 소비자 참여 프로그램\n-「2027 소원나무」 새해 소망 작성 및 걸기\n- 인간지능 운세자판기 새해 운세 체험\n- 붉은 양의 해를 기념하는 소원 메시지 참여 프로그램\n\n4. 기타 내용\n- 새해맞이 방문객 대상 어묵 및 따뜻한 차·커피 나눔\n- 아차산 일대 새해 첫 일출 감상",
+  "eventstartdate": "20270101",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "674004",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/45/4254345_image2_1.jpg",
+   "imgname": "2027 광진구 아차산 새해맞이 축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/45/4254345_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4254345_1"
+  },
+  {
+   "contentid": "674004",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/49/4254349_image2_1.jpg",
+   "imgname": "2027 광진구 아차산 새해맞이 축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/49/4254349_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4254349_1"
+  },
+  {
+   "contentid": "674004",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/46/4254346_image2_1.jpg",
+   "imgname": "2027 광진구 아차산 새해맞이 축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/46/4254346_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4254346_2"
+  },
+  {
+   "contentid": "674004",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/48/4254348_image2_1.jpg",
+   "imgname": "2027 광진구 아차산 새해맞이 축제 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/48/4254348_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4254348_3"
+  }
+ ]
+}

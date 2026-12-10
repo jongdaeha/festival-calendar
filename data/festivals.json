@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T06:01+09:00",
+ "updatedAt": "2026-12-11T06:04+09:00",
  "source": "tourapi",
  "count": 124,
  "items": [
@@ -503,7 +503,7 @@
    "code": "EV030100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4073777_image2_1.jpg",
    "tel": "064-710-4300",
-   "modified": "20260611132042",
+   "modified": "20261210135100",
    "free": false,
    "fee": "[제주도립미술관]- 성인 8,000원 · 청소년 4,000원 · 소인 2,000원[제주돌문화공원 오백장군갤러리]- 제주비엔날레 티켓 소지 시 무료[제주아트플랫폼/예술공간 이아/갤러리 레미콘]- 무료",
    "lat": 33.45255,
@@ -1854,7 +1854,7 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
    "tel": "041-730-2982, 2952, 2928",
-   "modified": "20261209142831",
+   "modified": "20261210090633",
    "free": true,
    "fee": "무료 (일부 체험 프로그램 유료)",
    "lat": 36.12926,
@@ -1896,7 +1896,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
    "tel": "02-3788-8168",
-   "modified": "20261209091122",
+   "modified": "20261210090633",
    "free": true,
    "fee": "무료",
    "lat": 37.5692,
@@ -2285,27 +2285,6 @@
    "lng": 128.62058
   },
   {
-   "id": "2933428",
-   "name": "울산 성남동 눈꽃축제",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "region": "울산",
-   "long": false,
-   "place": "울산광역시 중구 젊음의거리 15 (성남동)",
-   "theme": "winter",
-   "tags": [
-    "winter"
-   ],
-   "code": "EV010600",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image2_1.jpg",
-   "tel": "010-4825-0560",
-   "modified": "20261120161246",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.55354,
-   "lng": 129.31731
-  },
-  {
    "id": "2802702",
    "name": "포천백운계곡 동장군축제",
    "start": "2026-12-24",
@@ -2384,7 +2363,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
    "tel": "033-640-5130",
-   "modified": "20261203110331",
+   "modified": "20261210093052",
    "free": true,
    "fee": "무료",
    "lat": 37.80522,
@@ -2454,6 +2433,27 @@
    "lng": 127.37975
   },
   {
+   "id": "674004",
+   "name": "광진구 아차산 새해맞이 축제",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "region": "서울",
+   "long": false,
+   "place": "서울특별시 광진구 워커힐로 127 (광장동)",
+   "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
+   "tel": "02-450-7596",
+   "modified": "20261210110140",
+   "free": true,
+   "fee": "무료",
+   "lat": 37.5519,
+   "lng": 127.10125
+  },
+  {
    "id": "386053",
    "name": "평창송어축제",
    "start": "2027-01-01",
@@ -2468,7 +2468,7 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/08/4234408_image2_1.JPG",
    "tel": "033-336-4000",
-   "modified": "20261209091937",
+   "modified": "20261210090633",
    "free": null,
    "fee": "유료",
    "lat": 37.63318,
