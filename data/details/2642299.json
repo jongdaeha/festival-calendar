@@ -1,0 +1,100 @@
+{
+ "modified": "20261211112055",
+ "fetchedAt": "2026-12-11T21:01:33",
+ "common": {
+  "contentid": "2642299",
+  "contenttypeid": "15",
+  "title": "전주제야축제",
+  "createdtime": "20191225023647",
+  "modifiedtime": "20261211112055",
+  "tel": "063-281-2682",
+  "telname": "전주시",
+  "homepage": "http://www.jeonju.go.kr",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "52",
+  "lDongSignguCd": "111",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동)",
+  "addr2": "전주시청 앞 노송광장",
+  "zipcode": "54994",
+  "mapx": "127.1480436894",
+  "mapy": "35.8240945439",
+  "mlevel": "6",
+  "overview": "전주제야축제는 한 해를 마무리하고 시민들과 함께 새해를 맞이하기 위해 전주시에서 개최하는 연말연시 축제이다. 2026 전주제야축제는 ‘특별한 우리, 별처럼 빛나는 전주’를 주제로 2026년 12월 31일 오후 9시부터 2027년 1월 1일 오전 0시 10분까지 전주시청 노송광장에서 개최되는 행사이다. 주요 프로그램은 지역예술인들의 전통문화예술 공연을 비롯하여 국악과 현대음악을 결합한 공연, 새해맞이 퍼포먼스 등이다. 전통 타악과 국악을 기반으로 선보이는 공연과 전주시청사 외벽을 활용한 미디어파사드가 주요 볼거리이다. 새해맞이 퍼포먼스는 타북 공연과 카운트다운을 통해 시민들과 함께 새해를 맞이하는 프로그램이다. 축제의 마지막을 장식하는 프로그램은 2027년 새해의 시작을 알리는 불꽃놀이이다."
+ },
+ "intro": {
+  "contentid": "2642299",
+  "contenttypeid": "15",
+  "sponsor1": "전주시",
+  "sponsor1tel": "063-281-2682",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20270101",
+  "playtime": "21:00~00:10",
+  "eventplace": "전주시청 앞 노송광장",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램\n- 문화예술공연, 새해맞이 카운트다운, 미디어파사드, 불꽃놀이\n2. 부대프로그램\n- 공예품 전시·판매, 푸드트럭, 청년 로컬 부스 운영\n3. 기타 내용\n- 한파대피소 및 임시주차장 운영",
+  "eventstartdate": "20261231",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2642299",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/14/4257414_image2_1.jpg",
+   "imgname": "2026 전주제야축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/14/4257414_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4257414_1"
+  },
+  {
+   "contentid": "2642299",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/17/4257417_image2_1.jpg",
+   "imgname": "2026 전주제야축제 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/17/4257417_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4257417_1"
+  },
+  {
+   "contentid": "2642299",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/76/3589876_image2_1.jpg",
+   "imgname": "2025 전주제야축제 4",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/76/3589876_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "3589876_2"
+  },
+  {
+   "contentid": "2642299",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/15/4257415_image2_1.jpg",
+   "imgname": "2026 전주제야축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/15/4257415_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4257415_3"
+  },
+  {
+   "contentid": "2642299",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/13/4257413_image2_1.jpg",
+   "imgname": "2026 전주제야축제 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/13/4257413_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4257413_4"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2642299@gabolkka.com
+DTSTAMP:20261211T112055
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:전주제야축제
+LOCATION:전북특별자치도 전주시 완산구 노송광장로 10 (서노송동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2642299/
+URL:https://gabolkka.com/festival/2642299/
+END:VEVENT
+END:VCALENDAR

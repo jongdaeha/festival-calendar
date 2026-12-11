@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-11T06:04+09:00",
+ "updatedAt": "2026-12-12T05:59+09:00",
  "source": "tourapi",
- "count": 124,
+ "count": 123,
  "items": [
   {
    "id": "3481597",
@@ -293,7 +293,7 @@
    "code": "EV030400",
    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4054090_image2_1.jpg",
    "tel": "010-8441-2371",
-   "modified": "20260330113621",
+   "modified": "20261211112207",
    "free": true,
    "fee": "무료",
    "lat": 37.51583,
@@ -761,49 +761,6 @@
    "fee": "무료",
    "lat": 37.71873,
    "lng": 126.76328
-  },
-  {
-   "id": "4114621",
-   "name": "2026 대한민국 제주정원문화박람회",
-   "start": "2026-11-06",
-   "end": "2026-11-10",
-   "region": "제주",
-   "long": false,
-   "place": "제주특별자치도 서귀포시 서호남로 19-30 (서호동)",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit",
-    "nature"
-   ],
-   "code": "EV030200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/35/4114835_image2_1.png",
-   "tel": "043-212-7893",
-   "modified": "20260923100608",
-   "free": true,
-   "fee": "무료",
-   "lat": 33.25255,
-   "lng": 126.51619
-  },
-  {
-   "id": "506470",
-   "name": "김해분청도자기축제",
-   "start": "2026-11-06",
-   "end": "2026-11-10",
-   "region": "경남",
-   "long": false,
-   "place": "경상남도 김해시 장유로 551 (신문동)",
-   "theme": "tradition",
-   "tags": [
-    "tradition"
-   ],
-   "code": "EV010100",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/49/3546549_image2_1.jpg",
-   "tel": "055-330-3244",
-   "modified": "20261102170820",
-   "free": null,
-   "fee": "유료 (도자기 전품목 20% 할인, 요식업 사업자 : 추가 10% 할인)",
-   "lat": 35.18325,
-   "lng": 128.82879
   },
   {
    "id": "4144229",
@@ -2349,6 +2306,27 @@
    "lng": 126.50369
   },
   {
+   "id": "2642299",
+   "name": "전주제야축제",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "region": "전북",
+   "long": false,
+   "place": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동)",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
+   "tel": "063-281-2682",
+   "modified": "20261211112055",
+   "free": true,
+   "fee": "무료",
+   "lat": 35.82409,
+   "lng": 127.14804
+  },
+  {
    "id": "674023",
    "name": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
    "start": "2026-12-31",
@@ -2405,7 +2383,7 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
    "tel": "051-987-1924",
-   "modified": "20261202151829",
+   "modified": "20261211140257",
    "free": true,
    "fee": "무료",
    "lat": 35.15377,

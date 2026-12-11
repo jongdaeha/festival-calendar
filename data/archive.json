@@ -550,6 +550,27 @@
 "lat": 35.82938,
 "lng": 128.62058
 },
+"2642299": {
+"id": "2642299",
+"name": "전주제야축제",
+"start": "2026-12-31",
+"end": "2027-01-01",
+"region": "전북",
+"long": false,
+"place": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동)",
+"theme": "etc",
+"tags": [
+"etc"
+],
+"code": "EV010200",
+"image": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
+"tel": "063-281-2682",
+"modified": "20261211112055",
+"free": true,
+"fee": "무료",
+"lat": 35.82409,
+"lng": 127.14804
+},
 "2702333": {
 "id": "2702333",
 "name": "카운트다운 부산",
@@ -565,7 +586,7 @@
 "code": "EV010600",
 "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
 "tel": "051-987-1924",
-"modified": "20261202151829",
+"modified": "20261211140257",
 "free": true,
 "fee": "무료",
 "lat": 35.15377,
@@ -1538,7 +1559,7 @@
 "code": "EV030400",
 "image": "https://tong.visitkorea.or.kr/cms/resource/90/4054090_image2_1.jpg",
 "tel": "010-8441-2371",
-"modified": "20260330113621",
+"modified": "20261211112207",
 "free": true,
 "fee": "무료",
 "lat": 37.51583,
