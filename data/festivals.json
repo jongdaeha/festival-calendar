@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-13T05:55+09:00",
+ "updatedAt": "2026-12-14T05:48+09:00",
  "source": "tourapi",
- "count": 123,
+ "count": 122,
  "items": [
   {
    "id": "3481597",
@@ -277,27 +277,6 @@
    "fee": "무료",
    "lat": 37.47633,
    "lng": 126.63262
-  },
-  {
-   "id": "3377038",
-   "name": "2026 국제선명상대회",
-   "start": "2026-04-03",
-   "end": "2026-11-12",
-   "region": "서울",
-   "long": true,
-   "place": "서울특별시 강남구 봉은사로 531 (삼성동)",
-   "theme": "etc",
-   "tags": [
-    "etc"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/90/4054090_image2_1.jpg",
-   "tel": "010-8441-2371",
-   "modified": "20261211112207",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.51583,
-   "lng": 127.05773
   },
   {
    "id": "293030",
