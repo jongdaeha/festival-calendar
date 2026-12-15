@@ -490,8 +490,20 @@ def load_posts() -> list[dict]:
             print(f"  블로그 글 파일 이름은 영문 소문자·숫자·- 만 써 주세요: {p.name} (건너뜀)")
             continue
         posts.append({"slug": p.stem, "title": meta.get("title", p.stem), "date": meta.get("date", ""),
-                      "description": meta.get("description", ""), "cover": meta.get("cover", ""), "body": body})
+                      "description": meta.get("description", ""), "cover": meta.get("cover", ""), "body": body,
+                      "meta": meta})
     return sorted(posts, key=lambda x: x["date"], reverse=True)
+
+
+def festival_reviews() -> dict[str, list[dict]]:
+    """블로그 글에 [[축제:번호]] 로 넣은 축제 → 그 글 목록. 축제 상세 페이지의 '가볼까가 다녀왔어요' 박스에 쓴다.
+    글 맨 위에 tip-<번호>: 한 줄 팁 을 적으면 그 축제 페이지에 팁도 함께 보여 준다."""
+    out: dict[str, list[dict]] = {}
+    for p in load_posts():
+        for fid in dict.fromkeys(re.findall(r"^\[\[축제:(\d+)\]\]\s*$", p["body"], flags=re.M)):
+            out.setdefault(fid, []).append({"title": p["title"], "path": f"/blog/{p['slug']}/",
+                                            "tip": p["meta"].get(f"tip-{fid}", "")})
+    return out
 
 
 def blog_pages(posts: list[dict], fest_by_id: dict) -> list[tuple[str, str]]:

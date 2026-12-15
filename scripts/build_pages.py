@@ -95,6 +95,7 @@ REGION_SLUG = {  # build_site.py 의 지역 페이지 주소와 같게
 }
 COMMERCIAL_OK = {"Type1", "Type3"}  # 공공누리 1·3유형만 광고가 붙은 사이트에 사용 가능
 DOW = "월화수목금토일"
+REVIEWS: dict[str, list[dict]] = {}  # 축제 id → 이 축제를 다룬 블로그 글 (main 에서 채움)
 HUBS: set[str] = set()  # 실제로 만들어지는 지역·테마 페이지 주소 (main 에서 채움)
 
 # 공유 버튼: 휴대폰은 기기 공유 창(카톡·문자 등), 공유 창이 없으면 링크 복사. build_site.py 도 같이 쓴다.
@@ -541,6 +542,13 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
         stay_html = (f'<div class="stay"><a class="btn stay-btn" href="{e(stay["url"])}" target="_blank" rel="sponsored nofollow noopener">'
                      f'🏨 {e(stay["label"])} 근처 숙소 찾기</a>'
                      '<small><b>[제휴 링크]</b> 아고다 제휴 링크예요. 이 링크로 예약하면 가볼까가 아고다로부터 일부 수수료를 받아요. 예약하는 분이 추가로 내는 비용은 없어요.</small></div>')
+    review_html = ""
+    if posts := REVIEWS.get(f["id"]):
+        visited = any(x["tip"] for x in posts)
+        review_html = (f'<section class="review"><h2>{"가볼까가 직접 다녀왔어요" if visited else "가볼까 블로그에서 더 보기"}</h2>'
+                       + "".join((f'<p class="tip">💡 {e(x["tip"])}</p>' if x["tip"] else "")
+                                 + f'<a href="{e(x["path"])}">{e(x["title"])} →</a>' for x in posts)
+                       + "</section>")
     save_btn = f'<button type="button" class="btn sbtn save" data-save="{e(f["id"])}" aria-pressed="false">♡ 찜하기</button>'
     share_html = SHARE_HTML.replace("</div>", save_btn + "</div>")
     return f"""<!doctype html>
@@ -619,6 +627,8 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .wx{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;display:flex;flex-direction:column;gap:2px;font-size:14px}}
 .wx b{{font-size:14px;margin-bottom:2px}} .wx em{{font-style:normal;color:var(--muted);display:inline-block;width:52px}} .wx small{{color:var(--muted);font-size:11px;margin-top:4px}}
 .ended{{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:12px 16px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px;font-size:14px}}
+.review{{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:14px 16px;margin:18px 0;display:flex;flex-direction:column;gap:8px}}
+.review h2{{margin:0;font-size:16px}} .review .tip{{margin:0;font-size:15px;line-height:1.5}} .review a{{font-weight:700;color:var(--lantern);text-decoration:none;font-size:14px}}
 .ended b{{font-size:15px}} .ended span{{color:var(--muted)}} .ended .next{{font-weight:700;color:var(--lantern);text-decoration:none}}
 .stay{{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:6px}}
 .stay small{{font-size:13px;line-height:1.5;color:var(--muted)}} .stay small b{{color:var(--fg)}}
@@ -646,6 +656,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
     {cal_html}
     {stay_html}
   </div>
+  {review_html}
   {rel_html if ended else ""}
   <section class="about"><h2>축제 소개</h2>{notice_html}{overview_html or '<p>소개 정보가 아직 없어요.</p>'}</section>
   {prog_html}
@@ -699,6 +710,7 @@ def main() -> None:
     import build_site  # 모아보기·블로그·소개 페이지 (API 호출 없음)
     from og_images import OgMaker  # 링크 공유 이미지 (바뀐 축제만 새로 그림)
     HUBS.update(build_site.hub_paths(items, today))
+    REVIEWS.update(build_site.festival_reviews())
     WX.update(load_weather(today))
     try:
         STAY.update(json.loads(STAY_PATH.read_text(encoding="utf-8")).get("areas", {}))
