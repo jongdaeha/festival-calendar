@@ -463,13 +463,65 @@ def theme_pages(items, today, has_blog, fest_by_id) -> list[tuple[str, str, int]
     return pages
 
 
-def guide_hub(months, regions, themes, has_blog) -> str:
+# 시즌 특집: 정해진 기간에만 만드는 모아보기 (키워드로 고름)
+SUNRISE_EVE = ("해넘이", "카운트다운", "타종", "제야")
+SUNRISE_DAY = ("해맞이", "해돋이", "일출", "해오름", "새해")
+
+
+def season_pages(items, today, has_blog) -> list[tuple[str, str, int]]:
+    """해맞이·해넘이 모아보기: 11월 15일 ~ 1월 1일에만, 축제가 MIN_LIST 개 이상일 때 만든다."""
+    md_ = today[5:]
+    if not (md_ >= "11-15" or md_ <= "01-01"):
+        return []
+    year = int(today[:4]) + (1 if md_ >= "11-15" else 0)  # 맞이하는 새해
+    lo, hi = f"{year - 1}-12-30", f"{year}-01-02"
+    fs = [f for f in active(items, today) if f["start"] <= hi and f["end"] >= lo
+          and any(k in f["name"] for k in SUNRISE_EVE + SUNRISE_DAY)]
+    if len(fs) < MIN_LIST:
+        return []
+    fs.sort(key=lambda f: (f["start"], f["region"]))
+    eve = [f for f in fs if any(k in f["name"] for k in SUNRISE_EVE)]
+    day = [f for f in fs if any(k in f["name"] for k in SUNRISE_DAY) or f not in eve]
+    free = [f for f in fs if f.get("free") is True]
+    name = f"{year} 해맞이·해넘이 축제"
+    path = "/guide/sunrise/"
+    trail = [("가볼까", "/"), ("축제 모아보기", "/guide/"), (name, path)]
+    rows = "".join(f'<tr><td><a href="/festival/{e(f["id"])}/">{e(f["name"])}</a></td><td>{e(f["region"])}</td>'
+                   f'<td>{md(f["start"])}{"" if f["start"] == f["end"] else " ~ " + md(f["end"])}</td></tr>' for f in fs)
+    summary = (f"{year - 1}년 마지막 날과 {year}년 첫날에 열리는 해넘이·해맞이 행사를 모았어요. "
+               f"지금 관광공사에 올라온 행사는 {len(fs)}개이고, "
+               f"{'·'.join(dict.fromkeys(f['region'] for f in fs))}에서 열려요.")
+    tips = ('<div class="box intro prose"><h2>해맞이 가기 전에</h2><ul>'
+            '<li>명소는 해 뜨기 1~2시간 전부터 붐벼요. 일찍 도착해서 자리를 잡으세요.</li>'
+            '<li>행사장 주변은 도로 통제와 주차 혼잡이 심해요. 셔틀버스나 대중교통 안내를 먼저 확인하세요.</li>'
+            '<li>바닷가와 산은 새벽 바람이 매서워요. 방한복, 핫팩, 담요를 챙기세요.</li>'
+            '<li>일출 시각은 지역마다 달라요. 한국천문연구원 천문우주정보에서 지역별 시각을 확인할 수 있어요.</li>'
+            '</ul></div>')
+    body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>{name} 일정 모음</h1><p class="lead">{e(summary)}</p>{bp.SHARE_HTML}'
+            + stats_html([("전체", len(fs)), ("해넘이·제야", len(eve)), ("무료", len(free))]) + "</div>"
+            + '<div class="tablewrap"><table><thead><tr><th>행사</th><th>지역</th><th>날짜</th></tr></thead><tbody>'
+            + rows + "</tbody></table></div>"
+            + (f"<h2>12월 31일 밤: 해넘이·카운트다운 <small>({len(eve)})</small></h2>" + fest_list(eve, today) if eve else "")
+            + (f"<h2>1월 1일 아침: 해맞이 <small>({len(day)})</small></h2>" + fest_list(day, today) if day else "")
+            + tips
+            + '<p class="summary">행사 이름에 해맞이·해넘이·일출 같은 말이 들어간 축제를 자동으로 모았어요. 관광공사에 새로 올라오면 매일 새벽 추가돼요. '
+              '일정과 교통 통제는 바뀔 수 있으니 출발 전에 공식 안내를 확인하세요.</p>'
+            + '<div class="cta"><a href="/">달력으로 날짜별 보기 →</a></div>')
+    desc = f"{year} 새해 해맞이·해넘이 행사 {len(fs)}개 일정 모음. 12월 31일 카운트다운부터 1월 1일 일출 행사까지 지역별로 정리했어요."
+    write(path, page(path, f"{name} 일정 모음 ({len(fs)}개): 지역별 새해 일출 행사 | 가볼까", desc, body, has_blog=has_blog,
+                     ld=[crumbs_ld(trail), item_list_ld(name, fs)], nav="/guide/",
+                     image=hub_og("page/season-sunrise.jpg", name, "시즌 특집", len(fs), bp.THEME["light"][1])))
+    return [(path, name, len(fs))]
+
+
+def guide_hub(months, regions, themes, has_blog, seasons=()) -> str:
     def links(ps):
         return '<div class="links">' + "".join(f'<a href="{p}">{e(n)}<small>{c}</small></a>' for p, n, c in ps) + "</div>"
     trail = [("가볼까", "/"), ("축제 모아보기", "/guide/")]
     body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>축제 모아보기</h1>'
             '<p class="lead">월별·지역별·테마별로 축제를 묶어 정리했어요. 매일 새벽 관광공사 자료로 다시 만들어요.</p>' + bp.SHARE_HTML + '</div>'
-            f"<h2>월별 총정리</h2>{links(months)}<h2>지역별</h2>{links(regions)}<h2>테마별</h2>{links(themes)}")
+            + (f"<h2>시즌 특집</h2>{links(seasons)}" if seasons else "")
+            + f"<h2>월별 총정리</h2>{links(months)}<h2>지역별</h2>{links(regions)}<h2>테마별</h2>{links(themes)}")
     path = "/guide/"
     write(path, page(path, "축제 모아보기: 월별·지역별·테마별 축제 일정 | 가볼까",
                      "전국 축제를 월별, 지역별, 테마별로 모아 정리한 페이지 목록이에요.", body, has_blog=has_blog,
@@ -745,8 +797,9 @@ def build(items: list[dict], today: str, og=None) -> list[tuple[str, str, str]]:
     months = month_pages(items, today, has_blog, fest_by_id)
     regions = region_pages(items, today, has_blog, fest_by_id)
     themes = theme_pages(items, today, has_blog, fest_by_id)
-    urls = [(weekend[0], today, "daily"), (guide_hub(months, regions, themes, has_blog), today, "daily")]
-    urls += [(p, today, "daily") for p, _, _ in months + regions + themes]
+    seasons = season_pages(items, today, has_blog)
+    urls = [(weekend[0], today, "daily"), (guide_hub(months, regions, themes, has_blog, seasons), today, "daily")]
+    urls += [(p, today, "daily") for p, _, _ in seasons + months + regions + themes]
     if has_blog:
         urls += [("/blog/", posts[0]["date"] or today, "weekly")]
         urls += [(p, d or today, "monthly") for p, d in blog_pages(posts, fest_by_id)]
