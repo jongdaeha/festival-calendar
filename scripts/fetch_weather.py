@@ -7,6 +7,8 @@
 from __future__ import annotations
 
 import json
+import time
+import http.client
 import math
 import os
 import urllib.error
@@ -67,8 +69,9 @@ def get(url: str, params: dict, key: str) -> list[dict]:
             with urllib.request.urlopen(f"{url}?{q}", timeout=30) as r:
                 text = r.read().decode("utf-8", "replace")
             break
-        except (urllib.error.URLError, TimeoutError) as err:
+        except (OSError, http.client.HTTPException) as err:  # URLError·연결 끊김·타임아웃 모두
             last = err
+            time.sleep(3)
     else:
         raise RuntimeError(f"네트워크 오류 {last}")
     try:
@@ -217,4 +220,7 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as err:  # 날씨는 부가 기능이라 실패해도 사이트 갱신을 막지 않는다
+        print(f"날씨: 실패해서 건너뜀 ({type(err).__name__}: {err})")

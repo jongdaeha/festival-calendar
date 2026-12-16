@@ -10,6 +10,7 @@ data/festivals.json 으로 저장한다.
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import os
 import re
@@ -134,7 +135,7 @@ def call(op: str, params: dict, key: str) -> dict:
             if header.get("resultCode") not in (None, "0000"):
                 raise RuntimeError(f"{op}: API 오류 {header.get('resultCode')} {header.get('resultMsg')}")
             return data
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (OSError, http.client.HTTPException) as e:  # URLError·연결 끊김·타임아웃 모두
             last_err = e
             time.sleep(2 * (attempt + 1))
     raise RuntimeError(f"{op}: 네트워크 오류 {last_err}")
