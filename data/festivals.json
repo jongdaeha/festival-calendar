@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-14T05:48+09:00",
+ "updatedAt": "2026-12-16T13:52+09:00",
  "source": "tourapi",
- "count": 122,
+ "count": 118,
  "items": [
   {
    "id": "3481597",
@@ -249,9 +249,9 @@
     "perform"
    ],
    "code": "EV020900",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/10/4272610_image2_1.jpg",
    "tel": "031-870-9110",
-   "modified": "20261204100838",
+   "modified": "20261215175452",
    "free": true,
    "fee": "무료",
    "lat": 37.78328,
@@ -637,27 +637,6 @@
    "lng": 126.99474
   },
   {
-   "id": "4120452",
-   "name": "2026 남산 나이트 페스티벌",
-   "start": "2026-10-23",
-   "end": "2026-11-14",
-   "region": "서울",
-   "long": false,
-   "place": "서울특별시 중구 회현동1가 100-115",
-   "theme": "light",
-   "tags": [
-    "light"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/54/4120454_image2_1.jpg",
-   "tel": "070-5226-0759",
-   "modified": "20261012110109",
-   "free": true,
-   "fee": "무료 (사전 예약 시 보증금 납부 후 참석 시 전액 환불)",
-   "lat": 37.55483,
-   "lng": 126.97925
-  },
-  {
    "id": "1748721",
    "name": "2026 포항스틸아트페스티벌 (2026PSAF)",
    "start": "2026-10-24",
@@ -763,27 +742,6 @@
    "lng": 126.9767
   },
   {
-   "id": "4142164",
-   "name": "양동 백투더 장(BACK TO THE 장) 홍탁페스타",
-   "start": "2026-11-12",
-   "end": "2026-11-14",
-   "region": "전남",
-   "long": false,
-   "place": "전남광주통합특별시 서구 천변좌로 238 (양동)",
-   "theme": "food",
-   "tags": [
-    "food"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/65/4142165_image2_1.jpg",
-   "tel": "062-413-1271",
-   "modified": "20261102162607",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.15388,
-   "lng": 126.90258
-  },
-  {
    "id": "2769990",
    "name": "2026 대한민국 우리술 대축제",
    "start": "2026-11-13",
@@ -827,27 +785,6 @@
    "lng": 126.97759
   },
   {
-   "id": "4137577",
-   "name": "2026 국민건강 리부트 마음건강 걷기대회",
-   "start": "2026-11-14",
-   "end": "2026-11-14",
-   "region": "세종",
-   "long": false,
-   "place": "세종특별자치시 중앙공원로 60 (세종동)",
-   "theme": "sport",
-   "tags": [
-    "sport"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/78/4137578_image2_1.jpg",
-   "tel": "044-251-7113",
-   "modified": "20261027184740",
-   "free": true,
-   "fee": "무료",
-   "lat": 36.49177,
-   "lng": 127.27174
-  },
-  {
    "id": "4113301",
    "name": "2026 렉키의 수상한 피크닉",
    "start": "2026-11-14",
@@ -888,48 +825,6 @@
    "fee": "무료",
    "lat": 36.80054,
    "lng": 127.0188
-  },
-  {
-   "id": "4115096",
-   "name": "달려라부산 러닝페스티벌",
-   "start": "2026-11-14",
-   "end": "2026-11-14",
-   "region": "부산",
-   "long": false,
-   "place": "부산광역시 동구 이순신대로 164 (초량동)",
-   "theme": "sport",
-   "tags": [
-    "sport"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/61/4139461_image2_1.jpg",
-   "tel": "070-4659-0409",
-   "modified": "20261029125420",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.1144,
-   "lng": 129.04642
-  },
-  {
-   "id": "4147845",
-   "name": "순천 올랑가 일일마켓",
-   "start": "2026-11-14",
-   "end": "2026-11-14",
-   "region": "전남",
-   "long": false,
-   "place": "전남광주통합특별시 순천시 별미길 18 (남내동)",
-   "theme": "xmas",
-   "tags": [
-    "xmas"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/46/4147846_image2_1.jpg",
-   "tel": "070-4902-8266",
-   "modified": "20261106173342",
-   "free": true,
-   "fee": "무료",
-   "lat": 34.95366,
-   "lng": 127.48513
   },
   {
    "id": "4115275",
@@ -1966,6 +1861,27 @@
    "lng": 127.01089
   },
   {
+   "id": "4271041",
+   "name": "ACC 윈터 페스타",
+   "start": "2026-12-18",
+   "end": "2026-12-27",
+   "region": "전남",
+   "long": false,
+   "place": "전남광주통합특별시 동구 문화전당로 38 (광산동)",
+   "theme": "winter",
+   "tags": [
+    "winter"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/52/4271052_image2_1.png",
+   "tel": "1899-5566",
+   "modified": "20261215113922",
+   "free": false,
+   "fee": "무료 (단, 회전목마 탑승비용 1,000원 유료, 코스튬 복장 대여 1,000원)",
+   "lat": 35.14706,
+   "lng": 126.92003
+  },
+  {
    "id": "3434800",
    "name": "온천천 빛축제",
    "start": "2026-12-18",
@@ -2023,33 +1939,11 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg",
    "tel": "061-320-2247",
-   "modified": "20261116163511",
+   "modified": "20261214174504",
    "free": true,
    "fee": "무료",
    "lat": 35.05619,
    "lng": 126.51995
-  },
-  {
-   "id": "4181749",
-   "name": "횡성 트윙클 크리스마스가든 축제",
-   "start": "2026-12-18",
-   "end": "2026-12-27",
-   "region": "강원",
-   "long": false,
-   "place": "강원특별자치도 횡성군 횡성읍 문예로 75",
-   "theme": "xmas",
-   "tags": [
-    "xmas",
-    "light"
-   ],
-   "code": "EV010200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
-   "tel": "033-808-8007033-808-8009",
-   "modified": "20261130174646",
-   "free": true,
-   "fee": "입장 무료 (상품 구매 비용 별도)",
-   "lat": 37.48864,
-   "lng": 127.9752
   },
   {
    "id": "3315407",
@@ -2092,6 +1986,27 @@
    "fee": "사전예매가 7,000원 · 현장구매가 10,000원",
    "lat": 37.6647,
    "lng": 126.74206
+  },
+  {
+   "id": "4258191",
+   "name": "영주로와 시간여행 페스타",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "region": "경북",
+   "long": false,
+   "place": "경상북도 영주시 영주로215번길 5-3 (영주동)",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010600",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/43/4266943_image2_1.png",
+   "tel": "054-631-299902-2135-8505",
+   "modified": "20261214175843",
+   "free": true,
+   "fee": "무료 (일부 상품 구매 비용 별도, 상권 소비 연계형 이벤트는 참여 조건 충족 시 이용 가능)",
+   "lat": 36.82619,
+   "lng": 128.62292
   },
   {
    "id": "2828431",
@@ -2362,7 +2277,7 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
    "tel": "051-987-1924",
-   "modified": "20261211140257",
+   "modified": "20261214162702",
    "free": true,
    "fee": "무료",
    "lat": 35.15377,
@@ -2446,7 +2361,7 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image2_1.jpg",
    "tel": "1688-3005",
-   "modified": "20261204112534",
+   "modified": "20261215101145",
    "free": null,
    "fee": "유료 (자세한 사항은 홈페이지 참조)",
    "lat": 38.10873,
