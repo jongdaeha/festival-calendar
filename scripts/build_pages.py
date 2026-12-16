@@ -101,6 +101,16 @@ HUBS: set[str] = set()  # 실제로 만들어지는 지역·테마 페이지 주
 # 공유 버튼: 휴대폰은 기기 공유 창(카톡·문자 등), 공유 창이 없으면 링크 복사. build_site.py 도 같이 쓴다.
 SHARE_HTML = ('<div class="share"><button type="button" class="btn sbtn" data-share>공유하기</button>'
               '<button type="button" class="btn sbtn" data-copy>링크 복사</button></div>')
+# 쿠팡 파트너스 다이나믹 배너 (고객 관심 기반 추천). g.js 는 실행 중인 마지막 <script> 바로 앞에 iframe 을 넣으므로
+# 감싼 div 안에 인라인으로 둔다. 휴대폰에서는 화면 너비에 맞춰 680px 보다 좁게 만든다. build_site.py 도 같이 쓴다.
+COUPANG_HTML = ('<aside class="cpad" style="margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--line)">'
+                '<p style="font-size:12px;line-height:1.5;color:var(--muted);margin:0 0 8px">'
+                '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'
+                '<div style="max-width:680px;min-height:140px;overflow:hidden">'
+                '<script src="https://ads-partners.coupang.com/g.js"></script>'
+                '<script>(function(){var b=document.currentScript.parentNode,w=Math.min(680,b.clientWidth||680);'
+                'new PartnersCoupang.G({"id":1067578,"template":"carousel","trackingCode":"AF3450221",'
+                '"width":String(w),"height":"140","tsource":""});})();</script></div></aside>')
 # 찜하기: 이 기기 브라우저(localStorage "gabolkka.saved")에만 저장한다. 첫 화면(index.html)의 찜 목록과 같은 키
 SAVE_JS = r"""<script>
 (function(){
@@ -663,6 +673,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
   {gallery}
   {"" if ended else rel_html}
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
+  {COUPANG_HTML}
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a>{hub_link(region_path, f"{f['region']} 축제") if region_path in HUBS else ""}<a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 {e(today)}<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>

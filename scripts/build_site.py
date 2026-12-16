@@ -110,6 +110,9 @@ def footer_html(has_blog: bool) -> str:
             "일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>")
 
 
+NO_AD_PATHS = {"/about/", "/privacy/", "/terms/", "/contact/"}  # 안내 페이지에는 광고를 넣지 않는다
+
+
 def page(path: str, title: str, desc: str, body: str, *, has_blog: bool, ld: list[dict] | None = None,
          og_type: str = "website", image: str = "", nav: str = "") -> str:
     url = f"{SITE}{path}"
@@ -145,6 +148,7 @@ def page(path: str, title: str, desc: str, body: str, *, has_blog: bool, ld: lis
 <header class="top"><div class="wrap"><a class="logo" href="/">가볼<b>까</b></a><span class="sp"></span><nav>{nav_html}</nav></div></header>
 <main class="wrap">
 {body}
+{"" if path in NO_AD_PATHS else bp.COUPANG_HTML}
 {footer_html(has_blog)}
 </main>
 {bp.SHARE_JS}
@@ -643,11 +647,16 @@ def static_pages(has_blog: bool, n_fest: int) -> list[str]:
 이용자가 이 버튼을 누를 때에만 세시간전과 아고다가 예약 성과를 확인하기 위해 쿠키 등으로 클릭 정보(클릭 시각, 브라우저 정보 등)를 처리할 수 있으며,
 그 처리는 각 회사의 개인정보처리방침을 따릅니다. 사이트는 이 과정에서 이용자의 개인정보를 받거나 저장하지 않으며, 예약 건수와 수수료 금액만 전달받습니다.
 버튼을 누르지 않으면 이런 처리는 일어나지 않습니다.</p>
+<p>사이트의 여러 페이지 아래쪽에는 쿠팡 파트너스 배너가 있습니다. 배너는 쿠팡(쿠팡 주식회사)이 제공하며,
+쿠팡은 이용자에게 맞는 상품을 보여 주고 구매 성과를 확인하기 위해 쿠키 등으로 방문·클릭 정보를 처리할 수 있습니다.
+그 처리는 쿠팡의 개인정보처리방침을 따르며, 사이트는 이 과정에서 이용자의 개인정보를 받거나 저장하지 않습니다.
+배너를 통해 구매가 발생하면 사이트는 쿠팡으로부터 일정액의 수수료를 받습니다.</p>
 <h2>4. 제3자 제공과 처리 위탁</h2>
 <p>사이트는 이용자의 개인정보를 제3자에게 제공하지 않습니다. 사이트 운영을 위해 다음 서비스를 이용합니다.</p>
 <table><tr><th>서비스</th><th>내용</th></tr>
 <tr><td>GitHub Pages (GitHub, Inc.)</td><td>웹사이트 호스팅</td></tr>
 <tr><td>Cloudflare, Inc.</td><td>도메인·네트워크, 방문 통계, 문의 메일 전달</td></tr>
+<tr><td>쿠팡 주식회사</td><td>쿠팡 파트너스 상품 배너 게재</td></tr>
 <tr><td>Google LLC</td><td>광고 게재(게재하는 경우), 검색 노출 관리</td></tr>
 <tr><td>세시간전 (3ha.in)</td><td>숙소 제휴 링크 연결·성과 집계 (버튼을 누른 경우)</td></tr>
 <tr><td>Agoda Company Pte. Ltd.</td><td>숙소 예약 (제휴 링크로 이동한 경우)</td></tr></table>
@@ -699,6 +708,7 @@ def update_index(weekend, months, regions, themes, has_blog: bool, posts: list[d
              f'<div class="glinks"><b>월별</b>{links(months)}</div>'
              f'<div class="glinks"><b>지역별</b>{links(regions)}</div>'
              f'<div class="glinks"><b>테마별</b>{links(themes)}</div></section>\n'
+             f'  {bp.COUPANG_HTML}\n'
              f'  {footer_html(has_blog)}\n  <!--/guides-->')
     new = re.sub(r"<!--guides-->.*?<!--/guides-->", lambda _: block, text, flags=re.S)
     cards = "".join(
