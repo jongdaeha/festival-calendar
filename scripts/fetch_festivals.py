@@ -122,7 +122,7 @@ def call(op: str, params: dict, key: str) -> dict:
     q = {"serviceKey": key, "MobileOS": "ETC", "MobileApp": "FestivalCalendar", "_type": "json", **params}
     url = f"{BASE}/{op}?{urllib.parse.urlencode(q)}"
     last_err = None
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             with urllib.request.urlopen(url, timeout=30) as r:
                 text = r.read().decode("utf-8", "replace")
@@ -137,7 +137,7 @@ def call(op: str, params: dict, key: str) -> dict:
             return data
         except (OSError, http.client.HTTPException) as e:  # URLError·연결 끊김·타임아웃 모두
             last_err = e
-            time.sleep(2 * (attempt + 1))
+            time.sleep(5 * (attempt + 1))
     raise RuntimeError(f"{op}: 네트워크 오류 {last_err}")
 
 
