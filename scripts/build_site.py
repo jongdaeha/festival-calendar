@@ -113,6 +113,15 @@ def footer_html(has_blog: bool) -> str:
 NO_AD_PATHS = {"/about/", "/privacy/", "/terms/", "/contact/"}  # 안내 페이지에는 광고를 넣지 않는다
 
 
+def with_ad(body: str) -> str:
+    """쿠팡 배너를 본문 가운데 소제목(h2) 앞에 넣는다. 소제목이 2개 미만이면 본문 끝에 둔다."""
+    heads = [m.start() for m in re.finditer(r"<h2[ >]", body)]
+    if len(heads) < 2:
+        return body + bp.COUPANG_HTML
+    at = heads[len(heads) // 2]
+    return body[:at] + bp.COUPANG_HTML + body[at:]
+
+
 def page(path: str, title: str, desc: str, body: str, *, has_blog: bool, ld: list[dict] | None = None,
          og_type: str = "website", image: str = "", nav: str = "") -> str:
     url = f"{SITE}{path}"
@@ -147,8 +156,7 @@ def page(path: str, title: str, desc: str, body: str, *, has_blog: bool, ld: lis
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="/">가볼<b>까</b></a><span class="sp"></span><nav>{nav_html}</nav></div></header>
 <main class="wrap">
-{body}
-{"" if path in NO_AD_PATHS else bp.COUPANG_HTML}
+{with_ad(body) if path not in NO_AD_PATHS else body}
 {footer_html(has_blog)}
 </main>
 {bp.SHARE_JS}

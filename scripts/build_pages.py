@@ -550,7 +550,8 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
     stay = None if ended else stay_for(addr)
     if stay:
         stay_html = (f'<div class="stay"><a class="btn stay-btn" href="{e(stay["url"])}" target="_blank" rel="sponsored nofollow noopener">'
-                     f'🏨 {e(stay["label"])} 근처 숙소 찾기</a>'
+                     f'<span class="si">🏨</span><span class="st"><b>{e(stay["label"])} 근처 숙소 찾기</b>'
+                     '<small>아고다에서 요금·빈방 확인</small></span><span class="sa">→</span></a>'
                      '<small><b>[제휴 링크]</b> 아고다 제휴 링크예요. 이 링크로 예약하면 가볼까가 아고다로부터 일부 수수료를 받아요. 예약하는 분이 추가로 내는 비용은 없어요.</small></div>')
     review_html = ""
     if posts := REVIEWS.get(f["id"]):
@@ -641,7 +642,10 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .review h2{{margin:0;font-size:16px}} .review .tip{{margin:0;font-size:15px;line-height:1.5}} .review a{{font-weight:700;color:var(--lantern);text-decoration:none;font-size:14px}}
 .ended b{{font-size:15px}} .ended span{{color:var(--muted)}} .ended .next{{font-weight:700;color:var(--lantern);text-decoration:none}}
 .stay{{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:6px}}
-.stay small{{font-size:13px;line-height:1.5;color:var(--muted)}} .stay small b{{color:var(--fg)}}
+.stay>small{{font-size:13px;line-height:1.5;color:var(--muted)}} .stay>small b{{color:var(--fg)}}
+.stay-btn{{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;padding:14px 16px;border:0;border-radius:14px;background:var(--night);color:#fff;font-size:16px;box-shadow:0 4px 14px rgba(20,32,90,.25)}}
+.stay-btn:hover{{filter:brightness(1.15)}} .stay-btn .si{{font-size:26px;line-height:1}} .stay-btn .st{{display:flex;flex-direction:column;gap:2px;flex:1;text-align:left}}
+.stay-btn .st small{{font-size:12.5px;font-weight:500;color:rgba(255,255,255,.75)}} .stay-btn .sa{{font-size:20px;color:var(--lantern)}}
 .cta{{margin-top:34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}}
 .cta-q{{margin:0;color:var(--muted);font-size:14px}} .cta .share{{margin:0;justify-content:center}}
 .cta a{{display:inline-block;background:var(--night);color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;text-decoration:none}}
@@ -670,10 +674,10 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
   {rel_html if ended else ""}
   <section class="about"><h2>축제 소개</h2>{notice_html}{overview_html or '<p>소개 정보가 아직 없어요.</p>'}</section>
   {prog_html}
+  {COUPANG_HTML}
   {gallery}
   {"" if ended else rel_html}
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
-  {COUPANG_HTML}
   <footer><nav class="fnav"><a href="/">축제 캘린더</a><a href="/guide/">축제 모아보기</a>{hub_link(region_path, f"{f['region']} 축제") if region_path in HUBS else ""}<a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></nav>정보 출처: 한국관광공사 TourAPI · 마지막 확인 {e(today)}<br>일정과 요금은 주최 측 사정으로 바뀔 수 있어요. 방문 전 공식 안내를 확인하세요.</footer>
 </main>
 <script>
