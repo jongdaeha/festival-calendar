@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-17T11:02+09:00",
+ "updatedAt": "2026-12-18T05:30+09:00",
  "source": "tourapi",
- "count": 107,
+ "count": 106,
  "items": [
   {
    "id": "3481597",
@@ -1961,7 +1961,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/87/4184787_image2_1.jpg",
    "tel": "041-952-9123",
-   "modified": "20261203140322",
+   "modified": "20261217101541",
    "free": true,
    "fee": "무료",
    "lat": 36.12975,
@@ -2029,27 +2029,6 @@
    "fee": "무료",
    "lat": 37.48983,
    "lng": 127.49208
-  },
-  {
-   "id": "2702333",
-   "name": "카운트다운 부산",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "region": "부산",
-   "long": false,
-   "place": "부산광역시 수영구 광안해변로 219 (광안동)",
-   "theme": "light",
-   "tags": [
-    "light"
-   ],
-   "code": "EV010600",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
-   "tel": "051-987-1924",
-   "modified": "20261214162702",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.15377,
-   "lng": 129.11852
   },
   {
    "id": "3420072",
