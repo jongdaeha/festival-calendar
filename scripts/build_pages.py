@@ -151,11 +151,13 @@ SHARE_HTML = ('<div class="share"><button type="button" class="btn sbtn" data-sh
 COUPANG_HTML = ('<aside class="cpad" style="margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--line)">'
                 '<p style="font-size:12px;line-height:1.5;color:var(--muted);margin:0 0 8px">'
                 '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'
-                '<div style="max-width:680px;min-height:140px;overflow:hidden">'
+                '<div style="min-height:140px;overflow:hidden">'
                 '<script src="https://ads-partners.coupang.com/g.js"></script>'
-                '<script>(function(){var b=document.currentScript.parentNode,w=Math.min(680,b.clientWidth||680);'
+                # 본문 폭을 꽉 채우고(최대 1140), 넓은 화면(PC)에서는 높이도 키운다
+                '<script>(function(){var b=document.currentScript.parentNode,w=Math.min(1140,b.clientWidth||680),h=w>=700?180:140;'
+                'b.style.minHeight=h+"px";'
                 'new PartnersCoupang.G({"id":1067578,"template":"carousel","trackingCode":"AF3450221",'
-                '"width":String(w),"height":"140","tsource":""});})();</script></div></aside>')
+                '"width":String(w),"height":String(h),"tsource":""});})();</script></div></aside>')
 # 찜하기: 이 기기 브라우저(localStorage "gabolkka.saved")에만 저장한다. 첫 화면(index.html)의 찜 목록과 같은 키
 SAVE_JS = r"""<script>
 (function(){

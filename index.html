@@ -149,9 +149,16 @@ a.ri{text-decoration:none;color:inherit}
 .day-h small{color:var(--muted);font-size:12px}
 .day-h h3{margin:2px 0 0;font-size:18px}
 .dlist{max-height:560px;overflow:auto}
-.it{display:grid;grid-template-columns:4px 1fr;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);text-decoration:none}
+.it{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;padding:11px 16px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .15s,transform .15s}
 .it:hover{background:var(--surface-2)}
-.it .s{border-radius:2px}
+.it:active{transform:scale(.985)}
+.it .th{position:relative;width:64px;height:48px;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.it .th .emo{font-size:22px}
+.it .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.bds{display:flex;gap:4px;margin-top:4px}
+.bd{font-style:normal;font-size:11px;font-weight:700;border-radius:6px;padding:1px 7px}
+.bd.end{background:#ffe3dc;color:#c2391b}.bd.new{background:#dff0ff;color:#1c6fb8}.bd.soon{background:#fff1cc;color:#9a6500}
+.theme .emo{font-size:13px;margin-right:2px}
 .it b{display:block;font-size:14px}
 .it .m{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
 .free{color:var(--good);font-weight:700}
@@ -171,10 +178,26 @@ a.ri{text-decoration:none;color:inherit}
 .sec-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
 .sec-h h2{margin:0;font-family:var(--f-display);font-weight:400;font-size:26px}
 .sec-h small{color:var(--muted)}
+.picks{margin:22px 0 6px}
+.pk-row{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.pk{flex:0 0 240px;scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(20,32,90,.06);transition:transform .15s,box-shadow .15s}
+.pk:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(20,32,90,.12)}
+.pk-ph{aspect-ratio:4/3;overflow:hidden}
+.pk-ph img{width:100%;height:100%;object-fit:contain;display:block}
+.pk-cr{font-size:10.5px;color:var(--muted);padding:5px 12px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pk-tags{display:flex;flex-wrap:wrap;gap:4px;padding:8px 12px 0}
+.pk-b{font-size:11px;font-weight:700;border-radius:6px;padding:2px 7px;background:var(--surface-2);color:var(--fg)}
+.pk-b.th{color:#fff}.pk-b.end{background:#ffe3dc;color:#c2391b}.pk-b.new{background:#dff0ff;color:#1c6fb8}.pk-b.on{background:#e3f6ec;color:#17784f}.pk-b.free{background:#e3f6ec;color:#17784f}
+.pk>b{font-size:15.5px;line-height:1.35;padding:6px 12px 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pk>small:last-child{font-size:12.5px;color:var(--muted);padding:4px 12px 13px}
+.pk-src{font-size:11.5px;color:var(--muted);margin:2px 2px 0}
+@media (max-width:560px){.pk{flex-basis:78%}}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 @media (max-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.cards{grid-template-columns:1fr}}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(20,32,90,.12)}
+.pk:active,.card:active{transform:scale(.98)}
 .art{height:120px;position:relative;display:flex;align-items:flex-end;padding:10px 14px;color:#fff;background-size:cover;background-position:center}
 .art::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.45))}
 .art>*{position:relative}
@@ -238,6 +261,7 @@ a.ri{text-decoration:none;color:inherit}
   <section class="results box" id="saved" aria-live="polite" hidden></section>
   <section class="results box" id="near" aria-live="polite" hidden></section>
   <section class="results box" id="results" aria-live="polite" hidden></section>
+  <!--picks--><!--/picks-->
   <section class="main">
     <div class="box">
       <div class="cal-h">
@@ -278,6 +302,8 @@ a.ri{text-decoration:none;color:inherit}
 
 <script>
 // [이름, 점·막대 색, 카드 그라데이션 시작, 끝] — 순서대로 필터 버튼이 나온다
+const EMO={xmas:"🎄",light:"✨",winter:"❄️",food:"🍢",perform:"🎭",exhibit:"🖼️",tradition:"🏮",nature:"🌸",sport:"🏃",etc:"🎪"};
+let TH={}; // 축제 id → 사진 주소 (data/thumbs.json, 공공누리 1·3유형 현장 사진만)
 const THEMES={all:["전체"],
   xmas:["크리스마스·마켓","var(--t-xmas)","#e2556a","#8c1d2f"],
   light:["빛·불꽃","var(--t-light)","#f2b01c","#b45309"],
@@ -402,7 +428,7 @@ function filters(){
   const base=F.filter(f=>(S.long||!f.long)&&(S.region==="all"||f.region===S.region)&&(!S.free||f.free===true)&&f.end>=TODAY);
   const cnt=k=>k==="all"?base.length:base.filter(f=>f.tags.includes(k)).length;
   // 0개인 테마는 숨긴다 (전체와 지금 고른 테마는 항상 보임)
-  $("themes").innerHTML=Object.entries(THEMES).filter(([k])=>k==="all"||k===S.theme||cnt(k)>0).map(([k,v])=>`<button type="button" class="theme ${S.theme===k?"on":""}" data-th="${k}">${v[1]?`<i style="background:${v[1]}"></i>`:""}${v[0]} <small>${cnt(k)}</small></button>`).join("");
+  $("themes").innerHTML=Object.entries(THEMES).filter(([k])=>k==="all"||k===S.theme||cnt(k)>0).map(([k,v])=>`<button type="button" class="theme ${S.theme===k?"on":""}" data-th="${k}">${EMO[k]?`<span class="emo">${EMO[k]}</span>`:""}${v[0]} <small>${cnt(k)}</small></button>`).join("");
   const regs=[...new Set(F.map(f=>f.region))].sort((a,b)=>a.localeCompare(b,"ko"));
   $("region").innerHTML=`<option value="all">전국</option>`+regs.map(r=>`<option ${S.region===r?"selected":""}>${esc(r)}</option>`).join("");
   $("legend").innerHTML=Object.entries(THEMES).filter(([k])=>k!=="all").map(([,v])=>`<span><i style="background:${v[1]}"></i>${v[0]}</span>`).join("");
@@ -426,8 +452,10 @@ function dayPanel(){
   $("dSub").textContent=diff===0?"오늘":diff>0?`${diff}일 뒤`:`${-diff}일 전`;
   $("dTitle").textContent=`${d.getUTCMonth()+1}월 ${d.getUTCDate()}일 (${DOW[d.getUTCDay()]}) · ${L.length}개`;
   $("dList").innerHTML=L.length?L.map(f=>{
-    const tag=same(f.end,d)?"<span>· 마지막 날</span>":same(f.start,d)?"<span>· 첫날</span>":"";
-    return `<a class="it" href="${detailUrl(f)}"><span class="s" style="background:${THEMES[f.theme][1]}"></span><span><b>${esc(f.name)}</b><span class="m"><span>${esc(f.place||f.region)}</span><span class="mono">${md(f.start)}–${md(f.end)}</span>${f.free===true?'<span class="free">무료</span>':""}${kmHtml(f)}${tag}</span></span></a>`}).join(""):`<div class="none">이 날은 조건에 맞는 축제가 없어요.<br>필터를 바꾸거나 다른 날을 눌러 보세요.</div>`;
+    const left=Math.round((f.end-d)/DAY), th=THEMES[f.theme];
+    const tag=same(f.end,d)?'<em class="bd end">마지막 날</em>':same(f.start,d)?'<em class="bd new">첫날</em>':left<=3?`<em class="bd soon">${left}일 뒤 끝나요</em>`:"";
+    const img=TH[f.id]?`<img src="${esc(TH[f.id])}" alt="" loading="lazy" decoding="async" onerror="this.remove()">`:"";
+    return `<a class="it" href="${detailUrl(f)}"><span class="th" style="background:linear-gradient(135deg,${th[2]},${th[3]})"><span class="emo">${EMO[f.theme]||""}</span>${img}</span><span><b>${esc(f.name)}</b><span class="m"><span>${esc(f.place||f.region)}</span><span class="mono">${md(f.start)}–${md(f.end)}</span>${f.free===true?'<span class="free">무료</span>':""}${kmHtml(f)}</span>${tag?`<span class="bds">${tag}</span>`:""}</span></a>`}).join(""):`<div class="none">이 날은 조건에 맞는 축제가 없어요.<br>필터를 바꾸거나 다른 날을 눌러 보세요.</div>`;
 }
 function cards(){
   const L=list().filter(f=>f.start<=SUN&&f.end>=SAT).sort((a,b)=>S.me?km(a)-km(b):((b.free===true)-(a.free===true))||(a.end-b.end));
@@ -436,8 +464,8 @@ function cards(){
     const toStart=Math.round((f.start-TODAY)/DAY), toEnd=Math.round((f.end-TODAY)/DAY);
     const dd=toStart>0?`D-${toStart}`:toEnd===0?"오늘 끝":`${toEnd}일 남음`;
     const grad=`linear-gradient(135deg,${th[2]},${th[3]})`; // 사진을 못 불러오면 테마 색이 보이도록 아래에 깔아 둠
-    const bg=`background-image:${f.image?`url('${esc(f.image)}'),`:""}${grad}`;
-    return `<article class="card"><div class="art" style="${bg}">${wxHtml(f)}<span class="tt">${th[0]}</span><span class="dd">${dd}</span><button type="button" class="heart${isSaved(f.id)?" on":""}" data-save="${esc(f.id)}" aria-label="${esc(f.name)} 찜하기" aria-pressed="${isSaved(f.id)}">${isSaved(f.id)?"♥":"♡"}</button></div>
+    const bg=`background-image:${grad}`;
+    return `<article class="card"><div class="art" style="${bg}">${wxHtml(f)}<span class="tt">${EMO[f.theme]||""} ${th[0]}</span><span class="dd">${dd}</span><button type="button" class="heart${isSaved(f.id)?" on":""}" data-save="${esc(f.id)}" aria-label="${esc(f.name)} 찜하기" aria-pressed="${isSaved(f.id)}">${isSaved(f.id)?"♥":"♡"}</button></div>
       <div class="body"><h3>${esc(f.name)}</h3><div class="m">${kmHtml(f)}${S.me&&f.lat!=null?" · ":""}${esc(f.place||f.region)}</div>
       <div class="m mono">${md(f.start)} – ${md(f.end)} · ${total}일간</div>
       <div class="prog" title="진행률"><i style="width:${Math.round(done/total*100)}%"></i></div>
@@ -476,6 +504,7 @@ async function load(){
     const data=await r.json();
     F=data.items.map(f=>({...f,start:iso(f.start),end:iso(f.end),theme:THEMES[f.theme]?f.theme:"etc",tags:((f.tags||[]).filter(t=>THEMES[t]).length?f.tags.filter(t=>THEMES[t]):[THEMES[f.theme]?f.theme:"etc"])}));
     window.F_ALL=F;
+    try{const t=await fetch("data/thumbs.json",{cache:"no-cache"});if(t.ok)TH=await t.json()}catch(e){}
     try{const w=await fetch("data/weather.json",{cache:"no-cache"});if(w.ok)WX=(await w.json()).days||{}}catch(e){}
     const t=new Date(data.updatedAt);
     $("updated").textContent=`${t.getMonth()+1}월 ${t.getDate()}일 ${String(t.getHours()).padStart(2,"0")}:${String(t.getMinutes()).padStart(2,"0")} 갱신 · ${F.length}개`;

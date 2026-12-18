@@ -717,7 +717,7 @@ def static_pages(has_blog: bool, n_fest: int) -> list[str]:
 
 
 # ── 첫 화면에 정적 링크 넣기 (검색엔진이 모아보기 페이지를 찾을 수 있게) ──
-def update_index(weekend, months, regions, themes, has_blog: bool, posts: list[dict] = ()) -> None:
+def update_index(weekend, months, regions, themes, has_blog: bool, posts: list[dict] = (), picks: str = "") -> None:
     p = ROOT / "index.html"
     text = p.read_text(encoding="utf-8")
     def links(ps):
@@ -739,8 +739,88 @@ def update_index(weekend, months, regions, themes, has_blog: bool, posts: list[d
               f'<small><a href="/blog/">블로그 전체 보기 →</a></small></div><div class="bposts">{cards}</div></section>\n  <!--/blogposts-->'
               if posts else "<!--blogposts-->\n  <!--/blogposts-->")
     new = re.sub(r"<!--blogposts-->.*?<!--/blogposts-->", lambda _: bblock, new, flags=re.S)
+    new = re.sub(r"<!--picks-->.*?<!--/picks-->", lambda _: f"<!--picks-->{picks}<!--/picks-->", new, flags=re.S)
     if new != text:
         p.write_text(new, encoding="utf-8")
+
+
+# ── 첫 화면 '이번 주말 추천' 사진 카드 (공공누리 1·3유형 사진만, 포스터 제외, 자르지 않고 원본 비율 그대로) ──
+PICKS_MAX = 10
+THEME_EMOJI = {"xmas": "🎄", "light": "✨", "winter": "❄️", "food": "🍢", "perform": "🎭",
+               "exhibit": "🖼️", "tradition": "🏮", "nature": "🌸", "sport": "🏃", "etc": "🎪"}
+THUMBS_PATH = ROOT / "data" / "thumbs.json"
+
+
+def write_thumbs(items: list[dict]) -> int:
+    """첫 화면 목록 썸네일용 {축제 id: 사진 주소}. 추천 카드와 같은 기준(공공누리 1·3유형, 포스터 제외)."""
+    out = {}
+    for f in items:
+        url, _, _ = pick_photo(f)
+        if url:
+            out[f["id"]] = url
+    text = json.dumps(out, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+    if not THUMBS_PATH.exists() or THUMBS_PATH.read_text(encoding="utf-8") != text:
+        THUMBS_PATH.write_text(text, encoding="utf-8")
+    return len(out)
+
+
+def pick_photo(f: dict) -> tuple[str, str, str]:
+    """(사진 주소, 사진 제목, 공공누리 유형) — 쓸 수 있는 사진이 없으면 빈 값."""
+    p = bp.DETAIL_DIR / f"{f['id']}.json"
+    if not p.exists():
+        return "", "", ""
+    d = json.loads(p.read_text(encoding="utf-8"))
+    def ok(im: dict) -> bool:
+        n = im.get("imgname") or ""
+        return im.get("cpyrhtDivCd") in bp.COMMERCIAL_OK and not any(w in n for w in ("포스터", "홍보물", "리플렛", "안내문", "웹자보", "포스타"))
+    # 대표 이미지(firstimage)는 포스터인 경우가 많아 쓰지 않고, 상세 사진 목록에서만 고른다
+    imgs = d.get("images", [])
+    for im in imgs:
+        if ok(im) and im.get("originimgurl"):
+            title = re.sub(r"\.(jpe?g|png)$", "", im.get("imgname") or f["name"], flags=re.I)
+            return im["originimgurl"].replace("http://", "https://"), title, im["cpyrhtDivCd"]
+    return "", "", ""
+
+
+def weekend_picks(items: list[dict], today: str) -> str:
+    sat, sun = weekend_of(today)
+    s, u = sat.isoformat(), sun.isoformat()
+    fs = [f for f in items if f["start"] <= u and f["end"] >= s and not f.get("long")]
+    # 이번 주말이 마지막인 곳 → 무료 → 곧 끝나는 순
+    fs.sort(key=lambda f: (f["end"] > u, f.get("free") is not True, f["end"]))
+    cards, kinds = [], set()
+    for f in fs:
+        url, ptitle, kind = pick_photo(f)
+        if not url:
+            continue
+        kinds.add("1" if kind == "Type1" else "3")
+        th_name, g1, g2 = bp.THEME.get(f["theme"], bp.THEME["etc"])
+        if f["end"] <= u:
+            badge = '<span class="pk-b end">이번 주말 마지막</span>'
+        elif f["start"] >= s:
+            badge = '<span class="pk-b new">이번 주말 시작</span>'
+        else:
+            badge = '<span class="pk-b on">진행 중</span>'
+        free = '<span class="pk-b free">무료</span>' if f.get("free") is True else ""
+        period = md(f["start"]) if f["start"] == f["end"] else f"{md(f['start'])} ~ {md(f['end'])}"
+        place = " ".join((f.get("place") or "").split()[:2]) or f["region"]
+        cards.append(
+            f'<a class="pk" href="/festival/{e(f["id"])}/">'
+            f'<div class="pk-ph" style="background:linear-gradient(135deg,{g1},{g2})">'
+            f'<img src="{e(url)}" alt="{e(ptitle)}" loading="lazy" decoding="async"></div>'
+            f'<small class="pk-cr">사진: 한국관광공사 「{e(ptitle)}」</small>'
+            f'<div class="pk-tags"><span class="pk-b th" style="background:{g1}">{THEME_EMOJI.get(f["theme"], "🎪")} {e(th_name)}</span>{badge}{free}</div>'
+            f'<b>{e(f["name"])}</b><small>{e(place)} · {period}</small></a>')
+        if len(cards) >= PICKS_MAX:
+            break
+    if len(cards) < 3:
+        return ""
+    kogl = "·".join(sorted(kinds))
+    span = f"{sat.month}.{sat.day}~{sun.month}.{sun.day}" if sat.month != sun.month else f"{sat.month}.{sat.day}~{sun.day}"
+    return ('<section class="picks"><div class="sec-h"><h2>📸 이번 주말 추천</h2>'
+            f'<small>{span} · <a href="/weekend/">전체 보기 →</a></small></div>'
+            f'<div class="pk-row">{"".join(cards)}</div>'
+            f'<p class="pk-src">사진 출처: 한국관광공사 (공공누리 제{kogl}유형) · 원본 그대로 실었어요</p></section>')
 
 
 # ── 서울 주말 행사 (서울 열린데이터광장 문화행사 + 관광공사 서울 축제) ──────────
@@ -1000,7 +1080,8 @@ def build(items: list[dict], today: str, og=None) -> list[tuple[str, str, str]]:
         urls += [("/blog/", posts[0]["date"] or today, "weekly")]
         urls += [(p, d or today, "monthly") for p, d in blog_pages(posts, fest_by_id)]
     urls += [(p, POLICY_DATE, "yearly") for p in static_pages(has_blog, len(active(items, today)))]
-    update_index(weekend, months, regions, themes, has_blog, posts)
+    write_thumbs(items)
+    update_index(weekend, months, regions, themes, has_blog, posts, weekend_picks(items, today))
     if OG:
         OG.finish(prune_prefix="page/")
     print(f"  사이트 페이지: 월별 {len(months)} · 지역 {len(regions)} · 테마 {len(themes)} · 블로그 글 {len(posts)} · 안내 4")
