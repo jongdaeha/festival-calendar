@@ -1,41 +1,7 @@
 {
- "updatedAt": "2026-12-18T12:49+09:00",
+ "updatedAt": "2026-12-18T15:37+09:00",
  "source": "서울 열린데이터광장 서울시 공공서비스예약 정보",
  "items": [
-  {
-   "id": "XML-3500",
-   "title": "[가족] 2026년 연말 가족문화체험 행사 '애니멀 판타지' 2차 12:30 (대기자 10명)",
-   "cat": "문화체험/전시/관람",
-   "state": "접수중",
-   "free": true,
-   "place": "거점 1호 우리동네키움센터 (지하 1층 노리방)",
-   "gu": "노원구",
-   "target": "가족",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "rcptStart": "2026-12-07 10:00",
-   "rcptEnd": "2026-12-18 15:00",
-   "link": "https://umppa.seoul.go.kr/icare/user/chilProgrm/orgideaExprnCtzn/BD_selectOrgideaExprnCtzn.do?q_progrmCl=1000&q_placeCode=100&q_progrmSn=3500",
-   "lat": null,
-   "lng": null
-  },
-  {
-   "id": "XML-3499",
-   "title": "[가족] 2026년 연말 가족문화체험 행사 '애니멀 판타지' 1차 10:30 (대기자 10명)",
-   "cat": "문화체험/전시/관람",
-   "state": "안내중",
-   "free": true,
-   "place": "거점 1호 우리동네키움센터 (지하 1층 노리방)",
-   "gu": "노원구",
-   "target": "가족",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "rcptStart": "2026-12-07 10:00",
-   "rcptEnd": "2026-12-18 15:00",
-   "link": "https://umppa.seoul.go.kr/icare/user/chilProgrm/orgideaExprnCtzn/BD_selectOrgideaExprnCtzn.do?q_progrmCl=1000&q_placeCode=100&q_progrmSn=3499",
-   "lat": null,
-   "lng": null
-  },
   {
    "id": "S261120091947982394",
    "title": "염주씨가 아름다워(팔찌)",
