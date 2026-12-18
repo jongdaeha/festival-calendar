@@ -39,6 +39,12 @@ WEATHER_PATH = ROOT / "data" / "weather.json"  # scripts/fetch_weather.py 가 �
 
 
 _STATIONS: list[dict] | None = None
+# 역사마스터의 철도 구간 이름 → 사람들이 부르는 노선 이름
+LINE_ALIAS = {"경부선": "1호선", "경인선": "1호선", "경원선": "1호선", "장항선": "1호선",
+              "경의선": "경의중앙선", "중앙선": "경의중앙선", "안산선": "4호선", "과천선": "4호선", "진접선": "4호선",
+              "일산선": "3호선", "분당선": "수인분당선", "수인선": "수인분당선", "9호선(연장)": "9호선", "7호선(인천)": "7호선",
+              "신분당선(연장)": "신분당선", "신분당선(연장2)": "신분당선", "공항철도1호선": "공항철도", "수도권 광역급행철도": "GTX-A",
+              "별내선": "8호선", "에버라인선": "용인경전철", "의정부선": "의정부경전철"}
 STATION_MAX_M = 750    # 직선 거리(약 걸어서 15분) 이보다 멀면 '가까운 역'을 쓰지 않는다
 
 
@@ -62,12 +68,17 @@ def near_station(lat, lng) -> str:
     if d > STATION_MAX_M:
         return ""
     mins = max(1, round(d * 1.3 / 67))   # 길이 직선보다 30% 돌아간다고 보고 분당 67m
-    name = st["name"] if st["name"].endswith("역") else st["name"] + "역"
-    ls = st["lines"][:3]
-    if ls and all(re.fullmatch(r"\d+호선", l) for l in ls):   # "1호선","2호선" → "1·2호선"
-        lines = "·".join(l[:-2] for l in ls) + "호선"
-    else:
-        lines = "·".join(ls)
+    base = re.sub(r"\s*\(.*?\)\s*", "", st["name"]).strip() or st["name"]   # "광화문(세종문화회관)" → "광화문"
+    name = base if base.endswith("역") else base + "역"
+    ls = []
+    for l in st["lines"]:
+        l = LINE_ALIAS.get(l, l)
+        if l not in ls:
+            ls.append(l)
+    ls = sorted(ls, key=lambda l: (not re.fullmatch(r"\d+호선", l), l))[:3]
+    nums = [l[:-2] for l in ls if re.fullmatch(r"\d+호선", l)]   # "5호선","6호선" → "5·6호선"
+    rest = [l for l in ls if not re.fullmatch(r"\d+호선", l)]
+    lines = "·".join(([("·".join(nums) + "호선")] if nums else []) + rest)
     return f"{name}({lines}) 도보 약 {mins}분" if lines else f"{name} 도보 약 {mins}분"
 
 

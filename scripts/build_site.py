@@ -116,13 +116,21 @@ def footer_html(has_blog: bool) -> str:
 NO_AD_PATHS = {"/about/", "/privacy/", "/terms/", "/contact/"}  # 안내 페이지에는 광고를 넣지 않는다
 
 
+LONG_PAGE_HEADS = 6   # h2 가 이만큼 이상이면 쿠팡 배너를 두 개 넣는다
+
+
 def with_ad(body: str) -> str:
     """쿠팡 배너를 본문 가운데 소제목(h2) 앞에 넣는다. 소제목이 2개 미만이면 본문 끝에 둔다."""
     heads = [m.start() for m in re.finditer(r"<h2[ >]", body)]
     if len(heads) < 2:
         return body + bp.COUPANG_HTML
-    at = heads[len(heads) // 2]
-    return body[:at] + bp.COUPANG_HTML + body[at:]
+    if len(heads) >= LONG_PAGE_HEADS:   # 소제목이 많은 긴 페이지는 1/3, 2/3 지점에 두 번
+        ats = [heads[len(heads) // 3], heads[len(heads) * 2 // 3]]
+    else:
+        ats = [heads[len(heads) // 2]]
+    for at in reversed(ats):
+        body = body[:at] + bp.COUPANG_HTML + body[at:]
+    return body
 
 
 def page(path: str, title: str, desc: str, body: str, *, has_blog: bool, ld: list[dict] | None = None,
@@ -808,7 +816,8 @@ def reserve_section() -> str:
     if not RESERVE_PATH.exists():
         return ""
     now = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M")   # 한국 시간
-    xs = [x for x in json.loads(RESERVE_PATH.read_text(encoding="utf-8")).get("items", []) if x["rcptEnd"] >= now]
+    # 페이지는 새벽에 한 번 만들어지므로, 오늘 낮에 접수가 끝나는 건 빼고 내일 이후 마감만 보여준다
+    xs = [x for x in json.loads(RESERVE_PATH.read_text(encoding="utf-8")).get("items", []) if x["rcptEnd"][:10] > now[:10]]
     if not xs:
         return ""
     open_ = sorted([x for x in xs if x["rcptStart"] <= now], key=lambda x: x["rcptEnd"])
