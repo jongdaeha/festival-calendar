@@ -73,6 +73,13 @@ h2{font-size:20px;margin:36px 0 12px} h3{font-size:16px;margin:24px 0 8px}
 .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-width:96px}
 .stat small{display:block;font-size:12px;color:var(--muted)} .stat b{font-size:20px}
+.gubar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;margin:18px 0 4px;border-bottom:1px solid var(--line)}
+.gusearch input{width:100%;box-sizing:border-box;font:inherit;font-size:15px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.guchips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:thin}
+.guchips button{flex:0 0 auto;font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;cursor:pointer;color:var(--fg)}
+.guchips button.on{background:var(--night,#14205a);border-color:transparent;color:#fff;font-weight:700}
+.guinfo{margin:6px 0 0;font-size:13px;font-weight:700;color:var(--fg)}
+.fcard[hidden],.sg[hidden],.summary[hidden]{display:none}
 .flist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .fcard{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px;text-decoration:none;min-width:0}
 .fcard:hover{border-color:var(--lantern)}
@@ -728,7 +735,6 @@ def update_index(weekend, months, regions, themes, has_blog: bool, posts: list[d
              f'<div class="glinks"><b>월별</b>{links(months)}</div>'
              f'<div class="glinks"><b>지역별</b>{links(regions)}</div>'
              f'<div class="glinks"><b>테마별</b>{links(themes)}</div></section>\n'
-             f'  {bp.COUPANG_HTML}\n'
              f'  {footer_html(has_blog)}\n  <!--/guides-->')
     new = re.sub(r"<!--guides-->.*?<!--/guides-->", lambda _: block, text, flags=re.S)
     cards = "".join(
@@ -739,6 +745,9 @@ def update_index(weekend, months, regions, themes, has_blog: bool, posts: list[d
               f'<small><a href="/blog/">블로그 전체 보기 →</a></small></div><div class="bposts">{cards}</div></section>\n  <!--/blogposts-->'
               if posts else "<!--blogposts-->\n  <!--/blogposts-->")
     new = re.sub(r"<!--blogposts-->.*?<!--/blogposts-->", lambda _: bblock, new, flags=re.S)
+    # 쿠팡 배너: 페이지가 길어 맨 아래 대신 중간 두 곳(달력 아래, 주말 카드 아래)에 둔다
+    for k in ("cp1", "cp2"):
+        new = re.sub(rf"<!--{k}-->.*?<!--/{k}-->", lambda _: f"<!--{k}-->{bp.COUPANG_HTML}<!--/{k}-->", new, flags=re.S)
     new = re.sub(r"<!--picks-->.*?<!--/picks-->", lambda _: f"<!--picks-->{picks}<!--/picks-->", new, flags=re.S)
     if new != text:
         p.write_text(new, encoding="utf-8")
@@ -848,7 +857,7 @@ def seoul_card(x: dict, s: str, u: str) -> str:
             + ('<i class="tag kid">아이랑</i>' if is_kid(x) else ""))
     place = f'{x["gu"]} · {x["place"]}' if x["gu"] and x["gu"] not in x["place"] else (x["place"] or x["gu"])
     st = bp.near_station(x.get("lat"), x.get("lng"))
-    return (f'<a class="fcard scard" href="{e(x["link"] or x["orgLink"])}" target="_blank" rel="noopener"><span class="tx">'
+    return (f'<a class="fcard scard" data-gu="{e(x["gu"])}" href="{e(x["link"] or x["orgLink"])}" target="_blank" rel="noopener"><span class="tx">'
             f'<b>{e(seoul_title(x["title"]))}</b><span>{period}</span><span>{tags}{e(place)}</span>'
             + (f'<span class="st">🚇 {e(st)}</span>' if st else "") + '</span></a>')
 
@@ -884,7 +893,7 @@ def reserve_card(x: dict, now: str) -> str:
             period = f"{md(x['start'])} ~ {md(x['end'])}"
     st = bp.near_station(x.get("lat"), x.get("lng"))
     place = f'{x["gu"]} · {x["place"]}' if x["gu"] else x["place"]
-    return (f'<a class="fcard scard" href="{e(x["link"])}" target="_blank" rel="noopener"><span class="tx">'
+    return (f'<a class="fcard scard" data-gu="{e(x["gu"])}" href="{e(x["link"])}" target="_blank" rel="noopener"><span class="tx">'
             f'<b>{e(x["title"])}</b>'
             + (f'<span>운영 {period}</span>' if period else "")
             + f'<span>{tag}접수 마감 {dt_label(x["rcptEnd"])}</span>'
@@ -902,16 +911,57 @@ def reserve_section() -> str:
         return ""
     open_ = sorted([x for x in xs if x["rcptStart"] <= now], key=lambda x: x["rcptEnd"])
     soon = sorted([x for x in xs if x["rcptStart"] > now], key=lambda x: x["rcptStart"])
-    pick = (open_ + soon)[:RESERVE_MAX]
+    allx = open_ + soon
+    pick = allx[:RESERVE_MAX]
     more = len(xs) - len(pick)
     return (f'<h2>지금 예약 받는 아이랑 체험·교육 <small>({len(xs)})</small></h2>'
             '<p class="summary" style="margin-top:0">서울시 공공서비스예약에 올라온 어린이·가족 대상 프로그램이에요. 접수가 빨리 끝나는 순서예요.</p>'
-            '<div class="flist">' + "".join(reserve_card(x, now) for x in pick) + "</div>"
-            + (f'<p class="summary">이 밖에 {more}개가 더 있어요. <a href="https://yeyak.seoul.go.kr/" target="_blank" rel="noopener">서울시 공공서비스예약</a>에서 볼 수 있어요.</p>' if more > 0 else ""))
+            '<div class="flist" data-cap="' + str(RESERVE_MAX) + '">' + "".join(reserve_card(x, now) for x in allx) + "</div>"
+            + (f'<p class="summary rmore">이 밖에 {more}개가 더 있어요. <a href="https://yeyak.seoul.go.kr/" target="_blank" rel="noopener">서울시 공공서비스예약</a>에서 볼 수 있어요.</p>' if more > 0 else ""))
 
 
 def is_kid(x: dict) -> bool:
     return "어린이" in x["theme"] or (x["cat"] == "교육/체험" and any(w in x["target"] for w in KID_WORDS))
+
+
+GU_FILTER_JS = """<script>
+(function(){
+  var chips=document.getElementById("guchips"), q=document.getElementById("gq"), info=document.getElementById("guinfo");
+  if(!chips)return;
+  var cards=[].slice.call(document.querySelectorAll(".sg .fcard")), secs=[].slice.call(document.querySelectorAll(".sg"));
+  cards.forEach(function(c){c._t=(c.textContent+" "+(c.dataset.gu||"")).toLowerCase()});
+  var gu="";
+  function apply(){
+    var t=q.value.trim().toLowerCase(), words=t?t.split(/\\s+/):[], filt=!!(gu||words.length), n=0;
+    secs.forEach(function(sg){
+      var list=sg.querySelectorAll(".flist"), shown=0;
+      [].forEach.call(list,function(fl){
+        var cap=+(fl.dataset.cap||0), k=0;
+        [].forEach.call(fl.children,function(c){
+          var ok=(!gu||c.dataset.gu===gu)&&words.every(function(w){return c._t.indexOf(w)>=0});
+          if(ok)k++;
+          c.hidden=!ok||(!filt&&cap&&k>cap);
+        });
+        shown+=k;
+      });
+      var sm=sg.querySelector("h2 small"); if(sm)sm.textContent="("+shown+")";
+      var rm=sg.querySelector(".rmore"); if(rm)rm.hidden=filt;
+      sg.hidden=shown===0; n+=shown;
+    });
+    info.hidden=!filt;
+    info.textContent=filt?((gu?gu+" ":"")+(words.length?"‘"+q.value.trim()+"’ ":"")+"행사 "+n+"곳"+(n?"":" · 다른 구나 검색어로 찾아보세요")):"";
+    try{if(gu||location.hash)history.replaceState(null,"",gu?"#gu="+encodeURIComponent(gu):location.pathname+location.search)}catch(e){}
+  }
+  chips.addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b)return;
+    gu=b.dataset.gu; [].forEach.call(chips.children,function(x){x.classList.toggle("on",x===b)}); apply();
+  });
+  q.addEventListener("input",apply);
+  var m=location.hash.match(/^#gu=(.+)/);
+  if(m){var g=decodeURIComponent(m[1]);[].forEach.call(chips.children,function(x){if(x.dataset.gu===g){gu=g;x.classList.add("on");chips.scrollLeft=x.offsetLeft-chips.offsetLeft-8}else x.classList.remove("on")})}
+  apply();
+})();
+</script>"""
 
 
 def seoul_weekend_page(items: list[dict], today: str, has_blog: bool) -> tuple[str, str, int] | None:
@@ -947,26 +997,45 @@ def seoul_weekend_page(items: list[dict], today: str, has_blog: bool) -> tuple[s
     n_kid, n_only = len(kids), len(only)   # 아래 목록 개수와 맞춘다
     def slist(xs):
         return '<div class="flist">' + "".join(seoul_card(x, s, u) for x in xs) + "</div>"
+    def gu_of(f):
+        m = re.search(r"(\S+구)(?:\s|$)", f.get("place") or "")
+        return m.group(1) if m else ""
+    def flist_gu(fs):
+        h = fest_list(fs, today)
+        for f in fs:
+            h = h.replace(f'href="/festival/{e(f["id"])}/"', f'data-gu="{e(gu_of(f))}" href="/festival/{e(f["id"])}/"', 1)
+        return h
+    def sec(h):
+        return f'<section class="sg">{h}</section>' if h else ""
     path = "/weekend/seoul/"
     trail = [("가볼까", "/"), ("이번 주말 축제", "/weekend/"), ("서울", path)]
     summary = (f"이번 주말 {span}(토·일)에 서울에서 열리는 축제와 행사, 전시, 체험을 모았어요. 모두 {total}곳이고 "
                f"무료가 {n_free}곳, 아이와 함께 가기 좋은 곳이 {n_kid}곳, 이번 주말에만 열리는 행사가 {n_only}곳이에요.")
     body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>이번 주말 서울 행사 · {span}</h1><p class="lead">{e(summary)}</p>{bp.SHARE_HTML}'
             + stats_html([("전체", total), ("무료", n_free), ("아이랑", n_kid), ("이번 주말만", n_only)]) + "</div>")
+    body += ('<div class="gubar" id="gubar"><div class="gusearch"><input id="gq" type="search" placeholder="행사 이름·장소 검색 (예: 마포, 전시, 키즈)" aria-label="행사 검색"></div>'
+             '<div class="guchips" id="guchips"><!--GUCHIPS--></div><p class="guinfo" id="guinfo" hidden></p></div>')
     if fests or s_fest:
-        body += (f"<h2>서울 축제 <small>({len(fests) + len(s_fest)})</small></h2>"
-                 + (fest_list(fests, today) if fests else "") + (slist(s_fest) if s_fest else ""))
+        body += sec(f"<h2>서울 축제 <small>({len(fests) + len(s_fest)})</small></h2>"
+                    + (flist_gu(fests) if fests else "") + (slist(s_fest) if s_fest else ""))
     if only:
-        body += f"<h2>이번 주말에만 열려요 <small>({len(only)})</small></h2>" + slist(only)
+        body += sec(f"<h2>이번 주말에만 열려요 <small>({len(only)})</small></h2>" + slist(only))
     if kids:
-        body += f"<h2>아이랑 가볼 만한 곳 <small>({len(kids)})</small></h2>" + slist(kids)
-    body += reserve_section()
+        body += sec(f"<h2>아이랑 가볼 만한 곳 <small>({len(kids)})</small></h2>" + slist(kids))
+    body += sec(reserve_section())
     if free_exp:
-        body += f"<h2>무료 체험 <small>({len(free_exp)})</small></h2>" + slist(free_exp)
+        body += sec(f"<h2>무료 체험 <small>({len(free_exp)})</small></h2>" + slist(free_exp))
     if free_exh:
-        body += f"<h2>무료 전시 <small>({len(free_exh)})</small></h2>" + slist(free_exh)
+        body += sec(f"<h2>무료 전시 <small>({len(free_exh)})</small></h2>" + slist(free_exh))
     if rest:
-        body += f"<h2>그 밖의 전시·체험 <small>({len(rest)})</small></h2>" + slist(rest)
+        body += sec(f"<h2>그 밖의 전시·체험 <small>({len(rest)})</small></h2>" + slist(rest))
+    # 구 버튼: 아래 목록(예약 포함)에 실제로 있는 카드 수로 센다
+    gus: dict[str, int] = {}
+    for g in re.findall(r'<a class="fcard[^"]*" data-gu="([^"]+)"', body):
+        gus[g] = gus.get(g, 0) + 1
+    chips = ('<button type="button" class="on" data-gu="">전체</button>'
+             + "".join(f'<button type="button" data-gu="{g}">{g} {n}</button>' for g, n in sorted(gus.items(), key=lambda t: (-t[1], t[0]))))
+    body = body.replace("<!--GUCHIPS-->", chips, 1) + GU_FILTER_JS
     body += ('<p class="summary">↗ 표시는 서울시 문화행사 안내 페이지로 연결돼요. '
              + (f"석 달 넘게 이어지는 상설 전시 {long_n}곳은 뺐어요. " if long_n else "")
              + "일정과 요금은 바뀔 수 있으니 방문 전에 공식 안내를 확인하세요.<br>"
