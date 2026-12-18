@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T05:30+09:00",
+ "updatedAt": "2026-12-18T10:27+09:00",
  "shortBase": "2026-12-18 0200",
  "midBase": "202612171800",
  "days": {
@@ -282,6 +282,9 @@
  },
  "errors": [],
  "midProbe": [
+  "getMidLandFcst 202612180600: API 오류 03 NO_DATA",
+  "getMidTa 202612180600: API 오류 03 NO_DATA",
+  "getMidFcst 202612180600: API 오류 03 NO_DATA",
   "getMidLandFcst 202612171800: 1건",
   "getMidTa 202612171800: 1건",
   "getMidFcst 202612171800: 1건",
