@@ -1,12 +1,12 @@
 {
- "modified": "20261210090633",
- "fetchedAt": "2026-12-10T21:07:13",
+ "modified": "20261218142036",
+ "fetchedAt": "2026-12-18T20:34:42",
  "common": {
   "contentid": "386053",
   "contenttypeid": "15",
   "title": "평창송어축제",
   "createdtime": "20141103235001",
-  "modifiedtime": "20261210090633",
+  "modifiedtime": "20261218142036",
   "tel": "033-336-4000",
   "telname": "평창송어축제위원회",
   "homepage": "https://festival700.or.kr/",
@@ -38,7 +38,7 @@
   "sponsor1tel": "033-336-4000",
   "sponsor2": "",
   "sponsor2tel": "",
-  "eventenddate": "20270131",
+  "eventenddate": "20270209",
   "playtime": "09:00~17:00",
   "eventplace": "진부면 오대천 평창송어축제장",
   "eventhomepage": "",
@@ -47,7 +47,7 @@
   "placeinfo": "",
   "subevent": "",
   "program": "1. 송어잡기\n- 송어 얼음낚시, 송어 텐트낚시, 맨손잡기, 실내낚시\n2. 겨울레포츠\n- 눈썰매, 회전눈썰매, 스노우래프팅, 얼음카트, 범퍼카, 얼음자전거, 전통썰매 \n3. 부대프로그램\n- 통기타 공연\n4. 소비자 참여 프로그램\n- 송어낚시대회(매주 토, 일요일), 보이는라디오\n5. 기타 내용\n- 다양한 공연, 황금송어잡기\n\n[이용요금]\n송어 얼음낚시 : 25,000원\n송어 얼음낚시+ 놀이시설 종합(원) : 43,000원\n송어 텐트낚시 : 43,000원 (예약만 가능)\n송어 텐트낚시+ 놀이시설 종합(원) : 49,000원(예약만 가능)\n송어 맨손잡기 : 20,000원\n송어 실내낚시 : 20,000원\n놀이시설 종합 : 28,000원 (눈썰매, 스노우래프팅, 아르고, 얼음자전거, 범퍼카, 얼음카트 각 8000원)",
-  "eventstartdate": "20270101",
+  "eventstartdate": "20270108",
   "usetimefestival": "유료",
   "discountinfofestival": "",
   "spendtimefestival": "",
@@ -58,19 +58,19 @@
  "images": [
   {
    "contentid": "386053",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/67/4187867_image2_1.jpg",
-   "imgname": "2027 평창송어축제 포스터.jpg",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/67/4187867_image2_1.jpg",
-   "cpyrhtDivCd": "Type3",
-   "serialnum": "4187867_1"
-  },
-  {
-   "contentid": "386053",
    "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/10/4234410_image2_1.JPG",
    "imgname": "2027 평창송어축제 (3).JPG",
    "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/10/4234410_image2_1.JPG",
    "cpyrhtDivCd": "Type3",
    "serialnum": "4234410_1"
+  },
+  {
+   "contentid": "386053",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/69/4278869_image2_1.PNG",
+   "imgname": "2027 평창송어축제 포스터.PNG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/69/4278869_image2_1.PNG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4278869_1"
   },
   {
    "contentid": "386053",

@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-18T15:32+09:00",
+ "updatedAt": "2026-12-19T05:28+09:00",
  "source": "tourapi",
- "count": 106,
+ "count": 108,
  "items": [
   {
    "id": "3481597",
@@ -466,27 +466,6 @@
    "fee": "무료※ 일부 유료",
    "lat": 37.89201,
    "lng": 126.74475
-  },
-  {
-   "id": "4127713",
-   "name": "《소장품, 시대의 장면들》",
-   "start": "2026-10-16",
-   "end": "2026-12-06",
-   "region": "서울",
-   "long": false,
-   "place": "서울특별시 종로구 동숭길 3 (동숭동)",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit"
-   ],
-   "code": "EV030100",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image2_1.jpg",
-   "tel": "02-760-4850",
-   "modified": "20261016092505",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.5805,
-   "lng": 127.00326
   },
   {
    "id": "4124907",
@@ -1544,27 +1523,6 @@
    "lng": 129.03271
   },
   {
-   "id": "3352452",
-   "name": "코믹월드 WINTER 2026",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "region": "경기",
-   "long": false,
-   "place": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
-   "tel": "02-6010-9536",
-   "modified": "20261130145231",
-   "free": false,
-   "fee": "사전예매가 7,000원 · 현장구매가 10,000원",
-   "lat": 37.66893,
-   "lng": 126.7458
-  },
-  {
    "id": "4115260",
    "name": "쿼드, 연극의 질문들：〈서안화차〉",
    "start": "2026-12-16",
@@ -1629,6 +1587,27 @@
    "lng": 126.92003
   },
   {
+   "id": "4127713",
+   "name": "《2026 ARKO LEAP》",
+   "start": "2026-12-18",
+   "end": "2027-02-14",
+   "region": "서울",
+   "long": false,
+   "place": "서울특별시 종로구 동숭길 3 (동숭동)",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030100",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/92/4279092_image2_1.jpg",
+   "tel": "02-760-4850",
+   "modified": "20261218155116",
+   "free": true,
+   "fee": "무료",
+   "lat": 37.5805,
+   "lng": 127.00326
+  },
+  {
    "id": "3434800",
    "name": "온천천 빛축제",
    "start": "2026-12-18",
@@ -1691,6 +1670,28 @@
    "fee": "무료",
    "lat": 35.05619,
    "lng": 126.51995
+  },
+  {
+   "id": "4181749",
+   "name": "횡성 트윙클 크리스마스가든 축제",
+   "start": "2026-12-18",
+   "end": "2026-12-27",
+   "region": "강원",
+   "long": false,
+   "place": "강원특별자치도 횡성군 횡성읍 문예로 75",
+   "theme": "xmas",
+   "tags": [
+    "xmas",
+    "light"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
+   "tel": "033-808-8007033-808-8009",
+   "modified": "20261218154612",
+   "free": true,
+   "fee": "입장 무료 (상품 구매 비용 별도)",
+   "lat": 37.48864,
+   "lng": 127.9752
   },
   {
    "id": "3315407",
@@ -1947,6 +1948,27 @@
    "lng": 129.36189
   },
   {
+   "id": "4278637",
+   "name": "도민화합 새해맞이 타종식",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "region": "경북",
+   "long": false,
+   "place": "경상북도 영덕군 강구면 삼사리 185-1",
+   "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/54/4278654_image2_1.jpg",
+   "tel": "054-730-5852",
+   "modified": "20261218132029",
+   "free": true,
+   "fee": "무료",
+   "lat": 36.34841,
+   "lng": 129.38578
+  },
+  {
    "id": "140682",
    "name": "서천 마량진항 해넘이 해돋이 행사",
    "start": "2026-12-31",
@@ -1966,6 +1988,27 @@
    "fee": "무료",
    "lat": 36.12975,
    "lng": 126.50369
+  },
+  {
+   "id": "661446",
+   "name": "여수향일암일출제",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "region": "전남",
+   "long": false,
+   "place": "전남광주통합특별시 여수시 돌산읍 향일암로 60",
+   "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/34/4278334_image2_1.jpg",
+   "tel": "061-659-4743",
+   "modified": "20261218111850",
+   "free": true,
+   "fee": "무료",
+   "lat": 34.5938,
+   "lng": 127.80298
   },
   {
    "id": "2642299",
@@ -2008,27 +2051,6 @@
    "fee": "무료",
    "lat": 37.80522,
    "lng": 128.90675
-  },
-  {
-   "id": "3049823",
-   "name": "제4회 겨울엔 양평",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "region": "경기",
-   "long": false,
-   "place": "경기도 양평군 양평읍 양평시장길 11-1",
-   "theme": "winter",
-   "tags": [
-    "winter"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/63/4173763_image2_1.jpg",
-   "tel": "031-770-1072",
-   "modified": "20261124174742",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.48983,
-   "lng": 127.49208
   },
   {
    "id": "3420072",
@@ -2075,8 +2097,8 @@
   {
    "id": "386053",
    "name": "평창송어축제",
-   "start": "2027-01-01",
-   "end": "2027-01-31",
+   "start": "2027-01-08",
+   "end": "2027-02-09",
    "region": "강원",
    "long": false,
    "place": "강원특별자치도 평창군 진부면 경강로 3562",
@@ -2087,7 +2109,7 @@
    "code": "EV010100",
    "image": "https://tong.visitkorea.or.kr/cms/resource/08/4234408_image2_1.JPG",
    "tel": "033-336-4000",
-   "modified": "20261210090633",
+   "modified": "20261218142036",
    "free": null,
    "fee": "유료",
    "lat": 37.63318,
@@ -2113,6 +2135,27 @@
    "fee": "유료 (자세한 사항은 홈페이지 참조)",
    "lat": 38.10873,
    "lng": 127.71159
+  },
+  {
+   "id": "3352452",
+   "name": "코믹월드 341 일산",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "region": "경기",
+   "long": false,
+   "place": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
+   "theme": "exhibit",
+   "tags": [
+    "exhibit"
+   ],
+   "code": "EV030400",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/56/4279056_image2_1.jpg",
+   "tel": "02-6010-9536",
+   "modified": "20261218153347",
+   "free": false,
+   "fee": "사전예매가 7,000원 · 현장구매가 10,000원",
+   "lat": 37.66893,
+   "lng": 126.7458
   },
   {
    "id": "1882134",

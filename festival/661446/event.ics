@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-661446@gabolkka.com
+DTSTAMP:20261218T111850
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:여수향일암일출제
+LOCATION:전남광주통합특별시 여수시 돌산읍 향일암로 60
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/661446/
+URL:https://gabolkka.com/festival/661446/
+END:VEVENT
+END:VCALENDAR

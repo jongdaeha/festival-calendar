@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4278637@gabolkka.com
+DTSTAMP:20261218T132029
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:도민화합 새해맞이 타종식
+LOCATION:경상북도 영덕군 강구면 삼사리 185-1
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4278637/
+URL:https://gabolkka.com/festival/4278637/
+END:VEVENT
+END:VCALENDAR

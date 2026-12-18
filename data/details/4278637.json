@@ -1,0 +1,116 @@
+{
+ "modified": "20261218132029",
+ "fetchedAt": "2026-12-18T20:34:03",
+ "common": {
+  "contentid": "4278637",
+  "contenttypeid": "15",
+  "title": "도민화합 새해맞이 타종식",
+  "createdtime": "20261218131324",
+  "modifiedtime": "20261218132029",
+  "tel": "054-730-5852",
+  "telname": "경상북도, 영덕군",
+  "homepage": "https://ydstay.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/54/4278654_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/54/4278654_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "47",
+  "lDongSignguCd": "770",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010200",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경상북도 영덕군 강구면 삼사리 185-1",
+  "addr2": "삼사해상공원",
+  "zipcode": "766824",
+  "mapx": "129.3857788378",
+  "mapy": "36.3484088813",
+  "mlevel": "",
+  "overview": "동해를 품은 삼사해상공원에서 붉은 양의 해, 정미년(丁未年)의 첫 종소리를 함께 울리는 새해맞이 행사이다. 한 해의 마지막 밤인 12월 31일 자정, 카운트다운과 함께 경북대종이 울리면 도민과 방문객 모두가 새해 첫 순간을 함께 맞이하게 된다. 본행사는 영덕군 여성합창단의 식전공연으로 문을 열고, 붉은 말을 보내고 붉은 양을 맞이하는 무용 퍼포먼스가 분위기를 달군다. 타종 직후에는 군수와 의장의 새해 덕담이 이어지고, 인기 밴드 데이브레이크가 새해 첫 무대를 장식하며 행운의 복주머니 나눔 이벤트도 함께 열린다. 저녁 8시부터는 삼사해상공원 주차장 부대행사장에서 한지 소원등 만들기, 6개월 뒤 주소지로 엽서가 도착하는 느린 우체통, 얼음조각 포토존 등 체험과 먹거리가 운영되어 본행사를 기다리는 시간까지 즐겁게 보낼 수 있다.  올겨울 영덕에서 종소리와 함께 새해 소망을 나누는 특별한 밤이 될 것이다."
+ },
+ "intro": {
+  "contentid": "4278637",
+  "contenttypeid": "15",
+  "sponsor1": "경상북도, 영덕군",
+  "sponsor1tel": "054-730-5852",
+  "sponsor2": "(재)영덕문화관광재단",
+  "sponsor2tel": "",
+  "eventenddate": "20270101",
+  "playtime": "20:00~01:00",
+  "eventplace": "삼사해상공원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 식전행사\n- 영덕군여성합창단 공연, 무용 퍼포먼스\n2. 자정축원\n- 새해맞이 카운트다운, 경북대종 타종, 새해 덕담\n3. 부대행사\n- 먹거리 부스, 스탬프 체험존, 포토존(얼음조각, 경관조명)",
+  "eventstartdate": "20261231",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "4278637",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/48/4278648_image2_1.jpg",
+   "imgname": "2026 도민화합 새해맞이 타종식 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/48/4278648_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4278648_1"
+  },
+  {
+   "contentid": "4278637",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/55/4278655_image2_1.png",
+   "imgname": "2026 도민화합 새해맞이 타종식 포스터.png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/55/4278655_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4278655_1"
+  },
+  {
+   "contentid": "4278637",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/50/4278650_image2_1.jpg",
+   "imgname": "2026 도민화합 새해맞이 타종식 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/50/4278650_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4278650_2"
+  },
+  {
+   "contentid": "4278637",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/51/4278651_image2_1.jpg",
+   "imgname": "2026 도민화합 새해맞이 타종식 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/51/4278651_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4278651_3"
+  },
+  {
+   "contentid": "4278637",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/49/4278649_image2_1.jpg",
+   "imgname": "2026 도민화합 새해맞이 타종식 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/49/4278649_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4278649_4"
+  },
+  {
+   "contentid": "4278637",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/53/4278653_image2_1.jpg",
+   "imgname": "2026 도민화합 새해맞이 타종식 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/53/4278653_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4278653_5"
+  },
+  {
+   "contentid": "4278637",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/52/4278652_image2_1.jpg",
+   "imgname": "2026 도민화합 새해맞이 타종식 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/52/4278652_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4278652_6"
+  }
+ ]
+}
