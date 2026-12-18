@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import math
 import os
 import re
 import shutil
@@ -35,6 +36,39 @@ DETAIL_DIR = ROOT / "data" / "details"
 ARCHIVE_PATH = ROOT / "data" / "archive.json"
 ARCHIVE_DAYS = 400
 WEATHER_PATH = ROOT / "data" / "weather.json"  # scripts/fetch_weather.py 가 매일 새벽 저장
+
+
+_STATIONS: list[dict] | None = None
+STATION_MAX_M = 750    # 직선 거리(약 걸어서 15분) 이보다 멀면 '가까운 역'을 쓰지 않는다
+
+
+def near_station(lat, lng) -> str:
+    """가장 가까운 지하철역을 "시청역(1·2호선) 도보 약 6분" 꼴로. 없거나 멀면 빈 문자열."""
+    global _STATIONS
+    if _STATIONS is None:
+        p = ROOT / "data" / "subway_stations.json"
+        _STATIONS = json.loads(p.read_text(encoding="utf-8")).get("items", []) if p.exists() else []
+    try:
+        lat, lng = float(lat), float(lng)
+    except (TypeError, ValueError):
+        return ""
+    if not _STATIONS or not (33 < lat < 39 and 124 < lng < 132):
+        return ""
+    k = math.cos(math.radians(lat))
+    def dist(st):  # 짧은 거리라 평면 근사로 충분 (m)
+        return math.hypot((st["lat"] - lat) * 111_000, (st["lng"] - lng) * 111_000 * k)
+    st = min(_STATIONS, key=dist)
+    d = dist(st)
+    if d > STATION_MAX_M:
+        return ""
+    mins = max(1, round(d * 1.3 / 67))   # 길이 직선보다 30% 돌아간다고 보고 분당 67m
+    name = st["name"] if st["name"].endswith("역") else st["name"] + "역"
+    ls = st["lines"][:3]
+    if ls and all(re.fullmatch(r"\d+호선", l) for l in ls):   # "1호선","2호선" → "1·2호선"
+        lines = "·".join(l[:-2] for l in ls) + "호선"
+    else:
+        lines = "·".join(ls)
+    return f"{name}({lines}) 도보 약 {mins}분" if lines else f"{name} 도보 약 {mins}분"
 
 
 def load_weather(today: str) -> dict[str, dict[str, dict]]:
@@ -485,7 +519,7 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
         {"@type": "ListItem", "position": 3, "name": name, "item": url}]}
 
     info = [("기간", f"{period} · {days}일간"), ("운영 시간", hours), ("장소", place),
-            ("주소", addr), ("요금", "무료" if f.get("free") is True else fee),
+            ("주소", addr), ("가까운 역", near_station(lat, lng)), ("요금", "무료" if f.get("free") is True else fee),
             ("주최", host), ("문의", tel)]
     info_html = "".join(f"<div><dt>{k}</dt><dd>{e(v)}</dd></div>" for k, v in info if v)
     if home:

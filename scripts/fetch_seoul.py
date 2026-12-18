@@ -23,6 +23,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "seoul_events.json"
+STATIONS = ROOT / "data" / "subway_stations.json"   # 수도권 지하철역 좌표 (가까운 역 표시용)
+STATION_DAYS = 30                                   # 역은 잘 안 바뀌어서 한 달에 한 번만 새로 받는다
 KST = timezone(timedelta(hours=9))
 BASE = "http://openapi.seoul.go.kr:8088"
 PAGE = 1000          # 한 번에 받을 수 있는 최대 건수
@@ -45,14 +47,14 @@ def ymd(s: str | None) -> str | None:
     return m.group(1) if m else None
 
 
-def get(key: str, start: int, end: int) -> dict:
-    url = f"{BASE}/{urllib.parse.quote(key)}/json/culturalEventInfo/{start}/{end}/"
+def get(key: str, start: int, end: int, service: str = "culturalEventInfo") -> dict:
+    url = f"{BASE}/{urllib.parse.quote(key)}/json/{service}/{start}/{end}/"
     last = None
     for attempt in range(4):
         try:
             with urllib.request.urlopen(url, timeout=60) as r:
                 data = json.loads(r.read().decode("utf-8", "replace"))
-            body = data.get("culturalEventInfo")
+            body = data.get(service)
             if not body:  # 인증키 오류 등은 RESULT 만 온다
                 res = data.get("RESULT", {})
                 raise RuntimeError(f"API 오류 {res.get('CODE')} {res.get('MESSAGE')}")
@@ -97,6 +99,35 @@ def slim(row: dict) -> dict:
     }
 
 
+def fetch_stations(key: str) -> None:
+    """서울시 역사마스터 정보(subwayStationMaster): 역 이름·노선·좌표. 같은 역은 노선을 합친다."""
+    if STATIONS.exists():
+        old = json.loads(STATIONS.read_text(encoding="utf-8")).get("updatedAt", "")
+        if old and (datetime.now(KST).date() - date.fromisoformat(old[:10])).days < STATION_DAYS:
+            return
+    body = get(key, 1, PAGE, "subwayStationMaster")
+    by: dict[str, dict] = {}
+    for r in body.get("row", []):
+        name = (r.get("BLDN_NM") or "").strip()
+        try:
+            lat, lng = float(r["LAT"]), float(r["LOT"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not name or not (33 < lat < 39 and 124 < lng < 132):
+            continue
+        st = by.setdefault(name, {"name": name, "lines": [], "lat": round(lat, 6), "lng": round(lng, 6)})
+        line = (r.get("ROUTE") or "").strip()
+        if line and line not in st["lines"]:
+            st["lines"].append(line)
+    if len(by) < 100:
+        print(f"지하철역: {len(by)}곳뿐이라 기존 파일 유지")
+        return
+    STATIONS.write_text(json.dumps({"updatedAt": datetime.now(KST).isoformat(timespec="minutes"),
+                                    "source": "서울 열린데이터광장 서울시 역사마스터 정보", "items": sorted(by.values(), key=lambda x: x["name"])},
+                                   ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"지하철역: {len(by)}곳 저장")
+
+
 def main() -> None:
     key = os.environ.get("SEOUL_API_KEY", "").strip()
     sample = "--sample" in sys.argv or not key
@@ -107,6 +138,10 @@ def main() -> None:
             s = slim(r)
             print(f"  {s['cat']} | {s['gu']} | {s['start']}~{s['end']} | {s['title'][:40]}")
         return
+    try:
+        fetch_stations(key)
+    except Exception as err:  # 역 좌표는 없어도 된다
+        print(f"지하철역: 실패해서 건너뜀 ({type(err).__name__}: {err})")
     today = datetime.now(KST).date()
     horizon = (today + timedelta(days=AHEAD_DAYS)).isoformat()
     first = get(key, 1, PAGE)

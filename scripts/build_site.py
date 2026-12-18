@@ -759,8 +759,10 @@ def seoul_card(x: dict, s: str, u: str) -> str:
     tags = (('<i class="tag on">이번 주말만</i>' if only else "") + ('<i class="tag free">무료</i>' if x["free"] else "")
             + ('<i class="tag kid">아이랑</i>' if is_kid(x) else ""))
     place = f'{x["gu"]} · {x["place"]}' if x["gu"] and x["gu"] not in x["place"] else (x["place"] or x["gu"])
+    st = bp.near_station(x.get("lat"), x.get("lng"))
     return (f'<a class="fcard scard" href="{e(x["link"] or x["orgLink"])}" target="_blank" rel="noopener"><span class="tx">'
-            f'<b>{e(seoul_title(x["title"]))}</b><span>{period}</span><span>{tags}{e(place)}</span></span></a>')
+            f'<b>{e(seoul_title(x["title"]))}</b><span>{period}</span><span>{tags}{e(place)}</span>'
+            + (f'<span class="st">🚇 {e(st)}</span>' if st else "") + '</span></a>')
 
 
 def is_kid(x: dict) -> bool:
