@@ -82,6 +82,9 @@ h2{font-size:20px;margin:36px 0 12px} h3{font-size:16px;margin:24px 0 8px}
 .fcard span{font-size:12px;color:var(--muted)}
 .tag{display:inline-block;font-size:11px;border-radius:999px;padding:1px 8px;background:var(--surface-2);color:var(--fg);margin-right:4px}
 .tag.on{background:var(--lantern);color:#fff} .tag.free{background:var(--good);color:#fff}
+.tag.kid{background:#ffd978;color:#16192a} .fcard.scard b::after{content:" ↗";color:var(--muted);font-weight:400;font-size:12px}
+.jump{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 0;background:var(--night);color:#fff;border-radius:14px;padding:14px 16px;text-decoration:none;font-weight:700}
+.jump small{display:block;font-weight:500;font-size:12.5px;color:rgba(255,255,255,.75)} .jump i{font-style:normal;color:var(--lantern);font-size:20px}
 .links{display:flex;flex-wrap:wrap;gap:8px}
 .links a{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;text-decoration:none}
 .links a:hover{border-color:var(--lantern)} .links a small{color:var(--muted);margin-left:4px}
@@ -438,6 +441,7 @@ def region_pages(items, today, has_blog, fest_by_id) -> list[tuple[str, str, int
         trail = [("가볼까", "/"), ("축제 모아보기", "/guide/"), (f"{region} 축제", path)]
         body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>{region} 축제 일정</h1><p class="lead">{e(summary)}</p>{bp.SHARE_HTML}'
                 + stats_html([("전체", len(fs)), ("진행 중", len(on)), ("무료", len(free))]) + "</div>"
+                + JUMP_LINKS.get(path, "")
                 + intro_html(f"region-{slug}", fest_by_id) + by_month_sections(fs, today)
                 + '<div class="cta"><a href="/">달력으로 날짜별 보기 →</a></div>')
         desc = f"{region} 지역 축제 {len(fs)}개의 일정·장소를 한눈에. 진행 중 {len(on)}개, 무료 {len(free)}개."
@@ -532,7 +536,7 @@ def guide_hub(months, regions, themes, has_blog, seasons=()) -> str:
     trail = [("가볼까", "/"), ("축제 모아보기", "/guide/")]
     body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>축제 모아보기</h1>'
             '<p class="lead">월별·지역별·테마별로 축제를 묶어 정리했어요. 매일 새벽 관광공사 자료로 다시 만들어요.</p>' + bp.SHARE_HTML + '</div>'
-            + (f"<h2>시즌 특집</h2>{links(seasons)}" if seasons else "")
+            + (f"<h2>특집</h2>{links(seasons)}" if seasons else "")
             + f"<h2>월별 총정리</h2>{links(months)}<h2>지역별</h2>{links(regions)}<h2>테마별</h2>{links(themes)}")
     path = "/guide/"
     write(path, page(path, "축제 모아보기: 월별·지역별·테마별 축제 일정 | 가볼까",
@@ -731,6 +735,110 @@ def update_index(weekend, months, regions, themes, has_blog: bool, posts: list[d
         p.write_text(new, encoding="utf-8")
 
 
+# ── 서울 주말 행사 (서울 열린데이터광장 문화행사 + 관광공사 서울 축제) ──────────
+SEOUL_PATH = ROOT / "data" / "seoul_events.json"
+JUMP_LINKS: dict[str, str] = {}   # 다른 페이지에 넣을 '서울만 보기' 같은 바로가기 (경로 → html)
+KID_WORDS = ("어린이", "유아", "초등", "가족", "아동")
+
+
+def seoul_title(t: str) -> str:
+    """앞쪽의 [기관명] 꼬리표를 떼어 읽기 쉽게 한다. 제목 안쪽의 [부제]는 둔다."""
+    t2 = re.sub(r"^(\s*\[[^\]]*\]\s*)+", "", t).strip()
+    t2 = re.sub(r"^20\d\d년?\s+", "", t2)   # 앞머리 연도("2026 ")도 뗀다
+    return t2 or t
+
+
+def norm_title(t: str) -> str:
+    t = re.sub(r"\[[^\]]*\]|〈[^〉]*〉|<[^>]*>|\([^)]*\)", " ", t)
+    return re.sub(r"[\s\d·:\-_.,'\"“”‘’!?]+|축제|행사|겨울", "", t)
+
+
+def seoul_card(x: dict, s: str, u: str) -> str:
+    period = md(x["start"]) if x["start"] == x["end"] else f"{md(x['start'])} ~ {md(x['end'])}"
+    only = s <= x["start"] and x["end"] <= u
+    tags = (('<i class="tag on">이번 주말만</i>' if only else "") + ('<i class="tag free">무료</i>' if x["free"] else "")
+            + ('<i class="tag kid">아이랑</i>' if is_kid(x) else ""))
+    place = f'{x["gu"]} · {x["place"]}' if x["gu"] and x["gu"] not in x["place"] else (x["place"] or x["gu"])
+    return (f'<a class="fcard scard" href="{e(x["link"] or x["orgLink"])}" target="_blank" rel="noopener"><span class="tx">'
+            f'<b>{e(seoul_title(x["title"]))}</b><span>{period}</span><span>{tags}{e(place)}</span></span></a>')
+
+
+def is_kid(x: dict) -> bool:
+    return "어린이" in x["theme"] or (x["cat"] == "교육/체험" and any(w in x["target"] for w in KID_WORDS))
+
+
+def seoul_weekend_page(items: list[dict], today: str, has_blog: bool) -> tuple[str, str, int] | None:
+    if not SEOUL_PATH.exists():
+        return None
+    data = json.loads(SEOUL_PATH.read_text(encoding="utf-8"))
+    sat, sun = weekend_of(today)
+    s, u = sat.isoformat(), sun.isoformat()
+    span = f"{sat.month}월 {sat.day}일~{sun.day}일" if sat.month == sun.month else f"{sat.month}월 {sat.day}일~{sun.month}월 {sun.day}일"
+    fests = sorted([f for f in items if f["region"] == "서울" and f["start"] <= u and f["end"] >= s and not f.get("long")],
+                   key=lambda f: f["start"])
+    known = [norm_title(f["name"]) for f in fests]
+    def dup(x):
+        n = norm_title(x["title"])
+        return bool(n) and any(k and (k in n or n in k) for k in known)
+    evs = [x for x in data.get("items", []) if x["start"] <= u and x["end"] >= s and not x["long"] and not dup(x)]
+    long_n = sum(1 for x in data.get("items", []) if x["start"] <= u and x["end"] >= s and x["long"])
+    used: set[int] = set()
+    def take(pred):
+        out = [x for x in evs if id(x) not in used and pred(x)]
+        used.update(id(x) for x in out)
+        return out
+    s_fest = take(lambda x: x["cat"].startswith("축제"))
+    only = take(lambda x: s <= x["start"] and x["end"] <= u)
+    kids = take(is_kid)
+    free_exp = take(lambda x: x["cat"] == "교육/체험" and x["free"])
+    free_exh = sorted(take(lambda x: x["cat"] == "전시/미술" and x["free"]), key=lambda x: x["gu"])
+    rest = sorted(take(lambda x: True), key=lambda x: x["gu"])
+    total = len(fests) + len(evs)
+    if total < MIN_LIST:
+        return None
+    n_free = sum(1 for f in fests if f.get("free") is True) + sum(1 for x in evs if x["free"])
+    n_kid, n_only = len(kids), len(only)   # 아래 목록 개수와 맞춘다
+    def slist(xs):
+        return '<div class="flist">' + "".join(seoul_card(x, s, u) for x in xs) + "</div>"
+    path = "/weekend/seoul/"
+    trail = [("가볼까", "/"), ("이번 주말 축제", "/weekend/"), ("서울", path)]
+    summary = (f"이번 주말 {span}(토·일)에 서울에서 열리는 축제와 행사, 전시, 체험을 모았어요. 모두 {total}곳이고 "
+               f"무료가 {n_free}곳, 아이와 함께 가기 좋은 곳이 {n_kid}곳, 이번 주말에만 열리는 행사가 {n_only}곳이에요.")
+    body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>이번 주말 서울 행사 · {span}</h1><p class="lead">{e(summary)}</p>{bp.SHARE_HTML}'
+            + stats_html([("전체", total), ("무료", n_free), ("아이랑", n_kid), ("이번 주말만", n_only)]) + "</div>")
+    if fests or s_fest:
+        body += (f"<h2>서울 축제 <small>({len(fests) + len(s_fest)})</small></h2>"
+                 + (fest_list(fests, today) if fests else "") + (slist(s_fest) if s_fest else ""))
+    if only:
+        body += f"<h2>이번 주말에만 열려요 <small>({len(only)})</small></h2>" + slist(only)
+    if kids:
+        body += f"<h2>아이랑 가볼 만한 곳 <small>({len(kids)})</small></h2>" + slist(kids)
+    if free_exp:
+        body += f"<h2>무료 체험 <small>({len(free_exp)})</small></h2>" + slist(free_exp)
+    if free_exh:
+        body += f"<h2>무료 전시 <small>({len(free_exh)})</small></h2>" + slist(free_exh)
+    if rest:
+        body += f"<h2>그 밖의 전시·체험 <small>({len(rest)})</small></h2>" + slist(rest)
+    body += ('<p class="summary">↗ 표시는 서울시 문화행사 안내 페이지로 연결돼요. '
+             + (f"석 달 넘게 이어지는 상설 전시 {long_n}곳은 뺐어요. " if long_n else "")
+             + "일정과 요금은 바뀔 수 있으니 방문 전에 공식 안내를 확인하세요.<br>"
+             "행사 정보 출처: 서울 열린데이터광장 「서울시 문화행사 정보」 · 한국관광공사 TourAPI</p>"
+             '<div class="cta"><a href="/weekend/">전국 주말 축제 보기 →</a></div>')
+    img = OG.make("page/weekend-seoul.jpg", "이번 주말 서울 행사", span + "(토·일)",
+                  [f"서울 {total}곳 · 무료 {n_free}곳 · 아이랑 {n_kid}곳"], "#ff6b4a") if OG else ""
+    desc = f"이번 주말 {span} 서울 축제·행사·전시·체험 {total}곳. 무료 {n_free}곳, 아이랑 {n_kid}곳, 이번 주말에만 {n_only}곳을 한눈에."
+    ld_items = {"@context": "https://schema.org", "@type": "ItemList", "name": "이번 주말 서울 행사",
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": seoul_title(x["title"]), "url": x["link"]}
+                                    for i, x in enumerate(evs[:30]) if x["link"]]}
+    write(path, page(path, f"이번 주말 서울 행사 {span} {total}곳: 무료·아이랑·전시 | 가볼까", desc, body, has_blog=has_blog,
+                     ld=[crumbs_ld(trail), ld_items], nav="/weekend/", image=img))
+    jump = (f'<a class="jump" href="{path}"><span>서울만 따로 보기: 이번 주말 서울 행사 {total}곳'
+            f'<small>관광공사에 없는 전시·체험·아이랑 행사까지</small></span><i>→</i></a>')
+    JUMP_LINKS["/weekend/"] = jump
+    JUMP_LINKS["/region/seoul/"] = jump
+    return path, f"이번 주말 서울 ({span})", total
+
+
 def weekend_of(today: str) -> tuple[date, date]:
     """오늘이 토·일이면 이번 주말, 아니면 다가오는 주말."""
     t = date.fromisoformat(today)
@@ -756,7 +864,7 @@ def weekend_page(items: list[dict], today: str, has_blog: bool) -> tuple[str, st
     trail = [("가볼까", "/"), ("이번 주말 축제", path)]
     body = (f'<div class="pagehead">{crumbs_html(trail)}<h1>이번 주말 축제 · {span}</h1><p class="lead">{e(summary)}</p>{bp.SHARE_HTML}'
             + stats_html([("이번 주말", len(fs)), ("새로 시작", len(new)), ("마지막 주말", len(ending)), ("무료", len(free))])
-            + "</div><!--wx-->")
+            + "</div>" + JUMP_LINKS.get(path, "") + "<!--wx-->")
     if new:
         body += f"<h2>이번 주말 새로 시작 <small>({len(new)})</small></h2>" + fest_list(new, today)
     if ending:
@@ -811,11 +919,13 @@ def build(items: list[dict], today: str, og=None) -> list[tuple[str, str, str]]:
     if OG:
         DEFAULT_OG = OG.make("page/site.jpg", "전국 축제 캘린더", "이번 주말 어디 갈까?",
                              [f"축제 {n_active}곳 일정을 날짜·지역·테마별로"], "#ff6b4a")
+    JUMP_LINKS.clear()
+    seoul = seoul_weekend_page(items, today, has_blog)
     weekend = weekend_page(items, today, has_blog)
     months = month_pages(items, today, has_blog, fest_by_id)
     regions = region_pages(items, today, has_blog, fest_by_id)
     themes = theme_pages(items, today, has_blog, fest_by_id)
-    seasons = season_pages(items, today, has_blog)
+    seasons = ([seoul] if seoul else []) + season_pages(items, today, has_blog)
     urls = [(weekend[0], today, "daily"), (guide_hub(months, regions, themes, has_blog, seasons), today, "daily")]
     urls += [(p, today, "daily") for p, _, _ in seasons + months + regions + themes]
     if has_blog:
