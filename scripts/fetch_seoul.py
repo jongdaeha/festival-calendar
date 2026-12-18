@@ -10,6 +10,7 @@
 """
 from __future__ import annotations
 
+import html
 import http.client
 import json
 import os
@@ -24,6 +25,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "seoul_events.json"
 STATIONS = ROOT / "data" / "subway_stations.json"   # 수도권 지하철역 좌표 (가까운 역 표시용)
+RESERVE = ROOT / "data" / "seoul_reserve.json"     # 서울시 공공서비스예약: 아이랑 갈 체험·교육
+RESERVE_SERVICES = ("ListPublicReservationCulture", "ListPublicReservationEducation")
+RESERVE_KID = ("어린이", "유아", "초등", "가족", "아동", "유치", "미취학")
 STATION_DAYS = 30                                   # 역은 잘 안 바뀌어서 한 달에 한 번만 새로 받는다
 KST = timezone(timedelta(hours=9))
 BASE = "http://openapi.seoul.go.kr:8088"
@@ -128,6 +132,50 @@ def fetch_stations(key: str) -> None:
     print(f"지하철역: {len(by)}곳 저장")
 
 
+def fetch_reserve(key: str) -> None:
+    """서울시 공공서비스예약(문화체험·교육강좌) 중 아이·가족 대상이고 아직 접수가 안 끝난 것만 저장한다."""
+    now = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
+    out, total = [], 0
+    for svc in RESERVE_SERVICES:
+        body = get(key, 1, PAGE, svc)
+        total += int(body.get("list_total_count") or 0)
+        for r in body.get("row", []):
+            target = " ".join((r.get("USETGTINFO") or "").split())
+            if not any(w in target for w in RESERVE_KID):
+                continue
+            rb, re_ = (r.get("RCPTBGNDT") or "")[:16], (r.get("RCPTENDDT") or "")[:16]
+            state = (r.get("SVCSTATNM") or "").strip()
+            if not re_ or re_ < now or state in ("접수종료", "예약마감", "마감", "취소"):
+                continue
+            def f(x):
+                try:
+                    return round(float(x), 6)
+                except (TypeError, ValueError):
+                    return None
+            out.append({
+                "id": r.get("SVCID", ""),
+                "title": html.unescape((r.get("SVCNM") or "").strip()),
+                "cat": f'{r.get("MAXCLASSNM", "")}/{r.get("MINCLASSNM", "")}',
+                "state": state,
+                "free": (r.get("PAYATNM") or "").strip() == "무료",
+                "place": html.unescape((r.get("PLACENM") or "").replace(">", " ").strip()),
+                "gu": r.get("AREANM", ""),
+                "target": target,
+                "start": ymd(r.get("SVCOPNBGNDT")), "end": ymd(r.get("SVCOPNENDDT")),
+                "rcptStart": rb, "rcptEnd": re_,
+                "link": r.get("SVCURL", ""),
+                "lat": f(r.get("Y")), "lng": f(r.get("X")),
+            })
+    if total == 0:
+        print("서울 공공예약: 받은 게 없어 기존 파일 유지")
+        return
+    out.sort(key=lambda x: x["rcptEnd"])
+    RESERVE.write_text(json.dumps({"updatedAt": datetime.now(KST).isoformat(timespec="minutes"),
+                                   "source": "서울 열린데이터광장 서울시 공공서비스예약 정보", "items": out},
+                                  ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"서울 공공예약: 전체 {total}건 중 아이·가족 대상 접수 전·중 {len(out)}건 저장 (무료 {sum(x['free'] for x in out)})")
+
+
 def main() -> None:
     key = os.environ.get("SEOUL_API_KEY", "").strip()
     sample = "--sample" in sys.argv or not key
@@ -142,6 +190,10 @@ def main() -> None:
         fetch_stations(key)
     except Exception as err:  # 역 좌표는 없어도 된다
         print(f"지하철역: 실패해서 건너뜀 ({type(err).__name__}: {err})")
+    try:
+        fetch_reserve(key)
+    except Exception as err:  # 공공예약도 없어도 된다
+        print(f"서울 공공예약: 실패해서 건너뜀 ({type(err).__name__}: {err})")
     today = datetime.now(KST).date()
     horizon = (today + timedelta(days=AHEAD_DAYS)).isoformat()
     first = get(key, 1, PAGE)

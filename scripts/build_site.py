@@ -21,7 +21,7 @@ import os
 import re
 import shutil
 from collections import Counter
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import build_pages as bp
@@ -765,6 +765,62 @@ def seoul_card(x: dict, s: str, u: str) -> str:
             + (f'<span class="st">🚇 {e(st)}</span>' if st else "") + '</span></a>')
 
 
+RESERVE_PATH = ROOT / "data" / "seoul_reserve.json"
+RESERVE_MAX = 20
+
+
+def dt_label(v: str) -> str:
+    """"2026-12-27 17:00" → "12.27(일) 17시" (자정·0시는 시각 생략)."""
+    d = md(v[:10])
+    hm = v[11:16]
+    if not hm or hm in ("00:00", "00:01", "00:02", "23:59"):
+        return d
+    h, m = hm.split(":")
+    return f"{d} {int(h)}시" + (f" {int(m)}분" if m != "00" else "")
+
+
+def reserve_card(x: dict, now: str) -> str:
+    soon = x["rcptStart"] > now
+    if soon:
+        tag = f'<i class="tag kid">접수 {dt_label(x["rcptStart"])}부터</i>'
+    else:
+        tag = '<i class="tag on">접수 중</i>'
+    tag += '<i class="tag free">무료</i>' if x["free"] else ""
+    period = ""
+    if x.get("start") and x.get("end"):
+        if x["start"] == x["end"]:
+            period = md(x["start"])
+        elif x["start"] < now[:10]:   # 이미 운영 중이면 끝나는 날만 (해가 바뀐 날짜가 헷갈리지 않게)
+            period = f"~ {md(x['end'])}"
+        else:
+            period = f"{md(x['start'])} ~ {md(x['end'])}"
+    st = bp.near_station(x.get("lat"), x.get("lng"))
+    place = f'{x["gu"]} · {x["place"]}' if x["gu"] else x["place"]
+    return (f'<a class="fcard scard" href="{e(x["link"])}" target="_blank" rel="noopener"><span class="tx">'
+            f'<b>{e(x["title"])}</b>'
+            + (f'<span>운영 {period}</span>' if period else "")
+            + f'<span>{tag}접수 마감 {dt_label(x["rcptEnd"])}</span>'
+            f'<span>{e(x["target"][:40])}</span><span>{e(place)}</span>'
+            + (f'<span class="st">🚇 {e(st)}</span>' if st else "") + "</span></a>")
+
+
+def reserve_section() -> str:
+    if not RESERVE_PATH.exists():
+        return ""
+    now = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M")   # 한국 시간
+    xs = [x for x in json.loads(RESERVE_PATH.read_text(encoding="utf-8")).get("items", []) if x["rcptEnd"] >= now]
+    if not xs:
+        return ""
+    open_ = sorted([x for x in xs if x["rcptStart"] <= now], key=lambda x: x["rcptEnd"])
+    soon = sorted([x for x in xs if x["rcptStart"] > now], key=lambda x: x["rcptStart"])
+    pick = (open_ + soon)[:RESERVE_MAX]
+    more = len(xs) - len(pick)
+    return (f'<h2>지금 예약 받는 아이랑 체험·교육 <small>({len(xs)})</small></h2>'
+            '<p class="summary" style="margin-top:0">서울시 공공서비스예약에 올라온 어린이·가족 대상 프로그램이에요. 접수가 빨리 끝나는 순서예요.</p>'
+            '<div class="flist">' + "".join(reserve_card(x, now) for x in pick) + "</div>"
+            + (f'<p class="summary">이 밖에 {more}개가 더 있어요. <a href="https://yeyak.seoul.go.kr/" target="_blank" rel="noopener">서울시 공공서비스예약</a>에서 볼 수 있어요.</p>' if more > 0 else ""))
+
+
 def is_kid(x: dict) -> bool:
     return "어린이" in x["theme"] or (x["cat"] == "교육/체험" and any(w in x["target"] for w in KID_WORDS))
 
@@ -815,6 +871,7 @@ def seoul_weekend_page(items: list[dict], today: str, has_blog: bool) -> tuple[s
         body += f"<h2>이번 주말에만 열려요 <small>({len(only)})</small></h2>" + slist(only)
     if kids:
         body += f"<h2>아이랑 가볼 만한 곳 <small>({len(kids)})</small></h2>" + slist(kids)
+    body += reserve_section()
     if free_exp:
         body += f"<h2>무료 체험 <small>({len(free_exp)})</small></h2>" + slist(free_exp)
     if free_exh:
@@ -824,7 +881,7 @@ def seoul_weekend_page(items: list[dict], today: str, has_blog: bool) -> tuple[s
     body += ('<p class="summary">↗ 표시는 서울시 문화행사 안내 페이지로 연결돼요. '
              + (f"석 달 넘게 이어지는 상설 전시 {long_n}곳은 뺐어요. " if long_n else "")
              + "일정과 요금은 바뀔 수 있으니 방문 전에 공식 안내를 확인하세요.<br>"
-             "행사 정보 출처: 서울 열린데이터광장 「서울시 문화행사 정보」 · 한국관광공사 TourAPI</p>"
+             "행사 정보 출처: 서울 열린데이터광장 「서울시 문화행사 정보」·「서울시 공공서비스예약 정보」·「서울시 역사마스터 정보」 · 한국관광공사 TourAPI</p>"
              '<div class="cta"><a href="/weekend/">전국 주말 축제 보기 →</a></div>')
     img = OG.make("page/weekend-seoul.jpg", "이번 주말 서울 행사", span + "(토·일)",
                   [f"서울 {total}곳 · 무료 {n_free}곳 · 아이랑 {n_kid}곳"], "#ff6b4a") if OG else ""
