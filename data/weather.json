@@ -280,11 +280,40 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "단기 서울: 네트워크 오류 <urlopen error timed out>",
+  "중기 서울: 네트워크 오류 <urlopen error timed out>",
+  "단기 인천: 네트워크 오류 <urlopen error timed out>",
+  "중기 인천: 네트워크 오류 <urlopen error timed out>",
+  "단기 경기: 네트워크 오류 <urlopen error timed out>",
+  "중기 경기: 네트워크 오류 <urlopen error timed out>",
+  "단기 강원: 네트워크 오류 <urlopen error timed out>",
+  "중기 강원: 네트워크 오류 <urlopen error timed out>",
+  "단기 대전: 네트워크 오류 <urlopen error timed out>",
+  "중기 대전: 네트워크 오류 <urlopen error timed out>",
+  "단기 세종: 네트워크 오류 <urlopen error timed out>",
+  "중기 세종: 네트워크 오류 <urlopen error timed out>",
+  "단기 충남: 네트워크 오류 <urlopen error timed out>",
+  "중기 충남: 네트워크 오류 <urlopen error timed out>",
+  "단기 충북: 네트워크 오류 <urlopen error timed out>",
+  "중기 충북: 네트워크 오류 <urlopen error timed out>",
+  "단기 광주: 네트워크 오류 <urlopen error timed out>",
+  "중기 광주: 네트워크 오류 <urlopen error timed out>",
+  "단기 전남: 네트워크 오류 <urlopen error timed out>",
+  "중기 전남: 네트워크 오류 <urlopen error timed out>"
+ ],
  "midProbe": [
-  "getMidLandFcst 202612181800: 1건",
-  "getMidTa 202612181800: 1건",
-  "getMidFcst 202612181800: 1건",
-  "육상 항목: wf5Am wf5Pm wf6Am wf6Pm wf7Am wf7Pm wf8 wf9 wf10"
+  "getMidLandFcst 202612191800: 네트워크 오류 <urlopen error timed out>",
+  "getMidTa 202612191800: 네트워크 오류 <urlopen error timed out>",
+  "getMidFcst 202612191800: 네트워크 오류 <urlopen error timed out>",
+  "getMidLandFcst 202612190600: 네트워크 오류 <urlopen error timed out>",
+  "getMidTa 202612190600: 네트워크 오류 <urlopen error timed out>",
+  "getMidFcst 202612190600: 네트워크 오류 <urlopen error timed out>",
+  "getMidLandFcst 202612181800: 네트워크 오류 <urlopen error timed out>",
+  "getMidTa 202612181800: 네트워크 오류 <urlopen error timed out>",
+  "getMidFcst 202612181800: 네트워크 오류 <urlopen error timed out>",
+  "getMidLandFcst 202612180600: 네트워크 오류 <urlopen error timed out>",
+  "getMidTa 202612180600: 네트워크 오류 <urlopen error timed out>",
+  "getMidFcst 202612180600: 네트워크 오류 <urlopen error timed out>"
  ]
 }
