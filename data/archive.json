@@ -1270,6 +1270,28 @@
 "lat": 37.57243,
 "lng": 126.9769
 },
+"3075387": {
+"id": "3075387",
+"name": "영양꽁꽁겨울축제",
+"start": "2027-01-08",
+"end": "2027-01-24",
+"region": "경북",
+"long": false,
+"place": "경상북도 영양군 영양읍 현리",
+"theme": "winter",
+"tags": [
+"winter",
+"nature"
+],
+"code": "EV010500",
+"image": "https://tong.visitkorea.or.kr/cms/resource/74/4287974_image2_1.jpeg",
+"tel": "054-680-6450~6453",
+"modified": "20261221160558",
+"free": null,
+"fee": "유료",
+"lat": 36.65158,
+"lng": 129.11879
+},
 "3107059": {
 "id": "3107059",
 "name": "2026 숭례문 파수의식",

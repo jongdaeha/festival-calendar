@@ -1,0 +1,132 @@
+{
+ "modified": "20261221160558",
+ "fetchedAt": "2026-12-21T20:39:22",
+ "common": {
+  "contentid": "3075387",
+  "contenttypeid": "15",
+  "title": "영양꽁꽁겨울축제",
+  "createdtime": "20231226173128",
+  "modifiedtime": "20261221160558",
+  "tel": "054-680-6450~6453",
+  "telname": "영양군",
+  "homepage": "http://yywinter.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/74/4287974_image2_1.jpeg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/74/4287974_image3_1.jpeg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "47",
+  "lDongSignguCd": "760",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010500",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경상북도 영양군 영양읍 현리",
+  "addr2": "670번지 현리 빙상장일원",
+  "zipcode": "36532",
+  "mapx": "129.1187850000",
+  "mapy": "36.6515760000",
+  "mlevel": "6",
+  "overview": "제4회 영양꽁꽁겨울축제는 2027년 1월 8일부터 1월 24일까지 17일간 영양읍 현리 반변천 빙상장 일원에서 펼쳐지는 영양군의 대표 겨울축제이다. 꽁꽁 얼어붙은 반변천 위에서 아이부터 어른까지 누구나 겨울의 즐거움을 온몸으로 느낄 수 있다는 것이 이 축제의 가장 큰 매력이라 할 수 있다. 축제장은 스케이트와 얼음썰매, 얼음열차를 즐길 수 있는 '얼음왕국', 눈썰매장과 회전눈썰매, 눈동산이 마련된 '눈의왕국', 그리고 송어를 직접 낚아 올리는 손맛을 느낄 수 있는 '얼음낚시터'로 이루어진 겨울 놀이터이며, 곳곳에 마련된 포토존과 군밤체험은 축제의 재미를 더해 주는 또 하나의 즐거움으로 작용한다. 영양꽁꽁겨울축제에서 가족, 연인, 친구와 함께 청정 영양의 특별한 겨울을 만끽하고 아름다운 추억을 만들 수 있다."
+ },
+ "intro": {
+  "contentid": "3075387",
+  "contenttypeid": "15",
+  "sponsor1": "영양군",
+  "sponsor1tel": "054-680-6450~6453",
+  "sponsor2": "영양군체육회",
+  "sponsor2tel": "",
+  "eventenddate": "20270124",
+  "playtime": "10:00~17:00",
+  "eventplace": "경상북도 영양군 영양읍 현리 빙상장일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램 : 얼음왕국(스케이트, 얼음썰매, 얼음열차), 눈의왕국(눈썰매장, 회전눈썰매, 눈동산), 얼음낚시터(송어)운영\n2. 부대프로그램 : 포토존, 군밤체험\n3. 기타먹거리 : 상설식당(송어구이, 돈가스, 국밥, 라면 등), 푸드트럭(붕어빵, 어묵, 타코야끼, 핫도그, 꼬치류 등)\n* 요금\n- 통합이용권(송어낚시+얼음왕국+눈의왕국) 1인당 27천원 *10천원 영양사랑상품권 환급\n- 얼음낚시터 1인당 20천원 *10천원 영양사랑상품권 환급\n- 눈의왕국 1인당 5천원\n- 얼음왕국 1인당 5천원\n- 얼음열차 1인당 2천원",
+  "eventstartdate": "20270108",
+  "usetimefestival": "유료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3075387",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/71/4287971_image2_1.png",
+   "imgname": "2027 영양꽁꽁겨울축제 포스터.png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/71/4287971_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4287971_1"
+  },
+  {
+   "contentid": "3075387",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/73/4287973_image2_1.jpeg",
+   "imgname": "2027 영양꽁꽁겨울축제 (2).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/73/4287973_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4287973_1"
+  },
+  {
+   "contentid": "3075387",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/72/4287972_image2_1.jpeg",
+   "imgname": "2027 영양꽁꽁겨울축제 (1).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/72/4287972_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4287972_2"
+  },
+  {
+   "contentid": "3075387",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/70/4287970_image2_1.jpeg",
+   "imgname": "2027 영양꽁꽁겨울축제 (9).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/70/4287970_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4287970_3"
+  },
+  {
+   "contentid": "3075387",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/67/4287967_image2_1.jpeg",
+   "imgname": "2027 영양꽁꽁겨울축제 (6).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/67/4287967_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4287967_4"
+  },
+  {
+   "contentid": "3075387",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/68/4287968_image2_1.jpeg",
+   "imgname": "2027 영양꽁꽁겨울축제 (7).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/68/4287968_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4287968_5"
+  },
+  {
+   "contentid": "3075387",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/69/4287969_image2_1.jpeg",
+   "imgname": "2027 영양꽁꽁겨울축제 (8).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/69/4287969_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4287969_6"
+  },
+  {
+   "contentid": "3075387",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/66/4287966_image2_1.jpeg",
+   "imgname": "2027 영양꽁꽁겨울축제 (5).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/66/4287966_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4287966_7"
+  },
+  {
+   "contentid": "3075387",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/65/4287965_image2_1.jpeg",
+   "imgname": "2027 영양꽁꽁겨울축제 (4).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/65/4287965_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4287965_8"
+  }
+ ]
+}

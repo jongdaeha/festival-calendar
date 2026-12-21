@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T13:25+09:00",
+ "updatedAt": "2026-12-22T05:31+09:00",
  "source": "tourapi",
  "count": 108,
  "items": [
@@ -719,27 +719,6 @@
    "fee": "무료",
    "lat": 37.35484,
    "lng": 127.94371
-  },
-  {
-   "id": "4151220",
-   "name": "2026년 제7회 김치의 날 X 제4회 위킴 페스티벌",
-   "start": "2026-11-20",
-   "end": "2026-11-20",
-   "region": "서울",
-   "long": false,
-   "place": "서울특별시 서초구 강남대로 27 (양재동)",
-   "theme": "food",
-   "tags": [
-    "food"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/59/4155259_image2_1.jpg",
-   "tel": "02-6405-3641",
-   "modified": "20261112193037",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.46828,
-   "lng": 127.03914
   },
   {
    "id": "4101384",
@@ -2093,6 +2072,28 @@
    "fee": "무료",
    "lat": 37.5519,
    "lng": 127.10125
+  },
+  {
+   "id": "3075387",
+   "name": "영양꽁꽁겨울축제",
+   "start": "2027-01-08",
+   "end": "2027-01-24",
+   "region": "경북",
+   "long": false,
+   "place": "경상북도 영양군 영양읍 현리",
+   "theme": "winter",
+   "tags": [
+    "winter",
+    "nature"
+   ],
+   "code": "EV010500",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/74/4287974_image2_1.jpeg",
+   "tel": "054-680-6450~6453",
+   "modified": "20261221160558",
+   "free": null,
+   "fee": "유료",
+   "lat": 36.65158,
+   "lng": 129.11879
   },
   {
    "id": "386053",

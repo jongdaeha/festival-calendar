@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3075387@gabolkka.com
+DTSTAMP:20261221T160558
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270125
+SUMMARY:영양꽁꽁겨울축제
+LOCATION:경상북도 영양군 영양읍 현리
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3075387/
+URL:https://gabolkka.com/festival/3075387/
+END:VEVENT
+END:VCALENDAR
