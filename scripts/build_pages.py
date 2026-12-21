@@ -106,6 +106,42 @@ def wx_day(d: str) -> str:
 
 WX: dict[str, dict[str, dict]] = {}  # main() 에서 채움
 
+# 준비물 박스: 사용자가 쿠팡 파트너스에서 직접 발급한 상품 링크(이미지+텍스트 위젯). 겨울(11~2월) 야외 축제 상세에만 보여준다.
+GEAR = {
+    "hotpack": ("🔥 핫팩", "https://coupa.ng/cr5eq7"),
+    "gloves": ("🧤 터치 장갑", "https://coupa.ng/cr5eCG"),
+    "battery": ("🔋 보조배터리", "https://coupa.ng/cr5eL4"),
+    "blanket": ("🧣 담요", "https://coupa.ng/cr5i8E"),
+    "bottle": ("☕ 보온병", "https://coupa.ng/cr5jc9"),
+}
+GEAR_MONTHS = {11, 12, 1, 2}
+INDOOR_THEMES = {"exhibit", "perform"}
+COUPANG_NOTE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+
+
+def gear_html(f: dict, today: str, wx_rows: list) -> str:
+    sunrise = bool(re.search(r"해맞이|일출|해넘이", f["name"]))
+    if int(today[5:7]) not in GEAR_MONTHS or (f["theme"] in INDOOR_THEMES and not sunrise):
+        return ""
+    if sunrise:
+        keys, tip = ["hotpack", "blanket", "bottle"], "해 뜨기 전 바닷가·산 위는 정말 추워요. 기다리는 동안 담요와 따뜻한 음료가 있으면 든든해요."
+    elif f["theme"] in ("light", "xmas"):
+        keys, tip = ["hotpack", "gloves", "battery"], "밤에 오래 걷고 사진도 많이 찍게 돼요. 추우면 휴대폰 배터리가 금방 닳아요."
+    else:
+        keys, tip = ["hotpack", "gloves", "bottle"], "겨울 야외 축제는 오래 서 있으면 손발이 금방 시려요."
+    mins = [w["min"] for _, w in wx_rows if isinstance(w.get("min"), (int, float))]
+    if mins and min(mins) <= -5:
+        head = f"이번 주말 최저 {min(mins)}°, 많이 추워요"
+    elif mins and min(mins) <= 0:
+        head = f"이번 주말 최저 {min(mins)}°, 영하예요"
+    else:
+        head = "가기 전에 챙기면 좋은 것"
+    items = "".join(
+        f'<div class="gi"><b>{GEAR[k][0]}</b><iframe src="{GEAR[k][1]}" width="120" height="240" frameborder="0" scrolling="no" '
+        f'referrerpolicy="unsafe-url" loading="lazy" title="{GEAR[k][0][2:]} 쿠팡 상품"></iframe></div>' for k in keys)
+    return (f'<aside class="gear"><b class="gh">🎒 {e(head)}</b><p>{e(tip)}</p><div class="gl">{items}</div>'
+            f'<small>{COUPANG_NOTE} 상품을 누르면 쿠팡으로 이동해요.</small></aside>')
+
 # 근처 숙소 링크: 세시간전(아고다 제휴) 단축 링크. 지역 키는 "서울:중구"(구 단위) → "서울"(도시) → "수원시"(시군) 순으로 찾는다.
 # 아고다 제휴 약관 때문에: 숙소 링크는 본문 버튼으로만 두고(제목·설명 메타·구조화 데이터에 넣지 않음), 경쟁사 링크를 옆에 두지 않는다.
 STAY_PATH = ROOT / "data" / "stay_links.json"
@@ -593,6 +629,7 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
         wx_html = (f'<div class="wx"><b>이번 주말 날씨 · {e(f["region"])}</b>'
                    + "".join(f'<span><em>{wx_day(d)}</em>{e(wx_text(w))}</span>' for d, w in wx_rows)
                    + '<small>기상청 예보 · 매일 새벽 갱신. 지역 대표 지점 기준이라 축제 장소와 다를 수 있어요.</small></div>')
+    gear = "" if ended else gear_html(f, today, wx_rows)
     stay_html = ""
     stay = None if ended else stay_for(addr)
     if stay:
@@ -682,6 +719,10 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .rel{{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}}
 .rel a{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}}
 .rel a:hover{{border-color:var(--lantern)}} .rel span{{font-size:12px;color:var(--muted)}}
+.gear{{background:#fff8ef;border:1px solid #f3dcc0;border-radius:14px;padding:14px 16px;margin:14px 0}}
+.gear .gh{{font-size:15px;display:block}} .gear p{{margin:4px 0 10px;font-size:13px;color:var(--muted)}}
+.gear .gl{{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}} .gear .gi{{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px}}
+.gear iframe{{border:0;background:#fff;border-radius:8px}} @media (max-width:430px){{.gear .gl{{gap:6px;flex-wrap:nowrap}} .gear .gi{{zoom:.8}}}} .gear small{{display:block;margin-top:8px;font-size:11px;color:var(--muted);line-height:1.5}}
 .wx{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;display:flex;flex-direction:column;gap:2px;font-size:14px}}
 .wx b{{font-size:14px;margin-bottom:2px}} .wx em{{font-style:normal;color:var(--muted);display:inline-block;width:52px}} .wx small{{color:var(--muted);font-size:11px;margin-top:4px}}
 .ended{{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:12px 16px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px;font-size:14px}}
@@ -713,6 +754,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
     {share_html}
     <dl class="info">{info_html}</dl>
     {wx_html}
+    {gear}
     {maps}
     {cal_html}
     {stay_html}
@@ -721,7 +763,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
   {rel_html if ended else ""}
   <section class="about"><h2>축제 소개</h2>{notice_html}{overview_html or '<p>소개 정보가 아직 없어요.</p>'}</section>
   {prog_html}
-  {COUPANG_HTML}
+  {"" if gear else COUPANG_HTML}
   {gallery}
   {"" if ended else rel_html}
   <div class="cta"><a href="/">다른 축제 일정 보기 →</a></div>
