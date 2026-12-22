@@ -58,7 +58,9 @@ h2{font-size:20px;margin:36px 0 12px} h3{font-size:16px;margin:24px 0 8px}
 .flist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .fcard{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px;text-decoration:none;min-width:0}
 .fcard:hover{border-color:var(--lantern)}
-.fcard .th{width:72px;height:72px;flex:none;border-radius:10px;background:var(--surface-2) center/cover no-repeat}
+.fcard .th{width:72px;height:72px;flex:none;border-radius:10px;background:var(--surface-2);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.fcard .th img{width:100%;height:100%;object-fit:contain;display:block}
+.phsrc{font-size:11px;color:var(--muted);margin:6px 2px 0}
 .fcard .tx{min-width:0;display:flex;flex-direction:column;gap:2px}
 .fcard b{font-size:15px;line-height:1.35;overflow-wrap:anywhere}
 .fcard span{font-size:12px;color:var(--muted)}

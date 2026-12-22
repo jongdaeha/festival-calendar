@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T05:31+09:00",
+ "updatedAt": "2026-12-22T09:58+09:00",
  "shortBase": "2026-12-22 0200",
  "midBase": "202612211800",
  "days": {
@@ -282,18 +282,12 @@
  },
  "errors": [],
  "midProbe": [
-  "getMidLandFcst 202612211800: 네트워크 오류 <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "getMidLandFcst 202612220600: API 오류 03 NO_DATA",
+  "getMidTa 202612220600: API 오류 03 NO_DATA",
+  "getMidFcst 202612220600: API 오류 03 NO_DATA",
+  "getMidLandFcst 202612211800: 1건",
   "getMidTa 202612211800: 1건",
   "getMidFcst 202612211800: 1건",
-  "getMidLandFcst 202612210600: API 오류 03 NO_DATA",
-  "getMidTa 202612210600: API 오류 03 NO_DATA",
-  "getMidFcst 202612210600: API 오류 03 NO_DATA",
-  "getMidLandFcst 202612201800: API 오류 99 최대 조회 기간은 오늘 기준으로 1일 전까지입니다.",
-  "getMidTa 202612201800: API 오류 99 최대 조회 기간은 오늘 기준으로 1일 전까지입니다.",
-  "getMidFcst 202612201800: API 오류 99 최대 조회 기간은 오늘 기준으로 1일 전까지입니다.",
-  "getMidLandFcst 202612200600: API 오류 99 최대 조회 기간은 오늘 기준으로 1일 전까지입니다.",
-  "getMidTa 202612200600: API 오류 99 최대 조회 기간은 오늘 기준으로 1일 전까지입니다.",
-  "getMidFcst 202612200600: API 오류 99 최대 조회 기간은 오늘 기준으로 1일 전까지입니다.",
   "육상 항목: wf5Am wf5Pm wf6Am wf6Pm wf7Am wf7Pm wf8 wf9 wf10"
  ]
 }
