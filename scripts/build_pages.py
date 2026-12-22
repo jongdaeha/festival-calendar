@@ -136,11 +136,23 @@ def gear_html(f: dict, today: str, wx_rows: list) -> str:
         head = f"이번 주말 최저 {min(mins)}°, 영하예요"
     else:
         head = "가기 전에 챙기면 좋은 것"
+    return gear_box(keys, head, tip)
+
+
+def gear_box(keys: list[str], head: str, tip: str) -> str:
+    """쿠팡 상품 위젯 묶음 + 광고 표시 문구. 축제 상세와 블로그([[준비물:...]])가 함께 쓴다."""
     items = "".join(
         f'<div class="gi"><b>{GEAR[k][0]}</b><iframe src="{GEAR[k][1]}" width="120" height="240" frameborder="0" scrolling="no" '
-        f'referrerpolicy="unsafe-url" loading="lazy" title="{GEAR[k][0][2:]} 쿠팡 상품"></iframe></div>' for k in keys)
+        f'referrerpolicy="unsafe-url" loading="lazy" title="{GEAR[k][0][2:]} 쿠팡 상품"></iframe></div>' for k in keys if k in GEAR)
     return (f'<aside class="gear"><b class="gh">🎒 {e(head)}</b><p>{e(tip)}</p><div class="gl">{items}</div>'
             f'<small>{COUPANG_NOTE} 상품을 누르면 쿠팡으로 이동해요.</small></aside>')
+
+
+GEAR_CSS = (".gear{background:#fff8ef;border:1px solid #f3dcc0;border-radius:14px;padding:14px 16px;margin:14px 0}"
+            ".gear .gh{font-size:15px;display:block} .gear p{margin:4px 0 10px;font-size:13px;color:var(--muted)}"
+            ".gear .gl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center} .gear .gi{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px}"
+            ".gear iframe{border:0;background:#fff;border-radius:8px} @media (max-width:430px){.gear .gl{gap:6px;flex-wrap:nowrap} .gear .gi{zoom:.8}}"
+            " .gear small{display:block;margin-top:8px;font-size:11px;color:var(--muted);line-height:1.5}")
 
 # 근처 숙소 링크: 세시간전(아고다 제휴) 단축 링크. 지역 키는 "서울:중구"(구 단위) → "서울"(도시) → "수원시"(시군) 순으로 찾는다.
 # 아고다 제휴 약관 때문에: 숙소 링크는 본문 버튼으로만 두고(제목·설명 메타·구조화 데이터에 넣지 않음), 경쟁사 링크를 옆에 두지 않는다.
@@ -729,10 +741,7 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .rel{{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}}
 .rel a{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}}
 .rel a:hover{{border-color:var(--lantern)}} .rel span{{font-size:12px;color:var(--muted)}}
-.gear{{background:#fff8ef;border:1px solid #f3dcc0;border-radius:14px;padding:14px 16px;margin:14px 0}}
-.gear .gh{{font-size:15px;display:block}} .gear p{{margin:4px 0 10px;font-size:13px;color:var(--muted)}}
-.gear .gl{{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}} .gear .gi{{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px}}
-.gear iframe{{border:0;background:#fff;border-radius:8px}} @media (max-width:430px){{.gear .gl{{gap:6px;flex-wrap:nowrap}} .gear .gi{{zoom:.8}}}} .gear small{{display:block;margin-top:8px;font-size:11px;color:var(--muted);line-height:1.5}}
+{GEAR_CSS}
 .wx{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;display:flex;flex-direction:column;gap:2px;font-size:14px}}
 .wx b{{font-size:14px;margin-bottom:2px}} .wx em{{font-style:normal;color:var(--muted);display:inline-block;width:52px}} .wx small{{color:var(--muted);font-size:11px;margin-top:4px}}
 .ended{{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:12px 16px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px;font-size:14px}}

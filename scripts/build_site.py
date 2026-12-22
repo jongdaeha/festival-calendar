@@ -171,7 +171,7 @@ def page(path: str, title: str, desc: str, body: str, *, has_blog: bool, ld: lis
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 {lds}
-<style>{CSS}{bp.SHARE_CSS}</style>
+<style>{CSS}{bp.SHARE_CSS}{bp.GEAR_CSS}</style>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="/">가볼<b>까</b></a><span class="sp"></span><nav>{nav_html}</nav></div></header>
@@ -258,6 +258,9 @@ def markdown(md: str, fest_by_id: dict[str, dict]) -> str:
             flush()
             if f := fest_by_id.get(m.group(1)):
                 out.append(f'<div class="flist">{fest_card(f, date.today().isoformat())}</div>')
+        elif m := re.match(r"^\[\[준비물:([a-z,]+)(?:\|([^|\]]*)\|([^\]]*))?\]\]$", s):
+            flush()  # [[준비물:hotpack,blanket|제목|설명]] → 쿠팡 상품 박스 (광고 표시 문구 포함)
+            out.append(bp.gear_box(m.group(1).split(","), m.group(2) or "가기 전에 챙기면 좋은 것", m.group(3) or ""))
         elif s.startswith(">"):
             flush()
             out.append(f"<blockquote>{inline(s.lstrip('> '))}</blockquote>")
