@@ -507,6 +507,27 @@
 "lat": 37.56341,
 "lng": 126.98289
 },
+"2640223": {
+"id": "2640223",
+"name": "「거제, 크리스마스의 기적」메러디스 빅토리호 입항식 행사",
+"start": "2026-12-25",
+"end": "2026-12-25",
+"region": "경남",
+"long": false,
+"place": "경상남도 거제시 장승포동 685-3",
+"theme": "xmas",
+"tags": [
+"xmas"
+],
+"code": "EV010200",
+"image": "https://tong.visitkorea.or.kr/cms/resource/25/4288625_image2_1.jpg",
+"tel": "055-639-8193",
+"modified": "20261222094027",
+"free": true,
+"fee": "무료",
+"lat": 34.86697,
+"lng": 128.72591
+},
 "2640874": {
 "id": "2640874",
 "name": "서울라이트 DDP 겨울",
@@ -1903,6 +1924,27 @@
 "lat": 37.56817,
 "lng": 126.96998
 },
+"3482014": {
+"id": "3482014",
+"name": "제천빨간오뎅축제",
+"start": "2026-12-23",
+"end": "2027-01-30",
+"region": "충북",
+"long": false,
+"place": "충북 제천시 명동 68-5번지",
+"theme": "food",
+"tags": [
+"food"
+],
+"code": "EV010300",
+"image": "https://tong.visitkorea.or.kr/cms/resource/36/4288036_image2_1.jpg",
+"tel": "043-647-2121",
+"modified": "20261222111552",
+"free": true,
+"fee": "무료(단, 먹거리 부스는 유료 운영)",
+"lat": 37.13539,
+"lng": 128.20802
+},
 "3488421": {
 "id": "3488421",
 "name": "2026 국립극장 쏙쏙들이페스티벌",
@@ -2197,6 +2239,28 @@
 "fee": "유료",
 "lat": 37.63318,
 "lng": 128.55699
+},
+"4001518": {
+"id": "4001518",
+"name": "무안겨울숭어축제",
+"start": "2027-01-23",
+"end": "2027-01-24",
+"region": "전남",
+"long": false,
+"place": "전남광주통합특별시 무안군 해제면 해제중앙로 13",
+"theme": "winter",
+"tags": [
+"winter",
+"food"
+],
+"code": "EV010300",
+"image": "https://tong.visitkorea.or.kr/cms/resource/51/4288951_image2_1.jpg",
+"tel": "061-450-5473",
+"modified": "20261222135449",
+"free": true,
+"fee": "무료(일부 프로그램 유료)",
+"lat": 35.11255,
+"lng": 126.29492
 },
 "4056606": {
 "id": "4056606",
@@ -3172,9 +3236,9 @@
 },
 "4179229": {
 "id": "4179229",
-"name": "거제 K-푸드로드 92데이",
-"start": "2026-11-27",
-"end": "2026-11-29",
+"name": "거제 K-푸드로드 92데이 - 삶겹로드",
+"start": "2026-12-23",
+"end": "2026-12-28",
 "region": "경남",
 "long": false,
 "place": "경상남도 거제시 옥포로6길 16 (옥포동)",
@@ -3183,9 +3247,9 @@
 "food"
 ],
 "code": "EV010600",
-"image": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
+"image": "https://tong.visitkorea.or.kr/cms/resource/75/4288675_image2_1.jpg",
 "tel": "0507-1312-9577",
-"modified": "20261127135536",
+"modified": "20261222100330",
 "free": true,
 "fee": "무료",
 "lat": 34.89078,

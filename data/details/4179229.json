@@ -1,17 +1,17 @@
 {
- "modified": "20261127135536",
- "fetchedAt": "2026-12-03T17:01:17",
+ "modified": "20261222100330",
+ "fetchedAt": "2026-12-22T20:41:33",
  "common": {
   "contentid": "4179229",
   "contenttypeid": "15",
-  "title": "거제 K-푸드로드 92데이",
+  "title": "거제 K-푸드로드 92데이 - 삶겹로드",
   "createdtime": "20261127135303",
-  "modifiedtime": "20261127135536",
+  "modifiedtime": "20261222100330",
   "tel": "0507-1312-9577",
   "telname": "(사)거제시관광협의회, 거제시",
   "homepage": "https://litt.ly/salmgyeoproad",
-  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
-  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image3_1.png",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/75/4288675_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/75/4288675_image3_1.jpg",
   "cpyrhtDivCd": "Type3",
   "areacode": "",
   "sigungucode": "",
@@ -29,7 +29,7 @@
   "mapx": "128.6953285292",
   "mapy": "34.8907759762",
   "mlevel": "",
-  "overview": "'제1회 거제 K-푸드로드 92데이 - 삶겹로드 2026'은 거제시가 문화체육관광부, 거제시관광협의회와 함께 추진하는 ‘거제 삼겹살 거리’ 축제이다. 조선업 노동자들의 삶과 삼겹살에 얽힌 이야기를 바탕으로, 거제의 음식문화와 지역 상권을 연결하는 행사이다.\n2026년 11월 27일부터 29일까지 3일간 개최되며, 행사 기간에는 차량을 통제한 차 없는 거리를 조성하여 다양한 체험 및 문화 프로그램을 운영한다. 주요 프로그램으로는 드럼통 삼겹살 굽기 퍼포먼스, 야외 테이블 취식 공간, 미니 버스킹 공연, 포토월 등이 마련된다. 특히 11월 27일에는 거리 조명 및 트리 점등식이 진행되어 축제 분위기를 더할 예정이다. 방문객들이 삼겹살을 중심으로 먹거리와 공연, 다양한 즐길 거리를 함께 경험할 수 있도록 구성한 지역 상권 활성화 축제이다."
+  "overview": "‘2026 거제 K-푸드로드 삶겹로드’는 거제시가 거제시관광협의회, 문화체육관광부와 함께 추진하는 ‘거제 K-푸드로드 문화관광 활성화 사업’의 일환으로 개최되는 축제이다. 조선업 노동자들의 삶과 삼겹살에 얽힌 이야기를 바탕으로, 거제의 음식문화와 지역 상권을 연결하는 행사이다. 2026년 12월 23일부터 28일까지 6일간 개최되며, 행사 기간에는 차 없는 거리를 조성하여 다양한 먹거리와 문화·관광 체험 프로그램을 운영한다. 주요 프로그램으로는 3.6m 대형 화덕을 활용한 드럼통 삼겹살 한쌈 체험, 삼겹살 야장, 게릴라 버스킹, 보이는 라디오, 거리극, 외국인 K-BBQ 체험 등이 마련된다. 반짝이는 겨울 거리에서 삼겹살을 중심으로 먹거리와 공연, 다양한 체험을 함께 즐길 수 있는 지역 상권 활성화 축제이다."
  },
  "intro": {
   "contentid": "4179229",
@@ -38,7 +38,7 @@
   "sponsor1tel": "0507-1312-9577",
   "sponsor2": "",
   "sponsor2tel": "",
-  "eventenddate": "20261129",
+  "eventenddate": "20261228",
   "playtime": "15:00~20:00",
   "eventplace": "옥포 삼겹살 거리",
   "eventhomepage": "",
@@ -46,8 +46,8 @@
   "bookingplace": "",
   "placeinfo": "",
   "subevent": "",
-  "program": "1. 메인프로그램\n- 대형화로장터 퍼포먼스, 야장 테이블 취식, 거리조명·대형트리 점등식\n\n2. 부대프로그램\n- 보이는 라디오, 미니 버스킹\n\n3. 소비자 참여 프로그램\n- 삼겹쿠폰, 삼겹살 LAB(나만의 소스 만들기, 마구찍는 포토부스), 그 시절 돼지고기 쿠폰을 찾습니다 등",
-  "eventstartdate": "20261127",
+  "program": "1. 메인프로그램\n- 대형 화로장터 퍼포먼스, 드럼통 삼겹살 한쌈 체험, 삼겹살 야장, 거리조명 및 대형 트리\n\n2. 부대프로그램\n- 보이는 라디오, 게릴라 버스킹, 특별공연, 로맨틱 리듬 거리극 ‘불판군과 삼겹양’\n\n3. 소비자 참여 프로그램\n- 삼겹쿠폰, 삼겹살 LAB(나만의 소스·시즈닝 만들기, 삶겹네컷, 나만의 삶겹 클리커, 아트포스터 만들기 등), 외국인 K-BBQ 체험, 랜덤플레이 댄스 등",
+  "eventstartdate": "20261223",
   "usetimefestival": "무료",
   "discountinfofestival": "",
   "spendtimefestival": "",
@@ -58,11 +58,11 @@
  "images": [
   {
    "contentid": "4179229",
-   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
-   "imgname": "2026 거제 K-푸드로드 92데이 포스터.png",
-   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/75/4288675_image2_1.jpg",
+   "imgname": "2026 거제 K-푸드로드 92데이 - 삶겹로드 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/75/4288675_image2_1.jpg",
    "cpyrhtDivCd": "Type3",
-   "serialnum": "4179239_1"
+   "serialnum": "4288675_1"
   }
  ]
 }

@@ -1,0 +1,100 @@
+{
+ "modified": "20261222135449",
+ "fetchedAt": "2026-12-22T20:41:55",
+ "common": {
+  "contentid": "4001518",
+  "contenttypeid": "15",
+  "title": "무안겨울숭어축제",
+  "createdtime": "20260116161236",
+  "modifiedtime": "20261222135449",
+  "tel": "061-450-5473",
+  "telname": "무안군",
+  "homepage": "https://tour.muan.go.kr/tour/festival/mullet/intro",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/51/4288951_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/51/4288951_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "12",
+  "lDongSignguCd": "810",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010300",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "전남광주통합특별시 무안군 해제면 해제중앙로 13",
+  "addr2": "해제면 양간다리 수산시장 일원",
+  "zipcode": "58502",
+  "mapx": "126.2949236708",
+  "mapy": "35.1125544157",
+  "mlevel": "",
+  "overview": "2027 무안겨울숭어축제는 ‘숭어가 떴다! 무안이 들썩인다!’를 주제로 무안의 대표 겨울철 별미인 숭어와 지역 농수특산물을 한자리에서 즐길 수 있는 먹거리·체험 축제이다. 겨울숭어의 우수성과 맛을 널리 알리고, 지역주민과 어업인, 상인이 함께 참여하여 지역 상권에 활력을 불어넣는 주민참여형 축제이다. 축제 기간에는 숭어잡기 체험, 숭어요리 체험, 다양한 숭어요리 판매 및 지역예술인 공연 등 남녀노소 누구나 즐길 수 있는 프로그램이 운영될 예정이다. 무안겨울숭어축제는 지역의 농수특산물과 관광자원을 연계하여 지역경제 활성화를 도모하고, 무안의 대표 겨울 먹거리 축제로 발전해 나가는 축제이다."
+ },
+ "intro": {
+  "contentid": "4001518",
+  "contenttypeid": "15",
+  "sponsor1": "무안군",
+  "sponsor1tel": "061-450-5473",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20270124",
+  "playtime": "10:00~17:00",
+  "eventplace": "해제면 양간다리 수산시장 일원",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 메인프로그램\n- 은빛숭어를 잡아라, 숭어 요리 체험교실, 따끈따끈 구이찜터, 감성쉼터 힐링존 등\n2. 부대프로그램\n- 숭어요리 판매존, 농수산물판매, 따끈따끈 구이찜터\n3. 소비자 참여 프로그램\n- 은빛숭어를 잡아라, 숭어요리체험교실, 꼬마 강태공의 장난감 낚시터, 왁자지껄 플레이존 등 \n4. 기타 내용\n- 지역예술인공연",
+  "eventstartdate": "20270123",
+  "usetimefestival": "무료(일부 프로그램 유료)",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "4001518",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/54/4288954_image2_1.jpg",
+   "imgname": "2027 무안 겨울 숭어축제 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/54/4288954_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4288954_1"
+  },
+  {
+   "contentid": "4001518",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/49/4288949_image2_1.jpg",
+   "imgname": "2027 무안 겨울 숭어축제 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/49/4288949_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4288949_2"
+  },
+  {
+   "contentid": "4001518",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/52/4288952_image2_1.jpg",
+   "imgname": "2027 무안 겨울 숭어축제 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/52/4288952_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4288952_3"
+  },
+  {
+   "contentid": "4001518",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/53/4288953_image2_1.jpg",
+   "imgname": "2027 무안 겨울 숭어축제 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/53/4288953_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4288953_4"
+  },
+  {
+   "contentid": "4001518",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/50/4288950_image2_1.jpg",
+   "imgname": "2027 무안 겨울 숭어축제 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/50/4288950_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4288950_5"
+  }
+ ]
+}

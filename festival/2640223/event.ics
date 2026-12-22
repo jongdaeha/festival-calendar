@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2640223@gabolkka.com
+DTSTAMP:20261222T094027
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:「거제\, 크리스마스의 기적」메러디스 빅토리호 입항식 행사
+LOCATION:경상남도 거제시 장승포동 685-3
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2640223/
+URL:https://gabolkka.com/festival/2640223/
+END:VEVENT
+END:VCALENDAR

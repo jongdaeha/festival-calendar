@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4001518@gabolkka.com
+DTSTAMP:20261222T135449
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:무안겨울숭어축제
+LOCATION:전남광주통합특별시 무안군 해제면 해제중앙로 13
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4001518/
+URL:https://gabolkka.com/festival/4001518/
+END:VEVENT
+END:VCALENDAR

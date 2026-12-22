@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T12:51+09:00",
+ "updatedAt": "2026-12-23T05:35+09:00",
  "source": "tourapi",
- "count": 108,
+ "count": 106,
  "items": [
   {
    "id": "3481597",
@@ -510,28 +510,6 @@
    "lng": 127.14557
   },
   {
-   "id": "4127746",
-   "name": "2026 남산 야간 트래킹 「반짝반짝 남산밤길」",
-   "start": "2026-10-21",
-   "end": "2026-11-21",
-   "region": "서울",
-   "long": false,
-   "place": "서울특별시 중구 퇴계로34길 28 (필동2가)",
-   "theme": "light",
-   "tags": [
-    "light",
-    "sport"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/48/4127748_image2_1.jpg",
-   "tel": "02-6052-1002",
-   "modified": "20261016095844",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.55954,
-   "lng": 126.99474
-  },
-  {
    "id": "3370452",
    "name": "2026 수성국제비엔날레",
    "start": "2026-10-27",
@@ -637,27 +615,6 @@
    "lng": 129.13503
   },
   {
-   "id": "588175",
-   "name": "포항국제불빛축제",
-   "start": "2026-11-19",
-   "end": "2026-11-21",
-   "region": "경북",
-   "long": false,
-   "place": "경상북도 포항시 북구 해안로 48 (항구동)",
-   "theme": "light",
-   "tags": [
-    "light"
-   ],
-   "code": "EV010100",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/51/4130851_image2_1.jpg",
-   "tel": "054-289-7852~6",
-   "modified": "20261116141226",
-   "free": true,
-   "fee": "무료",
-   "lat": 36.05301,
-   "lng": 129.37759
-  },
-  {
    "id": "2854855",
    "name": "2026 대한민국 관광기념품 박람회",
    "start": "2026-11-20",
@@ -698,27 +655,6 @@
    "fee": "무료",
    "lat": 37.44761,
    "lng": 126.70003
-  },
-  {
-   "id": "4151221",
-   "name": "2026 제1회 강원 도시재생 집수리의 날",
-   "start": "2026-11-20",
-   "end": "2026-11-21",
-   "region": "강원",
-   "long": false,
-   "place": "강원특별자치도 원주시 남산로218번길 7 (학성동)",
-   "theme": "etc",
-   "tags": [
-    "etc"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/75/4163075_image2_1.png",
-   "tel": "033-250-2987",
-   "modified": "20261117165442",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.35484,
-   "lng": 127.94371
   },
   {
    "id": "4101384",
@@ -762,27 +698,6 @@
    "fee": "무료(일부 프로그램 유료)",
    "lat": 34.81114,
    "lng": 126.46281
-  },
-  {
-   "id": "3470738",
-   "name": "2026 런트립 남해! FALL & FUN",
-   "start": "2026-11-21",
-   "end": "2026-11-21",
-   "region": "경남",
-   "long": false,
-   "place": "경상남도 남해군 삼동면 독일로 182",
-   "theme": "sport",
-   "tags": [
-    "sport"
-   ],
-   "code": "EV030300",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/48/4136448_image2_1.png",
-   "tel": "051-740-4116",
-   "modified": "20261027092613",
-   "free": false,
-   "fee": "40,000원",
-   "lat": 34.80426,
-   "lng": 128.03127
   },
   {
    "id": "2410727",
@@ -870,27 +785,6 @@
    "lng": 127.11232
   },
   {
-   "id": "4151224",
-   "name": "역사랑께 배우랑께",
-   "start": "2026-11-21",
-   "end": "2026-11-21",
-   "region": "전북",
-   "long": false,
-   "place": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-   "theme": "tradition",
-   "tags": [
-    "tradition"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/25/4151225_image2_1.jpg",
-   "tel": "063-232-9938",
-   "modified": "20261111084803",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.8166,
-   "lng": 127.14589
-  },
-  {
    "id": "2853386",
    "name": "2026 단단단페스티벌",
    "start": "2026-11-26",
@@ -952,27 +846,6 @@
    "fee": "유료",
    "lat": 35.17096,
    "lng": 129.12704
-  },
-  {
-   "id": "4179229",
-   "name": "거제 K-푸드로드 92데이",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "region": "경남",
-   "long": false,
-   "place": "경상남도 거제시 옥포로6길 16 (옥포동)",
-   "theme": "food",
-   "tags": [
-    "food"
-   ],
-   "code": "EV010600",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
-   "tel": "0507-1312-9577",
-   "modified": "20261127135536",
-   "free": true,
-   "fee": "무료",
-   "lat": 34.89078,
-   "lng": 128.69533
   },
   {
    "id": "3578130",
@@ -1841,6 +1714,48 @@
    "lng": 126.98289
   },
   {
+   "id": "4179229",
+   "name": "거제 K-푸드로드 92데이 - 삶겹로드",
+   "start": "2026-12-23",
+   "end": "2026-12-28",
+   "region": "경남",
+   "long": false,
+   "place": "경상남도 거제시 옥포로6길 16 (옥포동)",
+   "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010600",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/75/4288675_image2_1.jpg",
+   "tel": "0507-1312-9577",
+   "modified": "20261222100330",
+   "free": true,
+   "fee": "무료",
+   "lat": 34.89078,
+   "lng": 128.69533
+  },
+  {
+   "id": "3482014",
+   "name": "제천빨간오뎅축제",
+   "start": "2026-12-23",
+   "end": "2027-01-30",
+   "region": "충북",
+   "long": false,
+   "place": "충북 제천시 명동 68-5번지",
+   "theme": "food",
+   "tags": [
+    "food"
+   ],
+   "code": "EV010300",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/36/4288036_image2_1.jpg",
+   "tel": "043-647-2121",
+   "modified": "20261222111552",
+   "free": true,
+   "fee": "무료(단, 먹거리 부스는 유료 운영)",
+   "lat": 37.13539,
+   "lng": 128.20802
+  },
+  {
    "id": "3067459",
    "name": "대천겨울바다사랑축제",
    "start": "2026-12-24",
@@ -1904,6 +1819,27 @@
    "fee": "유료",
    "lat": 38.07348,
    "lng": 127.41204
+  },
+  {
+   "id": "2640223",
+   "name": "「거제, 크리스마스의 기적」메러디스 빅토리호 입항식 행사",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "region": "경남",
+   "long": false,
+   "place": "경상남도 거제시 장승포동 685-3",
+   "theme": "xmas",
+   "tags": [
+    "xmas"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/25/4288625_image2_1.jpg",
+   "tel": "055-639-8193",
+   "modified": "20261222094027",
+   "free": true,
+   "fee": "무료",
+   "lat": 34.86697,
+   "lng": 128.72591
   },
   {
    "id": "141375",
@@ -2243,6 +2179,28 @@
    "fee": "무료",
    "lat": 36.17379,
    "lng": 127.77547
+  },
+  {
+   "id": "4001518",
+   "name": "무안겨울숭어축제",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "region": "전남",
+   "long": false,
+   "place": "전남광주통합특별시 무안군 해제면 해제중앙로 13",
+   "theme": "winter",
+   "tags": [
+    "winter",
+    "food"
+   ],
+   "code": "EV010300",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/51/4288951_image2_1.jpg",
+   "tel": "061-450-5473",
+   "modified": "20261222135449",
+   "free": true,
+   "fee": "무료(일부 프로그램 유료)",
+   "lat": 35.11255,
+   "lng": 126.29492
   },
   {
    "id": "3367405",
