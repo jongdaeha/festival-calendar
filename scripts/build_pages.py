@@ -487,6 +487,57 @@ def related(items: list[dict], f: dict, today: str, n: int = 4) -> list[dict]:
     return picked
 
 
+def summary_html(f: dict, items: list[dict], today: str, days: int, station: str, wx_rows: list, region_path: str) -> str:
+    """관광공사 원문과 겹치지 않는 '한눈에 보기' — 남은 날짜, 이번 주말 여부·날씨, 무료, 가까운 역, 근처 같은 기간 축제."""
+    import build_site  # 순환 import 를 피하려고 여기서 (main 에서 이미 불러 둠)
+    md = build_site.md
+    t, s0, e0 = date.fromisoformat(today), date.fromisoformat(f["start"]), date.fromisoformat(f["end"])
+    li = []
+    if s0 <= t <= e0:
+        left = (e0 - t).days
+        li.append("지금 열리고 있어요. " + ("<b>오늘이 마지막 날</b>이에요." if left == 0 else f"{md(f['end'])}까지, <b>{left}일 남았어요</b>."))
+    elif t < s0:
+        n = (s0 - t).days
+        li.append(f"{md(f['start'])} 하루만 열려요 ({n}일 뒤)." if days == 1 else f"{md(f['start'])}에 시작해요 ({n}일 뒤). {days}일 동안 열려요.")
+    sat, sun = build_site.weekend_of(today)
+    if f["start"] <= sun.isoformat() and f["end"] >= sat.isoformat():
+        txt = f"<b>이번 주말({sat.month}.{sat.day}~{sun.month}.{sun.day})에도 열려요.</b>"
+        wk = [(d, w) for d, w in wx_rows if d in (sat.isoformat(), sun.isoformat()) and isinstance(w.get("min"), (int, float))]
+        if wk:
+            txt += " 날씨: " + " · ".join(f"{wx_day(d)} {w['min']}~{w['max']}° {e(w.get('sky', ''))}" for d, w in wk)
+        li.append(txt)
+        n_reg = sum(1 for x in items if x["region"] == f["region"] and not x.get("long")
+                    and x["start"] <= sun.isoformat() and x["end"] >= sat.isoformat())
+        if n_reg > 1 and region_path in HUBS:
+            li.append(f'이번 주말 {e(f["region"])}에서 열리는 축제는 모두 {n_reg}곳이에요. <a href="{region_path}">{e(f["region"])} 축제 모아보기 →</a>')
+    if f.get("free") is True:
+        li.append("입장은 <b>무료</b>예요.")
+    if station:
+        li.append(f"지하철로 가기 좋아요: {e(station)}.")
+    try:
+        lat, lng = float(f.get("lat")), float(f.get("lng"))
+        k = math.cos(math.radians(lat))
+        near = []
+        for x in items:
+            if x["id"] == f["id"] or x.get("long") or not (x["start"] <= f["end"] and x["end"] >= max(f["start"], today)):
+                continue
+            try:
+                dk = math.hypot((float(x["lat"]) - lat) * 111, (float(x["lng"]) - lng) * 111 * k)
+            except (TypeError, ValueError, KeyError):
+                continue
+            if dk <= 15:
+                near.append((dk, x))
+        near.sort(key=lambda t_: t_[0])
+        if near:
+            links = ", ".join(f'<a href="/festival/{e(x["id"])}/">{e(x["name"])}</a>(약 {max(1, round(dk))}km)' for dk, x in near[:2])
+            li.append(f"같은 기간 근처에서는 {links}도 열려요. 하루에 묶어서 가 보세요.")
+    except (TypeError, ValueError):
+        pass
+    if not li:
+        return ""
+    return '<aside class="sum"><b>한눈에 보기</b><ul>' + "".join(f"<li>{x}</li>" for x in li) + "</ul></aside>"
+
+
 def base_name(name: str) -> str:
     """'제9회 전주가족영화제 2026' → '전주가족영화제' (회차·연도·괄호·띄어쓰기를 빼고 비교)"""
     return re.sub(r"제?\s*\d+\s*회|\d{4}\s*년?|\([^)]*\)|\s", "", name)
@@ -584,8 +635,9 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
         {"@type": "ListItem", "position": 2, "name": f"{f['region']} 축제", "item": f"{SITE}{region_path if region_path in HUBS else '/'}"},
         {"@type": "ListItem", "position": 3, "name": name, "item": url}]}
 
+    station = near_station(lat, lng)
     info = [("기간", f"{period} · {days}일간"), ("운영 시간", hours), ("장소", place),
-            ("주소", addr), ("가까운 역", near_station(lat, lng)), ("요금", "무료" if f.get("free") is True else fee),
+            ("주소", addr), ("가까운 역", station), ("요금", "무료" if f.get("free") is True else fee),
             ("주최", host), ("문의", tel)]
     info_html = "".join(f"<div><dt>{k}</dt><dd>{e(v)}</dd></div>" for k, v in info if v)
     if home:
@@ -649,6 +701,7 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
                    + "".join(f'<span><em>{wx_day(d)}</em>{e(wx_text(w))}</span>' for d, w in wx_rows)
                    + '<small>기상청 예보 · 매일 새벽 갱신. 지역 대표 지점 기준이라 축제 장소와 다를 수 있어요.</small></div>')
     gear = "" if ended else gear_html(f, today, wx_rows)
+    summary = "" if ended else summary_html(f, items, today, days, station, wx_rows, region_path)
     stay_html = ""
     stay = None if ended else stay_for(addr)
     if stay:
@@ -673,6 +726,7 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}">
 <link rel="canonical" href="{url}">
+{'<meta name="robots" content="noindex,follow">' if ended else ""}
 <meta property="og:type" content="article">
 <meta property="og:title" content="{e(name)} {year} | 가볼까">
 <meta property="og:description" content="{e(description)}">
@@ -744,6 +798,8 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 {GEAR_CSS}
 .wx{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;display:flex;flex-direction:column;gap:2px;font-size:14px}}
 .wx b{{font-size:14px;margin-bottom:2px}} .wx em{{font-style:normal;color:var(--muted);display:inline-block;width:52px}} .wx small{{color:var(--muted);font-size:11px;margin-top:4px}}
+.sum{{background:var(--surface-2);border-radius:12px;padding:12px 16px;margin:14px 0 0}} .sum>b{{display:block;font-size:14px;margin-bottom:4px}}
+.sum ul{{margin:0;padding-left:18px;font-size:14px;line-height:1.6}} .sum li{{margin:2px 0}} .sum a{{color:var(--lantern);font-weight:700;text-decoration:none}}
 .ended{{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:12px 16px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px;font-size:14px}}
 .review{{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--lantern);border-radius:12px;padding:14px 16px;margin:18px 0;display:flex;flex-direction:column;gap:8px}}
 .review h2{{margin:0;font-size:16px}} .review .tip{{margin:0;font-size:15px;line-height:1.5}} .review a{{font-weight:700;color:var(--lantern);text-decoration:none;font-size:14px}}
@@ -770,6 +826,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
     <h1>{e(name)}</h1>
     {ended_html}
     <div class="chips"><span class="chip dd" id="dday">{"종료" if ended else ""}</span><span class="chip th">{e(th_name)}</span><span class="chip">{e(f['region'])}</span>{'<span class="chip">무료</span>' if f.get('free') is True else ''}</div>
+    {summary}
     {share_html}
     <dl class="info">{info_html}</dl>
     {wx_html}
@@ -875,7 +932,8 @@ def main() -> None:
             if page_dir.is_dir() and page_dir.name not in keep:
                 shutil.rmtree(page_dir)
                 removed += 1
-        write_sitemap(items + archived, today, build_site.build(items, today, og))
+        # 끝난 축제 페이지는 남겨 두되(링크 깨짐 방지) 검색에서는 빼고(noindex) 사이트맵에도 넣지 않는다
+        write_sitemap([f for f in items if f["end"] >= today], today, build_site.build(items, today, og))
         print(f"  끝나서 목록에서 빠진 축제 페이지 {len(archived)}개 유지, 보관 기간 지난 페이지 {removed}개 삭제, sitemap.xml 갱신")
     og.finish(prune_prefix=None if args.only else "festival/")
     print(f"  공유 이미지 새로 그림 {og.drawn}장")
