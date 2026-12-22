@@ -174,6 +174,7 @@ REGION_SLUG = {  # build_site.py 의 지역 페이지 주소와 같게
     "울산": "ulsan", "세종": "sejong", "경기": "gyeonggi", "강원": "gangwon", "충북": "chungbuk", "충남": "chungnam",
     "전북": "jeonbuk", "전남": "jeonnam", "경북": "gyeongbuk", "경남": "gyeongnam", "제주": "jeju",
 }
+POSTER_WORDS = ("포스터", "홍보물", "리플렛", "안내문", "웹자보", "포스타")
 COMMERCIAL_OK = {"Type1", "Type3"}  # 공공누리 1·3유형만 광고가 붙은 사이트에 사용 가능
 DOW = "월화수목금토일"
 REVIEWS: dict[str, list[dict]] = {}  # 축제 id → 이 축제를 다룬 블로그 글 (main 에서 채움)
@@ -528,10 +529,14 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
     sub = clean(it.get("subevent"))
     def usable(p: dict) -> bool:
         name_ = p.get("imgname") or ""
-        old_poster = "포스터" in name_ and year not in name_  # 지난해 날짜가 적힌 포스터는 헷갈리니 뺀다
-        return p.get("cpyrhtDivCd") in COMMERCIAL_OK and not old_poster
-    photos = [p for p in d.get("images", []) if usable(p)][:8]
-    cover = f["image"] if c.get("cpyrhtDivCd", "Type3") in COMMERCIAL_OK else ""
+        # 포스터·홍보물은 저작권이 따로 있을 수 있어 쓰지 않는다
+        return p.get("cpyrhtDivCd") in COMMERCIAL_OK and p.get("originimgurl") and not any(w in name_ for w in POSTER_WORDS)
+    photos = [p for p in d.get("images", []) if usable(p)][:9]
+    # 대표 이미지(firstimage)는 포스터인 경우가 많아 쓰지 않고, 쓸 수 있는 첫 사진을 맨 위에 둔다
+    cover = photos[0]["originimgurl"].replace("http://", "https://") if photos else ""
+    cover_kind = photos[0].get("cpyrhtDivCd") if photos else ""
+    cover_title = re.sub(r"\.(jpe?g|png)$", "", photos[0].get("imgname") or name, flags=re.I) if photos else ""
+    photos = photos[1:]
     days = (date.fromisoformat(f["end"]) - date.fromisoformat(f["start"])).days + 1
     period = f"{kdate(f['start'])} ~ {kdate(f['end'])}" if f["start"] != f["end"] else kdate(f["start"])
     short_place = " ".join(addr.split()[:2]) if addr else f["region"]
@@ -553,7 +558,7 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
     }
     if lat and lng:
         event_ld["location"]["geo"] = {"@type": "GeoCoordinates", "latitude": float(lat), "longitude": float(lng)}
-    imgs_ld = [cover] + [p["originimgurl"] for p in photos[:3]]
+    imgs_ld = [cover] + [p["originimgurl"] for p in photos[:2]]
     if any(imgs_ld):
         event_ld["image"] = [u.replace("http://", "https://") for u in imgs_ld if u]
     if host:
@@ -590,7 +595,7 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
     if photos:
         gallery = "<section><h2>사진</h2><div class=\"gal\">" + "".join(
             f'<figure><img src="{e(p["originimgurl"].replace("http://", "https://"))}" alt="{e(p.get("imgname") or name)}" loading="lazy" width="400" height="300"></figure>'
-            for p in photos) + "</div><p class=\"src\">사진 출처: 한국관광공사 (공공누리 제" + ("1" if photos[0].get("cpyrhtDivCd") == "Type1" else "3") + "유형)</p></section>"
+            for p in photos) + "</div><p class=\"src\">사진 출처: 한국관광공사 (공공누리 제" + ("1" if photos[0].get("cpyrhtDivCd") == "Type1" else "3") + "유형) · 원본을 자르지 않고 실었어요</p></section>"
 
     rel = related(items, f, today)
     rel_html = ""
@@ -599,10 +604,12 @@ def render(f: dict, d: dict, items: list[dict], today: str, og: str = "") -> str
             f'<a href="/festival/{e(x["id"])}/"><b>{e(x["name"])}</b><span>{e(x["region"])} · {x["start"][5:].replace("-", ".")}~{x["end"][5:].replace("-", ".")}</span></a>'
             for x in rel) + "</div></section>"
 
-    hero_bg = f"url('{e(cover)}'), linear-gradient(135deg,{g1},{g2})" if cover else f"linear-gradient(135deg,{g1},{g2})"
+    hero_bg = f"linear-gradient(135deg,{g1},{g2})"
     og_img = f"{SITE}{og}" if og else cover
-    kogl = "1" if c.get("cpyrhtDivCd") == "Type1" else "3"
-    hero_credit = f'<span class="credit">사진: 한국관광공사 (공공누리 제{kogl}유형)</span>' if cover else ""
+    kogl = "1" if cover_kind == "Type1" else "3"
+    hero_html = (f'<div class="hero ph"><img src="{e(cover)}" alt="{e(cover_title)}" fetchpriority="high"></div>'
+                 f'<p class="wrap hcredit">사진: 한국관광공사 「{e(cover_title)}」 · 공공누리 제{kogl}유형 · 원본 그대로</p>'
+                 if cover else f'<div class="hero" role="img" aria-label="{e(name)}"></div>')
     og_meta = ""
     if og_img:
         og_meta = (f'<meta property="og:image" content="{e(og_img)}">'
@@ -678,9 +685,11 @@ a{{color:inherit}} img{{max-width:100%}}
 .logo{{font-family:var(--f-display);font-size:20px;text-decoration:none}} .logo b{{color:var(--lantern);font-weight:400}}
 .top .sp{{flex:1}} .top a.back{{font-size:13px;opacity:.85;text-decoration:none}}
 .hero{{height:clamp(220px,42vw,380px);background:{hero_bg};background-size:cover;background-position:center;position:relative}}
-.hero .credit{{position:absolute;top:10px;right:max(12px,env(safe-area-inset-right,0px));z-index:1;font-size:11px;line-height:1.4;color:#fff;
-  background:rgba(0,0,0,.45);border-radius:6px;padding:2px 8px}}
-.hero::after{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.55))}}
+.hero:not(.ph)::after{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.35))}}
+.hero.ph{{display:flex;align-items:center;justify-content:center}}
+.hero.ph img{{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}}
+.hcredit{{font-size:11px;color:var(--muted);margin:6px auto 0;text-align:right}}
+.hcredit+main .head{{margin-top:10px}}
 .head{{margin-top:-64px;position:relative;z-index:1;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px}}
 .crumbs{{font-size:12px;color:var(--muted);margin:0 0 6px}} .crumbs a{{text-decoration:none}}
 h1{{font-family:var(--f-display);font-weight:400;font-size:clamp(26px,5vw,38px);line-height:1.2;margin:0;text-wrap:balance}}
@@ -714,7 +723,8 @@ h3.psub{{margin:6px 0 -4px;font-size:15px}}
 .gal{{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}}
 @media (max-width:600px){{.gal{{grid-template-columns:1fr 1fr}}}}
 .gal figure{{margin:0;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--surface-2);max-width:100%}}
-.gal img{{width:100%;height:100%;object-fit:cover;display:block}}
+.gal figure{{display:flex;align-items:center;justify-content:center}}
+.gal img{{width:100%;height:100%;object-fit:contain;display:block}}
 .src{{font-size:11px;color:var(--muted);margin-top:8px}}
 .rel{{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}}
 .rel a{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;gap:2px}}
@@ -744,7 +754,7 @@ footer{{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 40px
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="/">가볼<b>까</b></a><span class="sp"></span><a class="back" href="/">← 축제 캘린더</a></div></header>
-<div class="hero" role="img" aria-label="{e(name)} 대표 사진">{hero_credit}</div>
+{hero_html}
 <main class="wrap">
   <div class="head">
     <p class="crumbs"><a href="/">가볼까</a> › {hub_link(region_path, f"{f['region']} 축제")} › {hub_link(f"/theme/{f['theme']}/", th_name)}</p>

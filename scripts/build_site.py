@@ -83,7 +83,9 @@ h2{font-size:20px;margin:36px 0 12px} h3{font-size:16px;margin:24px 0 8px}
 .flist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .fcard{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px;text-decoration:none;min-width:0}
 .fcard:hover{border-color:var(--lantern)}
-.fcard .th{width:72px;height:72px;flex:none;border-radius:10px;background:var(--surface-2) center/cover no-repeat}
+.fcard .th{width:72px;height:72px;flex:none;border-radius:10px;background:var(--surface-2);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.fcard .th img{width:100%;height:100%;object-fit:contain;display:block}
+.phsrc{font-size:11px;color:var(--muted);margin:6px 2px 0}
 .fcard .tx{min-width:0;display:flex;flex-direction:column;gap:2px}
 .fcard b{font-size:15px;line-height:1.35;overflow-wrap:anywhere}
 .fcard span{font-size:12px;color:var(--muted)}
@@ -303,14 +305,11 @@ def md(iso: str) -> str:
 
 
 def thumb(f: dict) -> str:
-    """상세 저장본의 저작권 유형이 상업 이용 가능일 때만 썸네일을 쓴다."""
-    p = bp.DETAIL_DIR / f"{f['id']}.json"
-    if not p.exists():
+    """목록 카드용 작은 사진. 추천 카드와 같은 기준(공공누리 1·3유형, 포스터 제외, 대표 이미지 안 씀)."""
+    im = photo_item(f)
+    if not im:
         return ""
-    c = json.loads(p.read_text(encoding="utf-8")).get("common", {})
-    if c.get("cpyrhtDivCd") not in bp.COMMERCIAL_OK:
-        return ""
-    return (c.get("firstimage2") or c.get("firstimage") or "").replace("http://", "https://")
+    return (im.get("smallimageurl") or im.get("originimgurl") or "").replace("http://", "https://")
 
 
 def fest_card(f: dict, today: str) -> str:
@@ -319,13 +318,15 @@ def fest_card(f: dict, today: str) -> str:
     place = " ".join((f.get("place") or "").split()[:2]) or f["region"]
     tags = ('<i class="tag on">진행 중</i>' if on else "") + ('<i class="tag free">무료</i>' if f.get("free") is True else "")
     img = thumb(f)
-    th = f'<span class="th" style="background-image:url(\'{e(img)}\')"></span>' if img else '<span class="th"></span>'
+    th = f'<span class="th"><img src="{e(img)}" alt="" loading="lazy"></span>' if img else '<span class="th"></span>'
     return (f'<a class="fcard" href="/festival/{e(f["id"])}/">{th}<span class="tx"><b>{e(f["name"])}</b>'
             f'<span>{period}</span><span>{tags}{e(place)}</span></span></a>')
 
 
 def fest_list(fs: list[dict], today: str) -> str:
-    return '<div class="flist">' + "".join(fest_card(f, today) for f in fs) + "</div>"
+    cards = "".join(fest_card(f, today) for f in fs)
+    src = '<p class="phsrc">사진 출처: 한국관광공사 (공공누리) · 원본을 자르지 않고 실었어요</p>' if "<img " in cards else ""
+    return '<div class="flist">' + cards + "</div>" + src
 
 
 def top_counts(values: list[str], n: int = 3, label=lambda x: x) -> str:
@@ -773,22 +774,30 @@ def write_thumbs(items: list[dict]) -> int:
     return len(out)
 
 
-def pick_photo(f: dict) -> tuple[str, str, str]:
-    """(사진 주소, 사진 제목, 공공누리 유형) — 쓸 수 있는 사진이 없으면 빈 값."""
+POSTER_WORDS = bp.POSTER_WORDS
+
+
+def photo_item(f: dict) -> dict:
+    """상세 사진 목록에서 쓸 수 있는 첫 사진(공공누리 1·3유형, 포스터류 제외). 없으면 빈 dict."""
     p = bp.DETAIL_DIR / f"{f['id']}.json"
     if not p.exists():
-        return "", "", ""
+        return {}
     d = json.loads(p.read_text(encoding="utf-8"))
-    def ok(im: dict) -> bool:
-        n = im.get("imgname") or ""
-        return im.get("cpyrhtDivCd") in bp.COMMERCIAL_OK and not any(w in n for w in ("포스터", "홍보물", "리플렛", "안내문", "웹자보", "포스타"))
     # 대표 이미지(firstimage)는 포스터인 경우가 많아 쓰지 않고, 상세 사진 목록에서만 고른다
-    imgs = d.get("images", [])
-    for im in imgs:
-        if ok(im) and im.get("originimgurl"):
-            title = re.sub(r"\.(jpe?g|png)$", "", im.get("imgname") or f["name"], flags=re.I)
-            return im["originimgurl"].replace("http://", "https://"), title, im["cpyrhtDivCd"]
-    return "", "", ""
+    for im in d.get("images", []):
+        n = im.get("imgname") or ""
+        if im.get("cpyrhtDivCd") in bp.COMMERCIAL_OK and im.get("originimgurl") and not any(w in n for w in POSTER_WORDS):
+            return im
+    return {}
+
+
+def pick_photo(f: dict) -> tuple[str, str, str]:
+    """(사진 주소, 사진 제목, 공공누리 유형) — 쓸 수 있는 사진이 없으면 빈 값."""
+    im = photo_item(f)
+    if not im:
+        return "", "", ""
+    title = re.sub(r"\.(jpe?g|png)$", "", im.get("imgname") or f["name"], flags=re.I)
+    return im["originimgurl"].replace("http://", "https://"), title, im["cpyrhtDivCd"]
 
 
 def weekend_picks(items: list[dict], today: str) -> str:
