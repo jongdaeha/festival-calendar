@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-23T05:35+09:00",
+ "updatedAt": "2026-12-24T05:30+09:00",
  "source": "tourapi",
- "count": 106,
+ "count": 100,
  "items": [
   {
    "id": "3481597",
@@ -468,27 +468,6 @@
    "lng": 126.74475
   },
   {
-   "id": "4124907",
-   "name": "2026 쉬엄쉬엄모닝",
-   "start": "2026-10-18",
-   "end": "2026-11-22",
-   "region": "서울",
-   "long": false,
-   "place": "서울특별시 강동구 선사로 83-19 (천호동)",
-   "theme": "etc",
-   "tags": [
-    "etc"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/63/4147163_image2_1.jpg",
-   "tel": "1644-6155",
-   "modified": "20261106091317",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.54525,
-   "lng": 127.11798
-  },
-  {
    "id": "3468240",
    "name": "전라관찰사의 탄생",
    "start": "2026-10-18",
@@ -508,27 +487,6 @@
    "fee": "무료",
    "lat": 35.81574,
    "lng": 127.14557
-  },
-  {
-   "id": "3370452",
-   "name": "2026 수성국제비엔날레",
-   "start": "2026-10-27",
-   "end": "2026-11-22",
-   "region": "대구",
-   "long": false,
-   "place": "대구광역시 수성구 무학로 112 (두산동)",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit"
-   ],
-   "code": "EV030100",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/75/4116875_image2_1.jpg",
-   "tel": "053-668-1541",
-   "modified": "20261015164834",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.82937,
-   "lng": 128.62059
   },
   {
    "id": "2789700",
@@ -594,69 +552,6 @@
    "lng": 127.00372
   },
   {
-   "id": "3360113",
-   "name": "게임문화축제",
-   "start": "2026-11-19",
-   "end": "2026-11-22",
-   "region": "부산",
-   "long": false,
-   "place": "부산광역시 해운대구 APEC로 30 (우동)",
-   "theme": "etc",
-   "tags": [
-    "etc"
-   ],
-   "code": "EV010600",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/26/4135926_image2_1.png",
-   "tel": "02-546-7378",
-   "modified": "20261026145330",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.16578,
-   "lng": 129.13503
-  },
-  {
-   "id": "2854855",
-   "name": "2026 대한민국 관광기념품 박람회",
-   "start": "2026-11-20",
-   "end": "2026-11-22",
-   "region": "서울",
-   "long": false,
-   "place": "서울특별시 중구 을지로 281 (을지로7가)",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit"
-   ],
-   "code": "EV030200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/49/4135249_image2_1.jpg",
-   "tel": "010-3489-3637",
-   "modified": "20261109130039",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.56605,
-   "lng": 127.00955
-  },
-  {
-   "id": "1129018",
-   "name": "2026 인천국제디자인페어(INDEF)",
-   "start": "2026-11-20",
-   "end": "2026-11-22",
-   "region": "인천",
-   "long": false,
-   "place": "인천광역시 남동구 예술로 149 (구월동)",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit"
-   ],
-   "code": "EV030200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/00/4118300_image2_1.jpg",
-   "tel": "070-4895-0879",
-   "modified": "20261007093756",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.44761,
-   "lng": 126.70003
-  },
-  {
    "id": "4101384",
    "name": "20세기 사진 거장전 - 빛, 시간을 멈추다",
    "start": "2026-11-20",
@@ -677,112 +572,6 @@
    "fee": "성인 12,000원 · 어린이/청소년/경로/특별할인 9,000원 · 유아 무료※ 문화가 있는날 50% 할인",
    "lat": 37.56785,
    "lng": 126.9759
-  },
-  {
-   "id": "3301415",
-   "name": "무안 YD 페스티벌",
-   "start": "2026-11-20",
-   "end": "2026-11-22",
-   "region": "전남",
-   "long": false,
-   "place": "전남광주통합특별시 무안군 삼향읍 대죽서로16번길 16",
-   "theme": "etc",
-   "tags": [
-    "etc"
-   ],
-   "code": "EV010600",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/08/4131308_image2_1.JPG",
-   "tel": "061-450-5474",
-   "modified": "20261127133443",
-   "free": true,
-   "fee": "무료(일부 프로그램 유료)",
-   "lat": 34.81114,
-   "lng": 126.46281
-  },
-  {
-   "id": "2410727",
-   "name": "2026 보드게임페스타(시즌2)",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "region": "서울",
-   "long": false,
-   "place": "서울특별시 강남구 남부순환로 3104 (대치동)",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit"
-   ],
-   "code": "EV030200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/27/4118327_image2_1.png",
-   "tel": "070-8611-9803",
-   "modified": "20261007095207",
-   "free": false,
-   "fee": "5,000원 (사전 예매 4,500원)",
-   "lat": 37.49604,
-   "lng": 127.07075
-  },
-  {
-   "id": "4163259",
-   "name": "2026 전남 콘텐츠 페어 수도권 특별 체험전 〈10개의 이야기, 하나의 만남〉",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "region": "서울",
-   "long": false,
-   "place": "서울특별시 종로구 인사동9길 26 (견지동)",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/60/4163260_image2_1.jpg",
-   "tel": "02-6429-3818",
-   "modified": "20261117174724",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.57347,
-   "lng": 126.98362
-  },
-  {
-   "id": "3368470",
-   "name": "경기미 디저트 페스타",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "region": "경기",
-   "long": false,
-   "place": "경기도 수원시 권선구 세화로134번길 37 (서둔동)",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit",
-    "food"
-   ],
-   "code": "EV030200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/09/4106209_image2_1.jpg",
-   "tel": "031-774-3312",
-   "modified": "20260831163507",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.26681,
-   "lng": 126.99718
-  },
-  {
-   "id": "3395188",
-   "name": "순창 KOREA 떡볶이 페스타",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "region": "전북",
-   "long": false,
-   "place": "전북특별자치도 순창군 순창읍 장류로 55",
-   "theme": "food",
-   "tags": [
-    "food"
-   ],
-   "code": "EV010600",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/39/3515039_image2_1.jpg",
-   "tel": "063-653-1827",
-   "modified": "20261123170634",
-   "free": true,
-   "fee": "입장료 무료 (일부 프로그램 유료)",
-   "lat": 35.36876,
-   "lng": 127.11232
   },
   {
    "id": "2853386",
@@ -1749,7 +1538,7 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/36/4288036_image2_1.jpg",
    "tel": "043-647-2121",
-   "modified": "20261222111552",
+   "modified": "20261223144251",
    "free": true,
    "fee": "무료(단, 먹거리 부스는 유료 운영)",
    "lat": 37.13539,
@@ -2003,11 +1792,33 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
    "tel": "02-450-7596",
-   "modified": "20261210110140",
+   "modified": "20261223143904",
    "free": true,
    "fee": "무료",
    "lat": 37.5519,
    "lng": 127.10125
+  },
+  {
+   "id": "3444186",
+   "name": "스마일 완도 희망 해맞이 행사",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "region": "전남",
+   "long": false,
+   "place": "전남광주통합특별시 완도군 신지면 명사십리길 85-207",
+   "theme": "light",
+   "tags": [
+    "light",
+    "nature"
+   ],
+   "code": "EV010500",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/37/4289537_image2_1.jpeg",
+   "tel": "061-550-5433",
+   "modified": "20261223175658",
+   "free": true,
+   "fee": "무료",
+   "lat": 34.32794,
+   "lng": 126.8154
   },
   {
    "id": "3075387",
@@ -2051,6 +1862,27 @@
    "fee": "유료",
    "lat": 37.63318,
    "lng": 128.55699
+  },
+  {
+   "id": "1769697",
+   "name": "홍천강 꽁꽁축제",
+   "start": "2027-01-08",
+   "end": "2027-01-24",
+   "region": "강원",
+   "long": false,
+   "place": "강원특별자치도 홍천군 홍천읍 갈마곡리",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/55/4289155_image2_1.jpg",
+   "tel": "033-439-5800",
+   "modified": "20261223141535",
+   "free": null,
+   "fee": "유료",
+   "lat": 37.68814,
+   "lng": 127.88673
   },
   {
    "id": "507599",
@@ -2201,6 +2033,48 @@
    "fee": "무료(일부 프로그램 유료)",
    "lat": 35.11255,
    "lng": 126.29492
+  },
+  {
+   "id": "391883",
+   "name": "대관령눈꽃축제",
+   "start": "2027-01-29",
+   "end": "2027-02-09",
+   "region": "강원",
+   "long": false,
+   "place": "강원특별자치도 평창군 대관령로 135-9",
+   "theme": "winter",
+   "tags": [
+    "winter"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/74/4289074_image2_1.jpg",
+   "tel": "033-335-3995",
+   "modified": "20261223095427",
+   "free": null,
+   "fee": "유료",
+   "lat": 37.67255,
+   "lng": 128.71102
+  },
+  {
+   "id": "2667017",
+   "name": "고령 대가야축제",
+   "start": "2027-04-23",
+   "end": "2027-04-25",
+   "region": "경북",
+   "long": false,
+   "place": "경상북도 고령군 대가야로 1216 대가야역사테마관광지",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010100",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/17/4057817_image2_1.jpg",
+   "tel": "054-955-0808",
+   "modified": "20261223094105",
+   "free": true,
+   "fee": "무료(일부 체험 프로그램 유료)",
+   "lat": 35.72121,
+   "lng": 128.25994
   },
   {
    "id": "3367405",

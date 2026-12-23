@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-1769697@gabolkka.com
+DTSTAMP:20261223T141535
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270125
+SUMMARY:홍천강 꽁꽁축제
+LOCATION:강원특별자치도 홍천군 홍천읍 갈마곡리
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/1769697/
+URL:https://gabolkka.com/festival/1769697/
+END:VEVENT
+END:VCALENDAR

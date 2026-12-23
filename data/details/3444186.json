@@ -1,0 +1,108 @@
+{
+ "modified": "20261223175658",
+ "fetchedAt": "2026-12-23T20:35:52",
+ "common": {
+  "contentid": "3444186",
+  "contenttypeid": "15",
+  "title": "스마일 완도 희망 해맞이 행사",
+  "createdtime": "20241213105009",
+  "modifiedtime": "20261223175658",
+  "tel": "061-550-5433",
+  "telname": "완도군",
+  "homepage": "https://www.wando.go.kr/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/37/4289537_image2_1.jpeg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/37/4289537_image3_1.jpeg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "12",
+  "lDongSignguCd": "850",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010500",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "전남광주통합특별시 완도군 신지면 명사십리길 85-207",
+  "addr2": "완토리니",
+  "zipcode": "59146",
+  "mapx": "126.8154014375",
+  "mapy": "34.3279370883",
+  "mlevel": "6",
+  "overview": "2027년 정미년(丁未年), 붉은 양의 해를 맞이하여 새해 첫 일출을 바라보며 군민과 완도를 찾아주신 관광객 모두가 희망과 행복으로 가득한 한 해를 시작할 수 있도록 기원하는 자리로 마련하는 행사이다. 새해의 밝고 힘찬 기운을 함께 나누고, 서로의 건강과 안녕을 기원하며, 지역사회에 희망과 화합의 메시지를 전하는 데 목적이 있다. 아울러 완도의 아름다운 자연경관과 청정한 바다를 배경으로 새해 첫 해돋이의 감동을 선사하고, 군민과 관광객이 함께 어우러지는 소통과 화합의 장을 조성하고자 한다. 이를 통해 완도를 찾는 방문객에게 특별한 새해 추억을 제공하고, 지역의 관광자원과 매력을 널리 알리는 계기를 마련하기 위해 「2027 스마일 완도 희망 해맞이 행사」를 추진하고자 한다."
+ },
+ "intro": {
+  "contentid": "3444186",
+  "contenttypeid": "15",
+  "sponsor1": "완도군",
+  "sponsor1tel": "061-550-5433",
+  "sponsor2": "",
+  "sponsor2tel": "",
+  "eventenddate": "20270101",
+  "playtime": "06:00~09:00",
+  "eventplace": "완토리니",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "1. 신년 행사\n- 새해 풍물 길놀이, 새해 희망 콘서트, 희망 신년 타고 \n2. 해맞이 행사\n- 2027 해맞이 카운트 다운, 일출 감상 퍼포먼스\n3. 부대 행사\n- 새해 소망 이벤트, 특산품 판매, 차 나눔, 핫팩 나눔 등",
+  "eventstartdate": "20270101",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "3444186",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/35/4289535_image2_1.jpg",
+   "imgname": "2027 스마일 완도 희망 해맞이 행사 포스터.jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/35/4289535_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4289535_1"
+  },
+  {
+   "contentid": "3444186",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/39/4289539_image2_1.jpg",
+   "imgname": "2027 스마일 완도 희망 해맞이 행사 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/39/4289539_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4289539_1"
+  },
+  {
+   "contentid": "3444186",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/38/4289538_image2_1.jpeg",
+   "imgname": "2027 스마일 완도 희망 해맞이 행사 (3).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/38/4289538_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4289538_2"
+  },
+  {
+   "contentid": "3444186",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/34/4289534_image2_1.jpg",
+   "imgname": "2027 스마일 완도 희망 해맞이 행사 (6).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/34/4289534_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4289534_3"
+  },
+  {
+   "contentid": "3444186",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/40/4289540_image2_1.jpg",
+   "imgname": "2027 스마일 완도 희망 해맞이 행사 (5).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/40/4289540_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4289540_4"
+  },
+  {
+   "contentid": "3444186",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/36/4289536_image2_1.jpeg",
+   "imgname": "2027 스마일 완도 희망 해맞이 행사 (1).jpeg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/36/4289536_image2_1.jpeg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4289536_5"
+  }
+ ]
+}

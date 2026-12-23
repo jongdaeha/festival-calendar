@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-3444186@gabolkka.com
+DTSTAMP:20261223T175658
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:스마일 완도 희망 해맞이 행사
+LOCATION:전남광주통합특별시 완도군 신지면 명사십리길 85-207
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/3444186/
+URL:https://gabolkka.com/festival/3444186/
+END:VEVENT
+END:VCALENDAR

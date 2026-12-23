@@ -1,0 +1,140 @@
+{
+ "modified": "20261223094105",
+ "fetchedAt": "2026-12-23T20:36:13",
+ "common": {
+  "contentid": "2667017",
+  "contenttypeid": "15",
+  "title": "고령 대가야축제",
+  "createdtime": "20200813012345",
+  "modifiedtime": "20261223094105",
+  "tel": "054-955-0808",
+  "telname": "고령군청",
+  "homepage": "https://www.festdgy.com/",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/17/4057817_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/17/4057817_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "47",
+  "lDongSignguCd": "830",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV01",
+  "lclsSystm3": "EV010100",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "경상북도 고령군 대가야로 1216 대가야역사테마관광지",
+  "addr2": "대가야역사테마관광지",
+  "zipcode": "40140",
+  "mapx": "128.2599377375",
+  "mapy": "35.7212108501",
+  "mlevel": "6",
+  "overview": "*하기 축제 내용은 2026년 축제 내용으로, 2027년도 축제 내용은 업데이트 중에 있습니다*대가야의 독특한 역사와 문화를 배우고 즐길 수 있는, 오랜 역사를 지닌 고령군의 대표 축제이다.2025년, 고령군의 대가야 고도(古都) 지정으로 대가야 역사와 문화를 지닌 고령군의 가치가 한층 높아졌다.또한, 고령 대가야 궁성지 해자에서 대왕(大王)명 토기 출토로 대가야가 강력한 고대왕국이었음이 입증되었고, 지산동고분군이 UNESCO 세계유산으로 지정됨에 따라 대가야의 역사와 문화는 후대까지 보존하고 알려야 할 우리 역사의 중요한 유산이다.2026 고령 대가야축제에서는 ‘다시 시작되는 대가야 : RE-BORN’이라는 주제로 개최되며, 2026 고령 대가야축제를 통해 고도(古都)로 지정된 고령군의 자긍심을 키우는 축제로 도약하고자 한다."
+ },
+ "intro": {
+  "contentid": "2667017",
+  "contenttypeid": "15",
+  "sponsor1": "고령군청",
+  "sponsor1tel": "054-955-0808",
+  "sponsor2": "(재)고령문화관광재단",
+  "sponsor2tel": "",
+  "eventenddate": "20270425",
+  "playtime": "10:00~22:00",
+  "eventplace": "대가야역사테마관광지",
+  "eventhomepage": "",
+  "agelimit": "",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "[메인 프로그램]\n- 대가야의 풍요 : 고령 특산물 체험\n- 100대 가야금 콘서트\n- 대가야 별빛쇼\n- 대가야 역사 토크콘서트\n- 창작뮤지컬 ‘도둑맞은 새’\n- 대가야 군민 퍼레이드\n\n[체험 프로그램]\n- 스탬프 투어\n- 대가야 유물 발굴 체험 프로그램\n- 대가야 역사 체험 프로그램\n- 지역 주민 운영 체험 프로그램 \n- 지산동고분군 치유 프로그램\n\n[부대 프로그램]\n- 군민가왕 선발대회\n- 가야 합창 페스티벌\n- 지역주민 참여 공연",
+  "eventstartdate": "20270423",
+  "usetimefestival": "무료(일부 체험 프로그램 유료)",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "2667017",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/26/4057826_image2_1.jpg",
+   "imgname": "2026 고령 대가야축제 (13).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/26/4057826_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4057826_1"
+  },
+  {
+   "contentid": "2667017",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/88/4289088_image2_1.png",
+   "imgname": "2027 고령 대가야축제 포스터.png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/88/4289088_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4289088_1"
+  },
+  {
+   "contentid": "2667017",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/25/4057825_image2_1.jpg",
+   "imgname": "2026 고령 대가야축제 (11).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/25/4057825_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4057825_2"
+  },
+  {
+   "contentid": "2667017",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/24/4057824_image2_1.jpg",
+   "imgname": "2026 고령 대가야축제 (12).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/24/4057824_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4057824_3"
+  },
+  {
+   "contentid": "2667017",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/23/4057823_image2_1.JPG",
+   "imgname": "2026 고령 대가야축제 (15).JPG",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/23/4057823_image2_1.JPG",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4057823_4"
+  },
+  {
+   "contentid": "2667017",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/22/4057822_image2_1.jpg",
+   "imgname": "2026 고령 대가야축제 (14).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/22/4057822_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4057822_5"
+  },
+  {
+   "contentid": "2667017",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/21/4057821_image2_1.jpg",
+   "imgname": "2026 고령 대가야축제 (19).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/21/4057821_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4057821_6"
+  },
+  {
+   "contentid": "2667017",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/20/4057820_image2_1.jpg",
+   "imgname": "2026 고령 대가야축제 (18).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/20/4057820_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4057820_7"
+  },
+  {
+   "contentid": "2667017",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/19/4057819_image2_1.jpg",
+   "imgname": "2026 고령 대가야축제 (17).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/19/4057819_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4057819_8"
+  },
+  {
+   "contentid": "2667017",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/18/4057818_image2_1.jpg",
+   "imgname": "2026 고령 대가야축제 (16).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/18/4057818_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4057818_9"
+  }
+ ]
+}

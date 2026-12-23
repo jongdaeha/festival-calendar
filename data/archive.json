@@ -232,6 +232,27 @@
 "lat": 37.5145,
 "lng": 127.65739
 },
+"1769697": {
+"id": "1769697",
+"name": "홍천강 꽁꽁축제",
+"start": "2027-01-08",
+"end": "2027-01-24",
+"region": "강원",
+"long": false,
+"place": "강원특별자치도 홍천군 홍천읍 갈마곡리",
+"theme": "etc",
+"tags": [
+"etc"
+],
+"code": "EV010200",
+"image": "https://tong.visitkorea.or.kr/cms/resource/55/4289155_image2_1.jpg",
+"tel": "033-439-5800",
+"modified": "20261223141535",
+"free": null,
+"fee": "유료",
+"lat": 37.68814,
+"lng": 127.88673
+},
 "1882134": {
 "id": "1882134",
 "name": "철원 한탄강 얼음트레킹 축제",
@@ -591,6 +612,27 @@
 "fee": "무료",
 "lat": 35.82409,
 "lng": 127.14804
+},
+"2667017": {
+"id": "2667017",
+"name": "고령 대가야축제",
+"start": "2027-04-23",
+"end": "2027-04-25",
+"region": "경북",
+"long": false,
+"place": "경상북도 고령군 대가야로 1216 대가야역사테마관광지",
+"theme": "etc",
+"tags": [
+"etc"
+],
+"code": "EV010100",
+"image": "https://tong.visitkorea.or.kr/cms/resource/17/4057817_image2_1.jpg",
+"tel": "054-955-0808",
+"modified": "20261223094105",
+"free": true,
+"fee": "무료(일부 체험 프로그램 유료)",
+"lat": 35.72121,
+"lng": 128.25994
 },
 "2702333": {
 "id": "2702333",
@@ -1819,6 +1861,28 @@
 "lat": 37.50886,
 "lng": 127.06307
 },
+"3444186": {
+"id": "3444186",
+"name": "스마일 완도 희망 해맞이 행사",
+"start": "2027-01-01",
+"end": "2027-01-01",
+"region": "전남",
+"long": false,
+"place": "전남광주통합특별시 완도군 신지면 명사십리길 85-207",
+"theme": "light",
+"tags": [
+"light",
+"nature"
+],
+"code": "EV010500",
+"image": "https://tong.visitkorea.or.kr/cms/resource/37/4289537_image2_1.jpeg",
+"tel": "061-550-5433",
+"modified": "20261223175658",
+"free": true,
+"fee": "무료",
+"lat": 34.32794,
+"lng": 126.8154
+},
 "3468240": {
 "id": "3468240",
 "name": "전라관찰사의 탄생",
@@ -1939,7 +2003,7 @@
 "code": "EV010300",
 "image": "https://tong.visitkorea.or.kr/cms/resource/36/4288036_image2_1.jpg",
 "tel": "043-647-2121",
-"modified": "20261222111552",
+"modified": "20261223144251",
 "free": true,
 "fee": "무료(단, 먹거리 부스는 유료 운영)",
 "lat": 37.13539,
@@ -2239,6 +2303,27 @@
 "fee": "유료",
 "lat": 37.63318,
 "lng": 128.55699
+},
+"391883": {
+"id": "391883",
+"name": "대관령눈꽃축제",
+"start": "2027-01-29",
+"end": "2027-02-09",
+"region": "강원",
+"long": false,
+"place": "강원특별자치도 평창군 대관령로 135-9",
+"theme": "winter",
+"tags": [
+"winter"
+],
+"code": "EV010200",
+"image": "https://tong.visitkorea.or.kr/cms/resource/74/4289074_image2_1.jpg",
+"tel": "033-335-3995",
+"modified": "20261223095427",
+"free": null,
+"fee": "유료",
+"lat": 37.67255,
+"lng": 128.71102
 },
 "4001518": {
 "id": "4001518",
@@ -3628,7 +3713,7 @@
 "code": "EV010200",
 "image": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
 "tel": "02-450-7596",
-"modified": "20261210110140",
+"modified": "20261223143904",
 "free": true,
 "fee": "무료",
 "lat": 37.5519,

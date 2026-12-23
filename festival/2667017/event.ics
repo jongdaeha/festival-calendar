@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-2667017@gabolkka.com
+DTSTAMP:20261223T094105
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:고령 대가야축제
+LOCATION:경상북도 고령군 대가야로 1216 대가야역사테마관광지
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/2667017/
+URL:https://gabolkka.com/festival/2667017/
+END:VEVENT
+END:VCALENDAR
