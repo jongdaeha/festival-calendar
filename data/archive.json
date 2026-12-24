@@ -168,6 +168,27 @@
 "lat": 35.35913,
 "lng": 129.36189
 },
+"1506389": {
+"id": "1506389",
+"name": "감악산 해맞이 행사",
+"start": "2027-01-01",
+"end": "2027-01-01",
+"region": "경남",
+"long": false,
+"place": "경상남도 거창군 신원면 덕산리",
+"theme": "light",
+"tags": [
+"light"
+],
+"code": "EV010200",
+"image": "https://tong.visitkorea.or.kr/cms/resource/17/3589017_image2_1.jpg",
+"tel": "055-940-3420",
+"modified": "20261224105249",
+"free": true,
+"fee": "무료",
+"lat": 35.59127,
+"lng": 127.91641
+},
 "1738695": {
 "id": "1738695",
 "name": "2026 진주국제농식품박람회 농업체험관",
@@ -649,7 +670,7 @@
 "code": "EV010600",
 "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
 "tel": "051-987-1924",
-"modified": "20261214162702",
+"modified": "20261224174900",
 "free": true,
 "fee": "무료",
 "lat": 35.15377,
@@ -3671,7 +3692,7 @@
 "code": "EV010300",
 "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
 "tel": "043-745-8922",
-"modified": "20261204093809",
+"modified": "20261224142516",
 "free": true,
 "fee": "무료",
 "lat": 36.17379,
@@ -3739,6 +3760,27 @@
 "fee": "무료",
 "lat": 37.80522,
 "lng": 128.90675
+},
+"909135": {
+"id": "909135",
+"name": "장승포 신년해맞이 행사",
+"start": "2027-01-01",
+"end": "2027-01-01",
+"region": "경남",
+"long": false,
+"place": "경상남도 거제시 신부로4길 40 (장승포동)",
+"theme": "light",
+"tags": [
+"light"
+],
+"code": "EV010200",
+"image": "https://tong.visitkorea.or.kr/cms/resource/85/4290185_image2_1.jpg",
+"tel": "055-639-6751",
+"modified": "20261224144454",
+"free": true,
+"fee": "무료",
+"lat": 34.86523,
+"lng": 128.73213
 },
 "921212": {
 "id": "921212",

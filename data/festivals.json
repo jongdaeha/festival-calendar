@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-24T05:30+09:00",
+ "updatedAt": "2026-12-25T05:31+09:00",
  "source": "tourapi",
- "count": 100,
+ "count": 102,
  "items": [
   {
    "id": "3481597",
@@ -1757,6 +1757,27 @@
    "lng": 128.90675
   },
   {
+   "id": "2702333",
+   "name": "카운트다운 부산",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "region": "부산",
+   "long": false,
+   "place": "부산광역시 수영구 광안해변로 219 (광안동)",
+   "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010600",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
+   "tel": "051-987-1924",
+   "modified": "20261224174900",
+   "free": true,
+   "fee": "무료",
+   "lat": 35.15377,
+   "lng": 129.11852
+  },
+  {
    "id": "3420072",
    "name": "2027 선양 맨몸마라톤",
    "start": "2027-01-01",
@@ -1776,6 +1797,27 @@
    "fee": "일반 30,000원 · 미성년자 20,000원 · 어린이 무료",
    "lat": 36.37606,
    "lng": 127.37975
+  },
+  {
+   "id": "1506389",
+   "name": "감악산 해맞이 행사",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "region": "경남",
+   "long": false,
+   "place": "경상남도 거창군 신원면 덕산리",
+   "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/17/3589017_image2_1.jpg",
+   "tel": "055-940-3420",
+   "modified": "20261224105249",
+   "free": true,
+   "fee": "무료",
+   "lat": 35.59127,
+   "lng": 127.91641
   },
   {
    "id": "674004",
@@ -1821,26 +1863,25 @@
    "lng": 126.8154
   },
   {
-   "id": "3075387",
-   "name": "영양꽁꽁겨울축제",
-   "start": "2027-01-08",
-   "end": "2027-01-24",
-   "region": "경북",
+   "id": "909135",
+   "name": "장승포 신년해맞이 행사",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "region": "경남",
    "long": false,
-   "place": "경상북도 영양군 영양읍 현리",
-   "theme": "winter",
+   "place": "경상남도 거제시 신부로4길 40 (장승포동)",
+   "theme": "light",
    "tags": [
-    "winter",
-    "nature"
+    "light"
    ],
-   "code": "EV010500",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/74/4287974_image2_1.jpeg",
-   "tel": "054-680-6450~6453",
-   "modified": "20261221160558",
-   "free": null,
-   "fee": "유료",
-   "lat": 36.65158,
-   "lng": 129.11879
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/85/4290185_image2_1.jpg",
+   "tel": "055-639-6751",
+   "modified": "20261224144454",
+   "free": true,
+   "fee": "무료",
+   "lat": 34.86523,
+   "lng": 128.73213
   },
   {
    "id": "386053",
@@ -2006,7 +2047,7 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
    "tel": "043-745-8922",
-   "modified": "20261204093809",
+   "modified": "20261224142516",
    "free": true,
    "fee": "무료",
    "lat": 36.17379,

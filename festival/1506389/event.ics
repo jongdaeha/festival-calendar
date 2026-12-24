@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-1506389@gabolkka.com
+DTSTAMP:20261224T105249
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:감악산 해맞이 행사
+LOCATION:경상남도 거창군 신원면 덕산리
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/1506389/
+URL:https://gabolkka.com/festival/1506389/
+END:VEVENT
+END:VCALENDAR

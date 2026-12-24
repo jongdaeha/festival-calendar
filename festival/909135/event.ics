@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-909135@gabolkka.com
+DTSTAMP:20261224T144454
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:장승포 신년해맞이 행사
+LOCATION:경상남도 거제시 신부로4길 40 (장승포동)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/909135/
+URL:https://gabolkka.com/festival/909135/
+END:VEVENT
+END:VCALENDAR
