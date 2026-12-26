@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-26T05:35+09:00",
+ "updatedAt": "2026-12-27T05:32+09:00",
  "source": "서울 열린데이터광장 서울시 문화행사 정보",
- "total": 19919,
+ "total": 19917,
  "items": [
   {
    "id": "156378",
@@ -2224,26 +2224,6 @@
    "lng": 126.89454
   },
   {
-   "id": "160267",
-   "title": "Inward and Beyond - 변은아 개인전",
-   "cat": "전시/미술",
-   "theme": "기타",
-   "gu": "강남구",
-   "place": "북카페 레벤",
-   "org": "기타",
-   "start": "2026-12-07",
-   "end": "2026-12-26",
-   "time": "10: 00~18:00",
-   "target": "누구나",
-   "fee": "",
-   "free": true,
-   "long": false,
-   "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160267&menuNo=200009",
-   "orgLink": "https://euna-byun.com/",
-   "lat": 37.511602,
-   "lng": 127.023678
-  },
-  {
    "id": "160632",
    "title": "[서울책보고] 2026 서울책보고 겨울 팝업 〈겨울밤 책방〉",
    "cat": "전시/미술",
@@ -3144,26 +3124,6 @@
    "lng": 126.976448
   },
   {
-   "id": "160506",
-   "title": "문예북흥 No.76 - 혼자 빛나는 별은 없다. 시베리아에서 배운 자존과 공존. 보드카를 들고 이지상이 외친다. 『스파시바, 시베리아』",
-   "cat": "교육/체험",
-   "theme": "기타",
-   "gu": "은평구",
-   "place": "이호철북콘서트홀",
-   "org": "은평역사한옥박물관",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "time": "14:00~16:00",
-   "target": "누구나",
-   "fee": "5,000원",
-   "free": false,
-   "long": false,
-   "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160506&menuNo=200011",
-   "orgLink": "https://lbch.kr/event_info/event/event_info_view.php?board_id=147&sh=&sl=&shca=&page=1",
-   "lat": 37.613996,
-   "lng": 126.9265
-  },
-  {
    "id": "160343",
    "title": "2026 삼청각 새로운 판을 열다! [K-POP 댄스 페스티벌]",
    "cat": "축제-기타",
@@ -3342,26 +3302,6 @@
    "orgLink": "https://www.gangseo.seoul.kr/munhwa/mh010205",
    "lat": 37.580875,
    "lng": 126.814464
-  },
-  {
-   "id": "160606",
-   "title": "[송파 청년아티스트센터] 예술가와 함께하는 풍납탐구생활 1월 프로그램",
-   "cat": "교육/체험",
-   "theme": "기타",
-   "gu": "송파구",
-   "place": "송파 청년아티스트센터 1층",
-   "org": "송파구청",
-   "start": "2027-01-01",
-   "end": "2027-01-31",
-   "time": "프로그램별 상이",
-   "target": "누구나",
-   "fee": "프로그램별 상이",
-   "free": true,
-   "long": false,
-   "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160606&menuNo=200011",
-   "orgLink": "https://litt.ly/artistcenter_songpa",
-   "lat": 37.534069,
-   "lng": 127.115955
   },
   {
    "id": "160652",
