@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-27T05:26+09:00",
+ "updatedAt": "2026-12-29T05:31+09:00",
  "source": "tourapi",
- "count": 102,
+ "count": 100,
  "items": [
   {
    "id": "3481597",
@@ -1715,48 +1715,6 @@
    "lng": 127.80298
   },
   {
-   "id": "2642299",
-   "name": "전주제야축제",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "region": "전북",
-   "long": false,
-   "place": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동)",
-   "theme": "etc",
-   "tags": [
-    "etc"
-   ],
-   "code": "EV010200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
-   "tel": "063-281-2682",
-   "modified": "20261211112055",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.82409,
-   "lng": 127.14804
-  },
-  {
-   "id": "674023",
-   "name": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "region": "강원",
-   "long": false,
-   "place": "강원특별자치도 강릉시 경포로 515 (안현동)",
-   "theme": "light",
-   "tags": [
-    "light"
-   ],
-   "code": "EV010200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
-   "tel": "033-640-5130",
-   "modified": "20261210093052",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.80522,
-   "lng": 128.90675
-  },
-  {
    "id": "2702333",
    "name": "카운트다운 부산",
    "start": "2026-12-31",
@@ -2047,7 +2005,7 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
    "tel": "043-745-8922",
-   "modified": "20261224142516",
+   "modified": "20261228105839",
    "free": true,
    "fee": "무료",
    "lat": 36.17379,
