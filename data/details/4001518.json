@@ -1,12 +1,12 @@
 {
- "modified": "20261222135449",
- "fetchedAt": "2026-12-22T20:41:55",
+ "modified": "20261229110115",
+ "fetchedAt": "2026-12-29T20:47:40",
  "common": {
   "contentid": "4001518",
   "contenttypeid": "15",
   "title": "무안겨울숭어축제",
   "createdtime": "20260116161236",
-  "modifiedtime": "20261222135449",
+  "modifiedtime": "20261229110115",
   "tel": "061-450-5473",
   "telname": "무안군",
   "homepage": "https://tour.muan.go.kr/tour/festival/mullet/intro",
@@ -63,6 +63,14 @@
    "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/54/4288954_image2_1.jpg",
    "cpyrhtDivCd": "Type3",
    "serialnum": "4288954_1"
+  },
+  {
+   "contentid": "4001518",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/05/4295305_image2_1.png",
+   "imgname": "2027 무안겨울숭어축제 포스터.png",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/05/4295305_image2_1.png",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4295305_1"
   },
   {
    "contentid": "4001518",

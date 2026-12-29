@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T05:31+09:00",
+ "updatedAt": "2026-12-30T05:37+09:00",
  "source": "tourapi",
  "count": 100,
  "items": [
@@ -572,27 +572,6 @@
    "fee": "성인 12,000원 · 어린이/청소년/경로/특별할인 9,000원 · 유아 무료※ 문화가 있는날 50% 할인",
    "lat": 37.56785,
    "lng": 126.9759
-  },
-  {
-   "id": "2853386",
-   "name": "2026 단단단페스티벌",
-   "start": "2026-11-26",
-   "end": "2026-11-28",
-   "region": "강원",
-   "long": false,
-   "place": "강원특별자치도 강릉시 단오장길 1 (노암동)",
-   "theme": "perform",
-   "tags": [
-    "perform"
-   ],
-   "code": "EV020100",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/82/4124982_image2_1.jpg",
-   "tel": "033-641-1593",
-   "modified": "20261015102758",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.7482,
-   "lng": 128.89504
   },
   {
    "id": "3396705",
@@ -1200,7 +1179,7 @@
    "code": "EV010600",
    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image2_1.png",
    "tel": "02-2153-0000",
-   "modified": "20261204141042",
+   "modified": "20261229112630",
    "free": true,
    "fee": "무료",
    "lat": 37.56804,
@@ -1715,6 +1694,48 @@
    "lng": 127.80298
   },
   {
+   "id": "2642299",
+   "name": "전주제야축제",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "region": "전북",
+   "long": false,
+   "place": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동)",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
+   "tel": "063-281-2682",
+   "modified": "20261229104032",
+   "free": true,
+   "fee": "무료",
+   "lat": 35.82409,
+   "lng": 127.14804
+  },
+  {
+   "id": "674023",
+   "name": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "region": "강원",
+   "long": false,
+   "place": "강원특별자치도 강릉시 경포로 515 (안현동)",
+   "theme": "light",
+   "tags": [
+    "light"
+   ],
+   "code": "EV010200",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
+   "tel": "033-640-5130",
+   "modified": "20261229101305",
+   "free": true,
+   "fee": "무료",
+   "lat": 37.80522,
+   "lng": 128.90675
+  },
+  {
    "id": "2702333",
    "name": "카운트다운 부산",
    "start": "2026-12-31",
@@ -1797,28 +1818,6 @@
    "fee": "무료",
    "lat": 37.5519,
    "lng": 127.10125
-  },
-  {
-   "id": "3444186",
-   "name": "스마일 완도 희망 해맞이 행사",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "region": "전남",
-   "long": false,
-   "place": "전남광주통합특별시 완도군 신지면 명사십리길 85-207",
-   "theme": "light",
-   "tags": [
-    "light",
-    "nature"
-   ],
-   "code": "EV010500",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/37/4289537_image2_1.jpeg",
-   "tel": "061-550-5433",
-   "modified": "20261223175658",
-   "free": true,
-   "fee": "무료",
-   "lat": 34.32794,
-   "lng": 126.8154
   },
   {
    "id": "909135",
@@ -2027,7 +2026,7 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/51/4288951_image2_1.jpg",
    "tel": "061-450-5473",
-   "modified": "20261222135449",
+   "modified": "20261229110115",
    "free": true,
    "fee": "무료(일부 프로그램 유료)",
    "lat": 35.11255,
