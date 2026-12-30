@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-30T05:37+09:00",
+ "updatedAt": "2026-12-31T05:37+09:00",
  "source": "tourapi",
- "count": 100,
+ "count": 94,
  "items": [
   {
    "id": "3481597",
@@ -258,48 +258,6 @@
    "lng": 126.69469
   },
   {
-   "id": "3492276",
-   "name": "2026 문화가 있는 날",
-   "start": "2026-04-01",
-   "end": "2026-11-29",
-   "region": "인천",
-   "long": true,
-   "place": "인천광역시 제물포구 송현동",
-   "theme": "perform",
-   "tags": [
-    "perform"
-   ],
-   "code": "EV020700",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/82/4055582_image2_1.png",
-   "tel": "032-575-2526, 070-5001-0265",
-   "modified": "20260630184428",
-   "free": true,
-   "fee": "무료",
-   "lat": 37.47633,
-   "lng": 126.63262
-  },
-  {
-   "id": "293030",
-   "name": "안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’",
-   "start": "2026-04-04",
-   "end": "2026-11-29",
-   "region": "경기",
-   "long": true,
-   "place": "경기도 안성시 보개면 남사당로 198-2",
-   "theme": "perform",
-   "tags": [
-    "perform"
-   ],
-   "code": "EV020100",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/32/4039532_image2_1.jpg",
-   "tel": "031-678-2518",
-   "modified": "20260407152926",
-   "free": false,
-   "fee": "성인 12,000원 · 청소년 6,000원 · 어린이 3,000원※ 안성시민, 경로 할인 50%",
-   "lat": 37.03177,
-   "lng": 127.31013
-  },
-  {
    "id": "4058556",
    "name": "컬처라운지 경기, 장(場)",
    "start": "2026-04-18",
@@ -447,48 +405,6 @@
    "lng": 127.34781
   },
   {
-   "id": "2987791",
-   "name": "2026 DMZ OPEN Festival",
-   "start": "2026-10-12",
-   "end": "2026-11-29",
-   "region": "경기",
-   "long": false,
-   "place": "경기도 파주시 문산읍 임진각로 148-40",
-   "theme": "etc",
-   "tags": [
-    "etc"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/23/4116823_image2_1.jpg",
-   "tel": "02-6288-9245",
-   "modified": "20261013132443",
-   "free": true,
-   "fee": "무료※ 일부 유료",
-   "lat": 37.89201,
-   "lng": 126.74475
-  },
-  {
-   "id": "3468240",
-   "name": "전라관찰사의 탄생",
-   "start": "2026-10-18",
-   "end": "2026-11-29",
-   "region": "전북",
-   "long": false,
-   "place": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-   "theme": "tradition",
-   "tags": [
-    "tradition"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/62/4123062_image2_1.jpg",
-   "tel": "063-232-9938",
-   "modified": "20261013172847",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.81574,
-   "lng": 127.14557
-  },
-  {
    "id": "2789700",
    "name": "운정호수공원 불꽃축제",
    "start": "2026-10-31",
@@ -574,27 +490,6 @@
    "lng": 126.9759
   },
   {
-   "id": "3396705",
-   "name": "울산문화박람회",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "region": "울산",
-   "long": false,
-   "place": "울산광역시 울주군 삼남읍 울산역로 255",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit"
-   ],
-   "code": "EV030200",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/24/4144124_image2_1.jpg",
-   "tel": "052-255-1946",
-   "modified": "20261104092934",
-   "free": true,
-   "fee": "무료(일부 유료)",
-   "lat": 35.55562,
-   "lng": 129.13166
-  },
-  {
    "id": "3437916",
    "name": "크리스마스 빌리지 부산 2026",
    "start": "2026-11-26",
@@ -637,28 +532,6 @@
    "lng": 129.29352
   },
   {
-   "id": "4111479",
-   "name": "제3회 추도 섬 영화제",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "region": "경남",
-   "long": false,
-   "place": "경상남도 통영시 산양읍",
-   "theme": "perform",
-   "tags": [
-    "perform",
-    "nature"
-   ],
-   "code": "EV020800",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/10/4163310_image2_1.png",
-   "tel": "051-790-9433",
-   "modified": "20261207163116",
-   "free": false,
-   "fee": "100,000원(숙식포함)",
-   "lat": 34.75619,
-   "lng": 128.29546
-  },
-  {
    "id": "2048902",
    "name": "해운대 빛축제",
    "start": "2026-11-28",
@@ -678,27 +551,6 @@
    "fee": "무료",
    "lat": 35.15921,
    "lng": 129.16154
-  },
-  {
-   "id": "3569496",
-   "name": "담그랑께 나누랑께",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "region": "전북",
-   "long": false,
-   "place": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-   "theme": "etc",
-   "tags": [
-    "etc"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/65/4163165_image2_1.jpg",
-   "tel": "063-232-9938",
-   "modified": "20261117172242",
-   "free": true,
-   "fee": "무료",
-   "lat": 35.81574,
-   "lng": 127.14557
   },
   {
    "id": "4185155",
@@ -1610,6 +1462,27 @@
    "lng": 128.72591
   },
   {
+   "id": "4297746",
+   "name": "2026년 익산 제야의 종 타종행사",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "region": "전북",
+   "long": false,
+   "place": "전북특별자치도 익산시 중앙로 12-39 (중앙동2가)",
+   "theme": "etc",
+   "tags": [
+    "etc"
+   ],
+   "code": "EV030400",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/52/4297752_image2_1.jpg",
+   "tel": "063-843-8817",
+   "modified": "20261230112703",
+   "free": true,
+   "fee": "무료",
+   "lat": 35.93879,
+   "lng": 126.94817
+  },
+  {
    "id": "141375",
    "name": "간절곶 해맞이",
    "start": "2026-12-31",
@@ -1624,7 +1497,7 @@
    "code": "EV010200",
    "image": "https://tong.visitkorea.or.kr/cms/resource/59/4180859_image2_1.jpg",
    "tel": "052-980-2236",
-   "modified": "20261130153508",
+   "modified": "20261230152511",
    "free": true,
    "fee": "무료",
    "lat": 35.35913,
@@ -2004,7 +1877,7 @@
    "code": "EV010300",
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
    "tel": "043-745-8922",
-   "modified": "20261228105839",
+   "modified": "20261230175340",
    "free": true,
    "fee": "무료",
    "lat": 36.17379,

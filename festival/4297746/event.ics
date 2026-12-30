@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gabolkka.com//festival//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-4297746@gabolkka.com
+DTSTAMP:20261230T112703
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:2026년 익산 제야의 종 타종행사
+LOCATION:전북특별자치도 익산시 중앙로 12-39 (중앙동2가)
+DESCRIPTION:가볼까 축제 정보: https://gabolkka.com/festival/4297746/
+URL:https://gabolkka.com/festival/4297746/
+END:VEVENT
+END:VCALENDAR

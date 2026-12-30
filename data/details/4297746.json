@@ -1,0 +1,92 @@
+{
+ "modified": "20261230112703",
+ "fetchedAt": "2026-12-30T20:42:32",
+ "common": {
+  "contentid": "4297746",
+  "contenttypeid": "15",
+  "title": "2026년 익산 제야의 종 타종행사",
+  "createdtime": "20261230112408",
+  "modifiedtime": "20261230112703",
+  "tel": "063-843-8817",
+  "telname": "익산시",
+  "homepage": "https://ictf.or.kr",
+  "firstimage": "https://tong.visitkorea.or.kr/cms/resource/52/4297752_image2_1.jpg",
+  "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/52/4297752_image3_1.jpg",
+  "cpyrhtDivCd": "Type3",
+  "areacode": "",
+  "sigungucode": "",
+  "lDongRegnCd": "52",
+  "lDongSignguCd": "140",
+  "lclsSystm1": "EV",
+  "lclsSystm2": "EV03",
+  "lclsSystm3": "EV030400",
+  "cat1": "",
+  "cat2": "",
+  "cat3": "",
+  "addr1": "전북특별자치도 익산시 중앙로 12-39 (중앙동2가)",
+  "addr2": "",
+  "zipcode": "54601",
+  "mapx": "126.9481726876",
+  "mapy": "35.9387941733",
+  "mlevel": "",
+  "overview": "2026년 익산 제야의 종 타종행사는 익산 원도심의 문화예술의 거리에서 시민과 관광객이 함께 한 해를 마무리하고 2027년 새해의 희망과 안녕을 기원하는 행사이다.\n주요 프로그램은 브라스 거리 콘서트, 시민 인터뷰 영상 상영, 합창단 공연, 새해맞이 카운트다운, 빛과 영상 기술을 활용한 디지털 타종 등이다. 특히 새해 첫 순간을 기념하는 디지털 타종과 함께 시민들이 직접 긴 가래떡을 손으로 끊어 나누며 건강과 장수, 화합을 기원하는 시민 참여형 가래떡 나눔 퍼포먼스가 마련되는 것이 특징이다.\n또한 보글하우스, 근대역사관, 문화예술여행자라운지, 시민역사기록관 등 원도심 문화관광시설을 연계한 스탬프투어와 참여자를 대상으로 한 먹거리 무료 나눔이 운영되는 행사이다. 익산의 역사와 문화가 깃든 원도심을 배경으로 공연과 미디어 연출, 전통 세시풍속을 결합하여 시민과 관광객이 함께 새해를 맞이하는 문화행사이다."
+ },
+ "intro": {
+  "contentid": "4297746",
+  "contenttypeid": "15",
+  "sponsor1": "익산시",
+  "sponsor1tel": "063-843-8817",
+  "sponsor2": "(재)익산문화관광재단",
+  "sponsor2tel": "",
+  "eventenddate": "20270101",
+  "playtime": "19:00~00:30",
+  "eventplace": "익산 문화예술의거리 일원",
+  "eventhomepage": "",
+  "agelimit": "전 연령",
+  "bookingplace": "",
+  "placeinfo": "",
+  "subevent": "",
+  "program": "- 주요 프로그램 : 6인 브라스 거리 콘서트 / 시민 인터뷰 및 새해 덕담 영상 상영 / 50인 합창단 공연 / 새해맞이 카운트다운 / 빛과 영상을 활용한 디지털 타종 / 시민과 합창단이 함께하는 새해맞이 합창 / 시민 참여형 가래떡 나눔 퍼포먼스\n- 부대 행사 및 프로그램 : 원도심 문화관광시설 연계 스탬프 투어 / 떡국 및 군고구마 무료 나눔",
+  "eventstartdate": "20261231",
+  "usetimefestival": "무료",
+  "discountinfofestival": "",
+  "spendtimefestival": "",
+  "festivalgrade": "",
+  "progresstype": "선택안함",
+  "festivaltype": ""
+ },
+ "images": [
+  {
+   "contentid": "4297746",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/56/4297756_image2_1.jpg",
+   "imgname": "2026 익산 제야의 종 타종행사 (4).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/56/4297756_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4297756_1"
+  },
+  {
+   "contentid": "4297746",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/55/4297755_image2_1.jpg",
+   "imgname": "2026 익산 제야의 종 타종행사 (3).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/55/4297755_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4297755_2"
+  },
+  {
+   "contentid": "4297746",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/53/4297753_image2_1.jpg",
+   "imgname": "2026 익산 제야의 종 타종행사 (1).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/53/4297753_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4297753_3"
+  },
+  {
+   "contentid": "4297746",
+   "originimgurl": "https://tong.visitkorea.or.kr/cms/resource/54/4297754_image2_1.jpg",
+   "imgname": "2026 익산 제야의 종 타종행사 (2).jpg",
+   "smallimageurl": "https://tong.visitkorea.or.kr/cms/resource/54/4297754_image2_1.jpg",
+   "cpyrhtDivCd": "Type3",
+   "serialnum": "4297754_4"
+  }
+ ]
+}

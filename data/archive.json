@@ -162,7 +162,7 @@
 "code": "EV010200",
 "image": "https://tong.visitkorea.or.kr/cms/resource/59/4180859_image2_1.jpg",
 "tel": "052-980-2236",
-"modified": "20261130153508",
+"modified": "20261230152511",
 "free": true,
 "fee": "무료",
 "lat": 35.35913,
@@ -3551,6 +3551,27 @@
 "lat": 36.34841,
 "lng": 129.38578
 },
+"4297746": {
+"id": "4297746",
+"name": "2026년 익산 제야의 종 타종행사",
+"start": "2026-12-31",
+"end": "2027-01-01",
+"region": "전북",
+"long": false,
+"place": "전북특별자치도 익산시 중앙로 12-39 (중앙동2가)",
+"theme": "etc",
+"tags": [
+"etc"
+],
+"code": "EV030400",
+"image": "https://tong.visitkorea.or.kr/cms/resource/52/4297752_image2_1.jpg",
+"tel": "063-843-8817",
+"modified": "20261230112703",
+"free": true,
+"fee": "무료",
+"lat": 35.93879,
+"lng": 126.94817
+},
 "506470": {
 "id": "506470",
 "name": "김해분청도자기축제",
@@ -3692,7 +3713,7 @@
 "code": "EV010300",
 "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
 "tel": "043-745-8922",
-"modified": "20261228105839",
+"modified": "20261230175340",
 "free": true,
 "fee": "무료",
 "lat": 36.17379,
