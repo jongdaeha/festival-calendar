@@ -1,24 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gabolkka.com/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/weekend/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/guide/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/weekend/seoul/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/guide/sunrise/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/month/2026-12/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/month/2027-01/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/month/2027-02/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/region/seoul/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/region/busan/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/region/gangwon/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/region/jeonnam/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/region/gyeongbuk/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/theme/xmas/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/theme/light/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/theme/winter/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/theme/food/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/theme/exhibit/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://gabolkka.com/theme/etc/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/weekend/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/guide/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/weekend/seoul/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/guide/sunrise/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/month/2027-01/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/month/2027-02/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/region/seoul/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/region/busan/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/region/gangwon/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/region/jeonnam/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/region/gyeongbuk/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/theme/xmas/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/theme/light/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/theme/winter/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/theme/food/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/theme/exhibit/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://gabolkka.com/theme/etc/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://gabolkka.com/blog/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://gabolkka.com/blog/sunrise-2027/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq></url>
   <url><loc>https://gabolkka.com/blog/christmas-market-2026/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq></url>
@@ -29,19 +28,6 @@
   <url><loc>https://gabolkka.com/contact/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://gabolkka.com/privacy/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq></url>
   <url><loc>https://gabolkka.com/terms/</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq></url>
-  <url><loc>https://gabolkka.com/festival/3481597/</loc><lastmod>2026-04-27</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/3107059/</loc><lastmod>2026-01-19</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/3473295/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/2786391/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/4060434/</loc><lastmod>2026-04-27</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/2809535/</loc><lastmod>2026-01-27</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/292961/</loc><lastmod>2026-03-12</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/2433596/</loc><lastmod>2026-06-30</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/4067214/</loc><lastmod>2026-06-30</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/2720203/</loc><lastmod>2026-04-27</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/2598331/</loc><lastmod>2026-04-22</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/4082595/</loc><lastmod>2026-07-07</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/2789700/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://gabolkka.com/festival/4144229/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://gabolkka.com/festival/4101384/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://gabolkka.com/festival/2048902/</loc><lastmod>2026-11-13</lastmod></url>
@@ -51,11 +37,8 @@
   <url><loc>https://gabolkka.com/festival/3035607/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://gabolkka.com/festival/3073454/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://gabolkka.com/festival/1095732/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/2785797/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/2640874/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://gabolkka.com/festival/4127713/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gabolkka.com/festival/3434800/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://gabolkka.com/festival/3432658/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://gabolkka.com/festival/2630385/</loc><lastmod>2026-09-18</lastmod></url>
   <url><loc>https://gabolkka.com/festival/3482014/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gabolkka.com/festival/2641128/</loc><lastmod>2026-11-26</lastmod></url>
