@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-31T05:37+09:00",
+ "updatedAt": "2027-01-02T05:30+09:00",
  "source": "tourapi",
- "count": 94,
+ "count": 93,
  "items": [
   {
    "id": "3481597",
@@ -193,27 +193,6 @@
    "fee": "무료",
    "lat": 34.73958,
    "lng": 127.73637
-  },
-  {
-   "id": "3113265",
-   "name": "APAP 작품투어 (안양공공예술프로젝트)",
-   "start": "2026-03-10",
-   "end": "2026-11-30",
-   "region": "경기",
-   "long": true,
-   "place": "경기도 안양시 만안구 예술공원로 180 (안양동)",
-   "theme": "exhibit",
-   "tags": [
-    "exhibit"
-   ],
-   "code": "EV030400",
-   "image": "https://tong.visitkorea.or.kr/cms/resource/69/4054469_image2_1.jpg",
-   "tel": "031-687-0548",
-   "modified": "20260331103623",
-   "free": false,
-   "fee": "일반 3,000원 · 청소년(만 19세 이하) 1,000원※ 스페셜 투어 금액 별도",
-   "lat": 37.41945,
-   "lng": 126.92562
   },
   {
    "id": "3488655",
